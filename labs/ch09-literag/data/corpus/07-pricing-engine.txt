@@ -1,0 +1,1 @@
+Pricing Engine. The Pricing Engine computes prices and promotions for every product at Saffron Market. It reads product data from the Catalog Service. The Checkout Service asks the Pricing Engine for the final basket total. The Pricing Engine is owned by the Pricing team, which is led by Hannah Weiss. It publishes PriceChanged events to the Orion Event Bus.

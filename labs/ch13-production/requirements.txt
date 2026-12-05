@@ -1,0 +1,7 @@
+# Chapter 13 lab. Python 3.12. Direct dependencies, pinned to the
+# versions the recorded outputs were produced with (4 December 2026).
+llama-index-workflows==2.26.1
+falkordblite==0.13.0
+openai==3.63.0
+numpy==2.5.5
+matplotlib==3.11.2

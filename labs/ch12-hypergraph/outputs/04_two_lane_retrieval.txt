@@ -1,0 +1,32 @@
+question: Which patent did Northwind Robotics, Cedar Optics and Aalto Motors file together, all three at once, and in what year?
+entities found in the question: Northwind Robotics, Cedar Optics, Aalto Motors
+
+LANE 1  entity retrieval (similarity x score = rank score)
+  0.640 x 0.90 = 0.576  NORTHWIND ROBOTICS
+  0.563 x 0.95 = 0.534  AALTO MOTORS
+  0.552 x 0.95 = 0.525  TRI-LENS
+
+LANE 2  hyperedge retrieval (similarity x score = rank score)
+  0.754 x 0.90 = 0.679  In 2019, Northwind Robotics, Cedar Optics and Aalto Motors jointly filed a single patent for a shared sensor design called Tri-Lens.
+  0.662 x 0.90 = 0.595  In 2023, Aalto Motors and Northwind Robotics filed a patent for a roof mounting bracket.
+  0.622 x 0.90 = 0.560  In 2022, Cedar Optics and Aalto Motors filed a patent for a heated sensor housing.
+
+EXPAND  3 entities -> 6 hyperedges;  3 hyperedges kept;  union = 8 n-ary facts
+  [entity lane] arity 8: In March 2024, Aalto Motors recalled 8,200 Vela sedans built at its Tampere plant, because Tri-Lens modules from Cedar Optics batch C-77 fogged up at temperatures below minus 20 degrees Celsius.
+      members: AALTO MOTORS | BATCH C-77 | CEDAR OPTICS | MINUS 20 DEGREES CELSIUS | RECALL COST | TAMPERE PLANT | TRI-LENS MODULES | VELA SEDANS
+  [entity lane] arity 5: Under a separate 2023 supply agreement it delivers 12,000 modules a year to Northwind Robotics at 275 euros per module, for the Pallet-Runner warehouse robot.
+      members: 12,000 MODULES | 2023 SUPPLY AGREEMENT | 275 EUROS | NORTHWIND ROBOTICS | PALLET-RUNNER WAREHOUSE ROBOT
+  [entity lane] arity 5: Under a 2022 supply agreement it delivers 40,000 modules a year to Aalto Motors at 310 euros per module, for the Aalto Vela sedan.
+      members: 2022 SUPPLY AGREEMENT | 310 EUROS | 40,000 MODULES | AALTO MOTORS | AALTO VELA SEDAN
+  [both] arity 4: In 2019, Northwind Robotics, Cedar Optics and Aalto Motors jointly filed a single patent for a shared sensor design called Tri-Lens.
+      members: AALTO MOTORS | CEDAR OPTICS | NORTHWIND ROBOTICS | TRI-LENS
+  [entity lane] arity 3: The same three companies also file patents in pairs.
+      members: AALTO MOTORS | CEDAR OPTICS | NORTHWIND ROBOTICS
+  [entity lane] arity 2: Northwind Robotics manages licensing of the Tri-Lens patent.
+      members: NORTHWIND ROBOTICS | TRI-LENS PATENT
+  [hyperedge lane] arity 1: In 2022, Cedar Optics and Aalto Motors filed a patent for a heated sensor housing.
+      members: HEATED SENSOR HOUSING
+  [hyperedge lane] arity 1: In 2023, Aalto Motors and Northwind Robotics filed a patent for a roof mounting bracket.
+      members: ROOF MOUNTING BRACKET
+
+tokens used: 1710 (5 API calls, no generation step)

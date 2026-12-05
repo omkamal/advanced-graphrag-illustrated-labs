@@ -1,0 +1,33 @@
+q1  Who is the CTO of Meridian Labs?   (expected: Priya Raman)
+  Graphiti 0.32.1      ok   Priya Raman has been the CTO since March 2026.
+  Mem0 2.2.1           ok   Priya Raman since March 2026.
+  Mem0 1.0.11 + graph  ok   Priya Raman is the CTO of Meridian Labs.
+
+q2  Where does Dana Reyes work?   (expected: Helio Systems)
+  Graphiti 0.32.1      MISS not in memory
+  Mem0 2.2.1           ok   Dana Reyes is the CTO of Helio Systems.
+  Mem0 1.0.11 + graph  ok   Helio Systems
+
+q3  When does Lena prefer client calls?   (expected: afternoon, after 2 pm)
+  Graphiti 0.32.1      ok   After 2 pm.
+  Mem0 2.2.1           ok   After 2 pm.
+  Mem0 1.0.11 + graph  ok   After 2 pm in the afternoon.
+
+q4  Where is Lena based?   (expected: Berlin)
+  Graphiti 0.32.1      ok   Lena is based in Berlin now.
+  Mem0 2.2.1           ok   Lena is based in Berlin.
+  Mem0 1.0.11 + graph  ok   Based in Berlin now.
+
+q5  Who was the CTO of Meridian Labs in February 2026?   (expected: Dana Reyes)
+  Graphiti 0.32.1      ok   Dana Reyes was the CTO of Meridian Labs.
+  Mem0 2.2.1           MISS not in memory
+  Mem0 1.0.11 + graph  MISS not in memory
+
+tokens for 6 conversation turns (write) and 5 questions (query)
+system                write: calls      in    out  query: calls    in  out  embed
+Graphiti 0.32.1                 26   42187   1359             0     0    0     43
+Mem0 2.2.1                       6   47552    385             0     0    0     58
+Mem0 1.0.11 + graph             30   22297   2905             5   789  144     63
+
+stored: Graphiti 9 facts on 10 entities; Mem0 2.2.1 7 memories; Mem0 1.0.11 7 memories + 13 graph edges
+chart written to figures/ch11/fig-11-16-lab-tokens.png

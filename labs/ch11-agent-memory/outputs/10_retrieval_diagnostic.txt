@@ -1,0 +1,160 @@
+question: I need to set up the renewal call with Meridian Labs. Who should I invite from their side, and what time of day should I propose?
+10 fresh processes, each on its own copy of the graph;
+one embedding call in total, the same vector in every process
+
+fusion alone, same two lists, 1000 times: 1 distinct order(s)
+
+distinct keyword query strings:            1
+distinct cosine lists (order):             1
+distinct keyword lists (order):            4
+distinct keyword lists (order and scores): 4
+  the same again after 3 s, same process:  10 of 10 processes
+  distinct lists after the pause:          4
+distinct top-6 sets from the full search:  2
+our fusion of the two lists = full search: 10 of 10 processes
+
+cosine list (the same in every process):
+  1  Lena Ortiz manages the Meridian Labs account.
+  2  Dana Reyes is the CTO of Meridian Labs.
+  3  Lena prefers client calls in the afternoon, after 2 pm.
+  4  Lena's main contact at Meridian Labs is Dana Reyes.
+  5  Lena prefers client calls before 10 am.
+  6  Priya Raman has been the CTO of Meridian Labs since March 2026.
+  7  Dana Reyes left Meridian Labs in March 2026 and joined Helio Sys..
+  8  Lena Ortiz is based in Lisbon.
+
+keyword list of each process: rank, score, fact
+process  1   Priya's fact in the top 6: yes
+  1   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  2   1.0000  Dana Reyes is the CTO of Meridian Labs.
+  3   0.8333  Lena Ortiz manages the Meridian Labs account.
+  4   0.8000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.5000  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1667  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  2   Priya's fact in the top 6: yes
+  1   2.0000  Dana Reyes is the CTO of Meridian Labs.
+  2   1.2500  Lena Ortiz manages the Meridian Labs account.
+  3   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  4   1.0000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.6250  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1818  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  3   Priya's fact in the top 6: yes
+  1   2.0000  Dana Reyes is the CTO of Meridian Labs.
+  2   1.2500  Lena Ortiz manages the Meridian Labs account.
+  3   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  4   1.0000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.6250  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1818  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  4   Priya's fact in the top 6: yes
+  1   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  2   1.0000  Dana Reyes is the CTO of Meridian Labs.
+  3   0.8333  Lena Ortiz manages the Meridian Labs account.
+  4   0.8000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.5000  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1667  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  5   Priya's fact in the top 6: yes
+  1   2.0000  Dana Reyes is the CTO of Meridian Labs.
+  2   1.2500  Lena Ortiz manages the Meridian Labs account.
+  3   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  4   1.0000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.6250  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1818  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  6   Priya's fact in the top 6: yes
+  1   2.0000  Dana Reyes is the CTO of Meridian Labs.
+  2   1.2500  Lena Ortiz manages the Meridian Labs account.
+  3   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  4   1.0000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.6250  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1818  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  7   Priya's fact in the top 6: yes
+  1   2.0000  Dana Reyes is the CTO of Meridian Labs.
+  2   1.2500  Lena Ortiz manages the Meridian Labs account.
+  3   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  4   1.0000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  5   0.6667  Lena prefers client calls before 10 am.
+  6   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  7   0.6250  Lena's main contact at Meridian Labs is Dana Reyes.
+  8   0.1818  Dana Reyes left Meridian Labs in March 2026 and joined H..
+process  8   Priya's fact in the top 6: NO
+  1   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  2   0.6667  Lena prefers client calls before 10 am.
+  3   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  4   0.6250  Lena Ortiz manages the Meridian Labs account.
+  5   0.5000  Lena's main contact at Meridian Labs is Dana Reyes.
+  6   0.4444  Priya Raman has been the CTO of Meridian Labs since Marc..
+  7   0.4000  Dana Reyes left Meridian Labs in March 2026 and joined H..
+  8   0.2500  Dana Reyes is the CTO of Meridian Labs.
+process  9   Priya's fact in the top 6: NO
+  1   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  2   0.6667  Lena prefers client calls before 10 am.
+  3   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  4   0.6250  Lena Ortiz manages the Meridian Labs account.
+  5   0.5000  Lena's main contact at Meridian Labs is Dana Reyes.
+  6   0.4444  Priya Raman has been the CTO of Meridian Labs since Marc..
+  7   0.4000  Dana Reyes left Meridian Labs in March 2026 and joined H..
+  8   0.2500  Dana Reyes is the CTO of Meridian Labs.
+process 10   Priya's fact in the top 6: NO
+  1   1.2500  Lena moved from Lisbon to Berlin last week and is based ..
+  2   0.6667  Lena prefers client calls before 10 am.
+  3   0.6667  Lena prefers client calls in the afternoon, after 2 pm.
+  4   0.6250  Lena Ortiz manages the Meridian Labs account.
+  5   0.5000  Dana Reyes left Meridian Labs in March 2026 and joined H..
+  6   0.5000  Lena's main contact at Meridian Labs is Dana Reyes.
+  7   0.5000  Priya Raman has been the CTO of Meridian Labs since Marc..
+  8   0.2857  Dana Reyes is the CTO of Meridian Labs.
+
+fused scores around the cut, by keyword-list order:
+  keyword order seen in 2 of 10 processes
+    1  1.333  Lena Ortiz manages the Meridian Labs account.
+    2  1.000  Lena moved from Lisbon to Berlin last week and is ..
+    3  1.000  Dana Reyes is the CTO of Meridian Labs.
+    4  0.500  Lena prefers client calls in the afternoon, after ..
+    5  0.417  Priya Raman has been the CTO of Meridian Labs sinc..
+    6  0.400  Lena prefers client calls before 10 am.  <- cut
+    7  0.393  Lena's main contact at Meridian Labs is Dana Reyes.
+    8  0.268  Dana Reyes left Meridian Labs in March 2026 and jo..
+  keyword order seen in 5 of 10 processes
+    1  1.500  Dana Reyes is the CTO of Meridian Labs.
+    2  1.333  Lena Ortiz manages the Meridian Labs account.
+    3  0.500  Lena moved from Lisbon to Berlin last week and is ..
+    4  0.500  Lena prefers client calls in the afternoon, after ..
+    5  0.417  Priya Raman has been the CTO of Meridian Labs sinc..
+    6  0.400  Lena prefers client calls before 10 am.  <- cut
+    7  0.393  Lena's main contact at Meridian Labs is Dana Reyes.
+    8  0.268  Dana Reyes left Meridian Labs in March 2026 and jo..
+  keyword order seen in 2 of 10 processes
+    1  1.250  Lena Ortiz manages the Meridian Labs account.
+    2  1.000  Lena moved from Lisbon to Berlin last week and is ..
+    3  0.700  Lena prefers client calls before 10 am.
+    4  0.667  Lena prefers client calls in the afternoon, after ..
+    5  0.625  Dana Reyes is the CTO of Meridian Labs.
+    6  0.450  Lena's main contact at Meridian Labs is Dana Reyes.  <- cut
+    7  0.333  Priya Raman has been the CTO of Meridian Labs sinc..
+    8  0.286  Dana Reyes left Meridian Labs in March 2026 and jo..
+  keyword order seen in 1 of 10 processes
+    1  1.250  Lena Ortiz manages the Meridian Labs account.
+    2  1.000  Lena moved from Lisbon to Berlin last week and is ..
+    3  0.700  Lena prefers client calls before 10 am.
+    4  0.667  Lena prefers client calls in the afternoon, after ..
+    5  0.625  Dana Reyes is the CTO of Meridian Labs.
+    6  0.393  Lena's main contact at Meridian Labs is Dana Reyes.  <- cut
+    7  0.367  Priya Raman has been the CTO of Meridian Labs sinc..
+    8  0.310  Dana Reyes left Meridian Labs in March 2026 and jo..
+
+keyword order against the outcome:
+  order 1: Priya's fact retrieved in 2 processes, missing in 0
+  order 2: Priya's fact retrieved in 5 processes, missing in 0
+  order 3: Priya's fact retrieved in 0 processes, missing in 2
+  order 4: Priya's fact retrieved in 0 processes, missing in 1

@@ -1,0 +1,7 @@
+embedding model (index)                           median  p95    best
+gemini-embedding-001 (DistComp D40, shipped)      0.584  0.677  0.863
+text-embedding-3-small (Saffron)                  0.283  0.586  0.868
+text-embedding-3-small (DistComp D40, script 09)  0.302  0.463  0.812
+
+quantile-matching map used by miniliterag.calibrate():
+  s = 0.584 + 0.476 * (cos - 0.283)

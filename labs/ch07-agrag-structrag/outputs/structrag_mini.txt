@@ -1,0 +1,44 @@
+router chose: table
+--- structured knowledge ---
+| Subject | Year | R&D Spending (in million dollars) | Revenue (in million
+    dollars) | Percentage Increase in R&D Spending |
+|---|---|---|---|---|
+| Alder Robotics | 2022 | 40 | 310 | - |
+| Alder Robotics | 2023 | 46 | - | 15% |
+| Alder Robotics | 2024 | 58 | - | 26.1% |
+
+| Subject | Year | Research Spending (in million dollars) | Percentage
+    Increase |
+|---|---|---|---|
+| Brightwell Pharma | 2022 | 210 | |
+| Brightwell Pharma | 2023 | 230 | 9.52% |
+| Brightwell Pharma | 2024 | 262 | 13.91% |
+
+| Subject | 2022 Spending (Million $) | 2023 Spending (Million $) | 2024
+    Spending (Million $) | Percentage Growth (2022-2024) |
+|---|---|---|---|---|
+| Corvid Semiconductors | 95 | 120 | 150 | 57.89% |
+
+| Subject | Year | Research Spending (in million dollars) | Percentage
+    Increase |
+|---|---|---|---|
+| Dunmore Energy | 2022 | 12 | |
+| Dunmore Energy | 2023 | 15 | 25% |
+| Dunmore Energy | 2024 | 19.5 | 30% |
+
+| Subject | Year | Research Spending (in million dollars) | Percentage
+    Increase |
+|---|---|---|---|
+| Elmstead Software | 2022 | 300 | |
+| Elmstead Software | 2023 | 330 | 10% |
+| Elmstead Software | 2024 | 390 | 18.18% |
+--- answer ---
+Dunmore Energy grew its research spending fastest, with a percentage
+    increase of 62.5% from 2022 to 2024.
+StructRAG-mini usage: {'prompt': 3351, 'completion': 1447, 'calls': 11}
+--- baseline: all five reports in one prompt ---
+Elmstead Software grew its research spending fastest, in percentage terms,
+    from 2022 to 2024, with an increase of 30% from 300 million dollars to
+    390 million dollars.
+baseline usage: {'prompt': 484, 'completion': 40, 'calls': 1}
+ground truth: Dunmore Energy, 12 -> 19.5 million (+62.5%)

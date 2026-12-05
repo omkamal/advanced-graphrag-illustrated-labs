@@ -1,0 +1,163 @@
+documents: 6   words: 290
+
+=== build 'lean' ===
+hyperedge nodes: 16   entity nodes: 37   membership edges: 49
+arity: min 1, median 3, max 8;  joining 3+ entities: 9 of 16;  joining only 1: 3
+LLM calls: 6   prompt tokens: 22880   completion tokens: 2585
+embedding calls: 4   embedding tokens: 2126
+
+H01 weight=8 arity=2
+    The three companies own the Tri-Lens patent in equal thirds.
+    members: EUROPEAN PATENT OFFICE | MUNICH
+H02 weight=9 arity=3
+    Kestrel Aero uses the Tri-Lens design in its Osprey-2 inspection drone, which it sells to Canadian pipeline companies.
+    members: CANADIAN PIPELINE COMPANIES | KESTREL AERO | OSPREY-2 INSPECTION DRONE
+H03 weight=9 arity=3
+    In 2020 it licensed the patent to Helix Drones for use in Japan only, at a royalty of 4 percent of sales.
+    members: HELIX DRONES | JAPAN | ROYALTY
+H04 weight=8 arity=2
+    Northwind Robotics manages licensing of the Tri-Lens patent.
+    members: NORTHWIND ROBOTICS | TRI-LENS PATENT
+H05 weight=9 arity=5
+    Under a 2022 supply agreement it delivers 40,000 modules a year to Aalto Motors at 310 euros per module, for the Aalto Vela sedan.
+    members: 2022 SUPPLY AGREEMENT | 310 EUROS | 40,000 MODULES | AALTO MOTORS | AALTO VELA SEDAN
+H06 weight=9 arity=4
+    In 2019, Northwind Robotics, Cedar Optics and Aalto Motors jointly filed a single patent for a shared sensor design called Tri-Lens.
+    members: AALTO MOTORS | CEDAR OPTICS | NORTHWIND ROBOTICS | TRI-LENS
+H07 weight=9 arity=3
+    In 2021 it licensed the same patent to Kestrel Aero for use in Canada only, at a royalty of 6 percent of sales.
+    members: CANADA | KESTREL AERO | ROYALTY
+H08 weight=9 arity=5
+    Under a separate 2023 supply agreement it delivers 12,000 modules a year to Northwind Robotics at 275 euros per module, for the Pallet-Runner warehouse robot.
+    members: 12,000 MODULES | 2023 SUPPLY AGREEMENT | 275 EUROS | NORTHWIND ROBOTICS | PALLET-RUNNER WAREHOUSE ROBOT
+H09 weight=9 arity=1
+    In 2021, Northwind Robotics and Cedar Optics filed a patent for a lens calibration method.
+    members: LENS CALIBRATION METHOD
+H10 weight=8 arity=2
+    Cedar Optics agreed to pay 60 percent of the recall cost and Aalto Motors the remaining 40 percent.
+    members: 40 PERCENT | 60 PERCENT
+H11 weight=9 arity=1
+    In 2023, Aalto Motors and Northwind Robotics filed a patent for a roof mounting bracket.
+    members: ROOF MOUNTING BRACKET
+H12 weight=8 arity=2
+    Cedar Optics manufactures the Tri-Lens module.
+    members: CEDAR OPTICS | TRI-LENS MODULE
+H13 weight=9 arity=4
+    Helix Drones uses the Tri-Lens design in its Kite-9 survey drone, which it sells to Japanese rail operators.
+    members: HELIX DRONES | JAPANESE RAIL OPERATORS | KITE-9 SURVEY DRONE | TRI-LENS DESIGN
+H14 weight=9 arity=1
+    In 2022, Cedar Optics and Aalto Motors filed a patent for a heated sensor housing.
+    members: HEATED SENSOR HOUSING
+H15 weight=8 arity=3
+    The same three companies also file patents in pairs.
+    members: AALTO MOTORS | CEDAR OPTICS | NORTHWIND ROBOTICS
+H16 weight=9 arity=8
+    In March 2024, Aalto Motors recalled 8,200 Vela sedans built at its Tampere plant, because Tri-Lens modules from Cedar Optics batch C-77 fogged up at temperatures below minus 20 degrees Celsius.
+    members: AALTO MOTORS | BATCH C-77 | CEDAR OPTICS | MINUS 20 DEGREES CELSIUS | RECALL COST | TAMPERE PLANT | TRI-LENS MODULES | VELA SEDANS
+
+=== build 'shipped' ===
+hyperedge nodes: 33   entity nodes: 56   membership edges: 81
+arity: min 1, median 2, max 7;  joining 3+ entities: 13 of 33;  joining only 1: 14
+LLM calls: 18   prompt tokens: 77265   completion tokens: 5361
+embedding calls: 5   embedding tokens: 3120
+
+H01 weight=16 arity=5
+    The three companies own the Tri-Lens patent in equal thirds.
+    members: EUROPEAN PATENT OFFICE | MUNICH | OWNERSHIP | TRI-LENS | TRI-LENS PATENT
+H02 weight=9 arity=1
+    The supply agreements with Aalto Motors and Northwind Robotics highlight Cedar Optics' role in the tech industry.
+    members: SUPPLY AGREEMENTS
+H03 weight=7 arity=1
+    which it sells to Canadian pipeline companies.
+    members: CANADIAN PIPELINE COMPANIES
+H04 weight=8 arity=1
+    Cedar Optics and Aalto Motors worked together on the heated sensor housing patent.
+    members: WORK TOGETHER
+H05 weight=9 arity=2
+    In March 2024, Aalto Motors recalled 8,200 Vela sedans built at its Tampere plant.
+    members: 8,200 VELA SEDANS | MARCH 2024
+H06 weight=16 arity=2
+    Northwind Robotics manages licensing of the Tri-Lens patent.
+    members: NORTHWIND ROBOTICS | TRI-LENS PATENT
+H07 weight=8 arity=1
+    The delivery of 40,000 modules to Aalto Motors signifies a strong partnership between the two companies.
+    members: PARTNERSHIP
+H08 weight=9 arity=4
+    Helix Drones uses the Tri-Lens design in its Kite-9 survey drone, which it sells to Japanese rail operators.
+    members: HELIX DRONES | JAPANESE RAIL OPERATORS | KITE-9 SURVEY DRONE | TRI-LENS DESIGN
+H09 weight=9 arity=7
+    In March 2024, Aalto Motors recalled 8,200 Vela sedans built at its Tampere plant, because Tri-Lens modules from Cedar Optics batch C-77 fogged up at temperatures below minus 20 degrees Celsius.
+    members: AALTO MOTORS | BATCH C-77 | CEDAR OPTICS | RECALL COST | TAMPERE PLANT | TRI-LENS MODULES | VELA SEDANS
+H10 weight=8 arity=1
+    Aalto Motors and Northwind Robotics partnered for the roof mounting bracket patent.
+    members: PARTNERSHIP
+H11 weight=8 arity=2
+    because Tri-Lens modules from Cedar Optics batch C-77 fogged up at temperatures below minus 20 degrees Celsius.
+    members: FOGGED UP | TEMPERATURES BELOW MINUS 20 DEGREES CELSIUS
+H12 weight=9 arity=3
+    Kestrel Aero uses the Tri-Lens design in its Osprey-2 inspection drone, which it sells to Canadian pipeline companies.
+    members: CANADIAN PIPELINE COMPANIES | KESTREL AERO | OSPREY-2 INSPECTION DRONE
+H13 weight=8 arity=1
+    The 2023 supply agreement with Northwind Robotics reflects Cedar Optics' expanding market presence.
+    members: MARKET PRESENCE
+H14 weight=18 arity=3
+    In 2020 it licensed the patent to Helix Drones for use in Japan only, at a royalty of 4 percent of sales.
+    members: HELIX DRONES | JAPAN | ROYALTY
+H15 weight=8 arity=2
+    Cedar Optics manufactures the Tri-Lens module.
+    members: CEDAR OPTICS | TRI-LENS MODULE
+H16 weight=16 arity=3
+    The same three companies also file patents in pairs.
+    members: AALTO MOTORS | CEDAR OPTICS | NORTHWIND ROBOTICS
+H17 weight=7 arity=1
+    which it sells to Japanese rail operators.
+    members: JAPANESE RAIL OPERATORS
+H18 weight=9 arity=1
+    The pricing strategy of 310 euros per module for Aalto Motors and 275 euros for Northwind Robotics indicates competitive positioning.
+    members: PRICING STRATEGY
+H19 weight=18 arity=3
+    In 2021 it licensed the same patent to Kestrel Aero for use in Canada only, at a royalty of 6 percent of sales.
+    members: CANADA | KESTREL AERO | ROYALTY
+H20 weight=9 arity=5
+    Under a 2022 supply agreement it delivers 40,000 modules a year to Aalto Motors at 310 euros per module, for the Aalto Vela sedan.
+    members: 2022 SUPPLY AGREEMENT | 310 EUROS | 40,000 MODULES | AALTO MOTORS | AALTO VELA SEDAN
+H21 weight=18 arity=1
+    In 2021, Northwind Robotics and Cedar Optics filed a patent for a lens calibration method.
+    members: LENS CALIBRATION METHOD
+H22 weight=18 arity=1
+    In 2022, Cedar Optics and Aalto Motors filed a patent for a heated sensor housing.
+    members: HEATED SENSOR HOUSING
+H23 weight=9 arity=1
+    The Tri-Lens module's application in the Aalto Vela sedan and Pallet-Runner warehouse robot showcases its versatility.
+    members: VERSATILITY
+H24 weight=8 arity=2
+    Kestrel Aero uses the Tri-Lens design in its Osprey-2 inspection drone.
+    members: KESTREL AERO | OSPREY-2 INSPECTION DRONE
+H25 weight=9 arity=5
+    Under a separate 2023 supply agreement it delivers 12,000 modules a year to Northwind Robotics at 275 euros per module, for the Pallet-Runner warehouse robot.
+    members: 12,000 MODULES | 2023 SUPPLY AGREEMENT | 275 EUROS | NORTHWIND ROBOTICS | PALLET-RUNNER WAREHOUSE ROBOT
+H26 weight=18 arity=7
+    In 2019, Northwind Robotics, Cedar Optics and Aalto Motors jointly filed a single patent for a shared sensor design called Tri-Lens.
+    members: AALTO MOTORS | CEDAR OPTICS | EUROPEAN PATENT OFFICE | MUNICH | NORTHWIND ROBOTICS | PATENT | TRI-LENS
+H27 weight=18 arity=1
+    In 2023, Aalto Motors and Northwind Robotics filed a patent for a roof mounting bracket.
+    members: ROOF MOUNTING BRACKET
+H28 weight=8 arity=3
+    The filing was made at the European Patent Office in Munich.
+    members: EQUAL THIRDS | PATENT FILING | SHARED SENSOR DESIGN
+H29 weight=16 arity=4
+    Cedar Optics agreed to pay 60 percent of the recall cost and Aalto Motors the remaining 40 percent.
+    members: 40 PERCENT | 60 PERCENT | RECALL | REMAINING 40 PERCENT
+H30 weight=8 arity=1
+    Cedar Optics manufactures the Tri-Lens module, which is a key component in various applications.
+    members: TRI-LENS MODULE
+H31 weight=8 arity=2
+    The licensing agreements for the Tri-Lens patent were exclusive to Japan and Canada.
+    members: EXCLUSIVE | LICENSING AGREEMENTS
+H32 weight=8 arity=1
+    Northwind Robotics and Cedar Optics collaborated on the lens calibration method patent.
+    members: COLLABORATION
+H33 weight=8 arity=3
+    Helix Drones uses the Tri-Lens design in its Kite-9 survey drone.
+    members: HELIX DRONES | KITE-9 SURVEY DRONE | TRI-LENS DESIGN
+

@@ -1,0 +1,32 @@
+Asked on 3 April, answered from the February index:
+  Dana Reyes    cto_of  Meridian Labs  world [2025-01-06, --)
+add_fact(Dana Reyes -> Helio Systems): added, closed 1 older edge(s)
+add_fact(Priya Raman -> Meridian Labs): added, closed 0 older edge(s)
+
+The whole store after the July write:
+  Dana Reyes    cto_of  Meridian Labs  world [2025-01-06, --)
+                                       ledger [2026-02-10, 2026-07-08)
+  Dana Reyes    cto_of  Meridian Labs  world [2025-01-06, 2026-03-16)
+                                       ledger [2026-07-08, --)
+  Dana Reyes    cto_of  Helio Systems  world [2026-03-16, --)
+                                       ledger [2026-07-08, --)
+  Priya Raman   cto_of  Meridian Labs  world [2026-03-16, --)
+                                       ledger [2026-07-08, --)
+
+Q1  What is true now?
+  Dana Reyes    cto_of  Helio Systems  world [2026-03-16, --)
+  Priya Raman   cto_of  Meridian Labs  world [2026-03-16, --)
+
+Q2  What was true on 3 April?
+  Dana Reyes    cto_of  Helio Systems  world [2026-03-16, --)
+  Priya Raman   cto_of  Meridian Labs  world [2026-03-16, --)
+
+Q3  What did we believe on 3 April?
+  Dana Reyes    cto_of  Meridian Labs  world [2025-01-06, --)
+
+Q4  On 3 April, what did we believe about 20 March?
+  Dana Reyes    cto_of  Meridian Labs  world [2025-01-06, --)
+
+The handover instant itself, 16 March:
+  Dana Reyes    cto_of  Helio Systems  world [2026-03-16, --)
+  Priya Raman   cto_of  Meridian Labs  world [2026-03-16, --)

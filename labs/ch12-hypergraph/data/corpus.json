@@ -1,0 +1,32 @@
+[
+  {
+    "id": "D1",
+    "title": "The joint filing",
+    "text": "In 2019, Northwind Robotics, Cedar Optics and Aalto Motors jointly filed a single patent for a shared sensor design called Tri-Lens. The three companies own the Tri-Lens patent in equal thirds, and the filing was made at the European Patent Office in Munich."
+  },
+  {
+    "id": "D2",
+    "title": "Filings in pairs",
+    "text": "The same three companies also file patents in pairs. In 2021, Northwind Robotics and Cedar Optics filed a patent for a lens calibration method. In 2022, Cedar Optics and Aalto Motors filed a patent for a heated sensor housing. In 2023, Aalto Motors and Northwind Robotics filed a patent for a roof mounting bracket."
+  },
+  {
+    "id": "D3",
+    "title": "Licences",
+    "text": "Northwind Robotics manages licensing of the Tri-Lens patent. In 2020 it licensed the patent to Helix Drones for use in Japan only, at a royalty of 4 percent of sales. In 2021 it licensed the same patent to Kestrel Aero for use in Canada only, at a royalty of 6 percent of sales."
+  },
+  {
+    "id": "D4",
+    "title": "Supply agreements",
+    "text": "Cedar Optics manufactures the Tri-Lens module. Under a 2022 supply agreement it delivers 40,000 modules a year to Aalto Motors at 310 euros per module, for the Aalto Vela sedan. Under a separate 2023 supply agreement it delivers 12,000 modules a year to Northwind Robotics at 275 euros per module, for the Pallet-Runner warehouse robot."
+  },
+  {
+    "id": "D5",
+    "title": "The recall",
+    "text": "In March 2024, Aalto Motors recalled 8,200 Vela sedans built at its Tampere plant, because Tri-Lens modules from Cedar Optics batch C-77 fogged up at temperatures below minus 20 degrees Celsius. Cedar Optics agreed to pay 60 percent of the recall cost and Aalto Motors the remaining 40 percent."
+  },
+  {
+    "id": "D6",
+    "title": "The licensees' products",
+    "text": "Helix Drones uses the Tri-Lens design in its Kite-9 survey drone, which it sells to Japanese rail operators. Kestrel Aero uses the Tri-Lens design in its Osprey-2 inspection drone, which it sells to Canadian pipeline companies."
+  }
+]

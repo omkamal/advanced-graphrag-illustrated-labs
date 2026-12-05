@@ -1,0 +1,8 @@
+Agreement TF-007: a services agreement between Tessera Freight and Greyling Software.
+It takes effect on 1 March 2023 and runs for an initial term of 1 year.
+Neither party may assign this agreement without consent.
+Either party may terminate on 120 days' written notice for a material breach that is not cured within thirty days of written notice.
+Tessera Freight shall indemnify Greyling Software against losses arising from data breaches. This indemnity survives termination of the agreement.
+The total liability of each party under this agreement is capped at EUR 5,000,000.
+Confidentiality obligations continue for 5 years after termination.
+This agreement is governed by the law of New York.

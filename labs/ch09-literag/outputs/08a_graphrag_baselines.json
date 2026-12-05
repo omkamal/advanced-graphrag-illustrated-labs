@@ -1,0 +1,191 @@
+[
+ {
+  "system": "graphrag_local",
+  "id": "q1",
+  "answer": "In the event that the Checkout Service cannot process payments due to failing writes to Ledger DB, the on-call lead to page is Dana Okafor, who oversees the Storage Reliability Team responsible for maintaining Ledger DB. The applicable runbook for addressing primary node failures in Ledger DB is Runbook RB-114, which allows for the promotion of a replica to primary status within approximately ninety seconds, minimizing downtime and ensuring continuous operation of the payment processing system [Data: Entities (32); Sources (5); Relationships (36)].",
+  "llm_calls": 1,
+  "prompt_tokens": 7404,
+  "completion_tokens": 104,
+  "latency_s": 3.33
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q2",
+  "answer": "The model that the Payments Gateway consults before approving a payment is the Sentinel Fraud Scorer, which was trained by the Risk Analytics team. This team is led by Lucia Romano [Data: Entities (8, 9); Sources (1)].",
+  "llm_calls": 1,
+  "prompt_tokens": 6661,
+  "completion_tokens": 50,
+  "latency_s": 1.46
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q3",
+  "answer": "The team that owns the service the Slot Booking Service asks for van capacity is the Logistics Team, which is led by Priya Nair. The Slot Booking Service queries the Compass Route Planner for van capacity before confirming delivery windows, highlighting the collaborative nature of logistics operations within the Saffron Market Logistics Community [Data: Entities (12, 36, 39); Relationships (42)].",
+  "llm_calls": 1,
+  "prompt_tokens": 5967,
+  "completion_tokens": 77,
+  "latency_s": 1.84
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q4",
+  "answer": "New allergen information for a product reaches the search bar through a systematic process involving the Catalog Service and the Lantern Search Indexer. When there is a change in product information, such as allergen details, the Catalog Service publishes a **ProductUpdated event**. This event is then consumed by the Lantern Search Indexer, which updates the search index in real-time. This integration ensures that users of the Saffron Market app can access the most current allergen information almost immediately, enhancing user trust and safety [Data: Reports (1, 10); Entities (51, 1); Relationships (67, 68)].",
+  "llm_calls": 1,
+  "prompt_tokens": 6610,
+  "completion_tokens": 125,
+  "latency_s": 2.24
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q5",
+  "answer": "The Checkout Service computes the final basket total by interacting with the Pricing Engine, which calculates prices and applies promotions for the items in the shopping basket. The Pricing Engine is owned and managed by the Pricing Team, which is led by Hannah Weiss [Data: Reports (2); Entities (0, 3, 4); Relationships (1, 2)].",
+  "llm_calls": 1,
+  "prompt_tokens": 7367,
+  "completion_tokens": 71,
+  "latency_s": 1.68
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q6",
+  "answer": "After an order is placed in the Saffron Market ecosystem, several systems react to facilitate the processing and management of the order:\n\n1. **Orion Event Bus**: This is the central messaging system that handles the communication of events, including the OrderPlaced event. It ensures that all relevant services are notified about the new order [Data: Entities (6); Relationships (16, 88)].\n\n2. **Checkout Service**: This service is responsible for transforming the shopper's basket into a paid order. It publishes the OrderPlaced event to the Orion Event Bus once the payment is approved [Data: Entities (2); Sources (14); Relationships (84)].\n\n3. **Slot Booking Service**: This service consumes the OrderPlaced events to manage delivery window reservations for the order. It ensures that delivery logistics are coordinated effectively [Data: Entities (12); Sources (7); Relationships (45)].\n\n4. **Picker Robots API**: This API controls the robotic pickers in the warehouse, directing them to retrieve items based on the OrderPlaced events it consumes from the Orion Event Bus. This automation enhances the efficiency of order fulfillment [Data: Entities (13); Sources (10); Relationships (60)].\n\n5. **Basil Recommender**: This system uses the OrderPlaced events to improve its product suggestions for future customer interactions, enhancing the shopping experience [Data: Entities (44); Sources (8); Relationships (49)].\n\nThese interconnected systems work together to ensure that orders are processed smoothly, deliveries are scheduled, and inventory is managed effectively, highlighting the importance of real-time data sharing within the Saffron Market ecosystem [Data: Reports (0, 7)].",
+  "llm_calls": 1,
+  "prompt_tokens": 7051,
+  "completion_tokens": 339,
+  "latency_s": 5.66
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q7",
+  "answer": "When a broker of the Orion Event Bus is lost, the Platform Team, led by Samuel Adeyemi, executes Runbook RB-201 to address the operational challenges that arise from this incident. The immediate services affected include the Slot Booking Service, which experiences stale delivery windows, and the Picker Robots API, which begins picking items late due to delays in processing OrderPlaced events. This sequence of events highlights the critical role of the Orion Event Bus in maintaining the efficiency of logistics operations within the Saffron Market community [Data: Sources (2, 13); Entities (14, 15); Relationships (19, 81)].",
+  "llm_calls": 1,
+  "prompt_tokens": 6972,
+  "completion_tokens": 127,
+  "latency_s": 2.39
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q8",
+  "answer": "Under runbook RB-114, the failover process for Ledger DB allows for the promotion of a replica to primary status within approximately ninety seconds. This procedure is crucial for minimizing downtime and ensuring continuous operation of the payment processing system during a primary node failure [Data: Entities (33); Relationships (34)].",
+  "llm_calls": 1,
+  "prompt_tokens": 7353,
+  "completion_tokens": 61,
+  "latency_s": 1.56
+ },
+ {
+  "system": "graphrag_local",
+  "id": "q9",
+  "answer": "In the event of a failure at the payment step of the Checkout Service due to a database write failure, the on-call lead to page is Dana Okafor, who oversees the Storage Reliability Team responsible for managing the Ledger DB [Data: Entities (32); Relationships (35)]. The applicable runbook for handling such failures is Runbook RB-114, which is specifically designed to address primary node failures in Ledger DB, allowing for the promotion of a replica to maintain operational continuity [Data: Entities (33); Relationships (34)].",
+  "llm_calls": 1,
+  "prompt_tokens": 7335,
+  "completion_tokens": 107,
+  "latency_s": 2.12
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q1",
+  "answer": "In the event that Checkout cannot take payments due to failing writes in Ledger DB, the on-call lead responsible for overseeing operations related to Ledger DB is Dana Okafor. She is the appropriate contact for addressing issues related to payment processing failures [Data: Reports (8, 7)]. To resolve primary node failures in Ledger DB, the applicable runbook is Runbook RB-114. This runbook details the procedures necessary to promote a replica to primary status within approximately ninety seconds, thereby minimizing downtime and ensuring the continuous operation of the payment processing system [Data: Reports (8)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10500,
+  "completion_tokens": 258,
+  "latency_s": 4.34
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q2",
+  "answer": "The model that the Payments Gateway consults before approving a payment is the Sentinel Fraud Scorer, which was developed by the Risk Analytics Team. This team is led by Lucia Romano, whose leadership is pivotal in guiding the team's efforts in developing the fraud detection tools necessary for assessing transaction risks [Data: Reports (4)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10476,
+  "completion_tokens": 184,
+  "latency_s": 3.08
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q3",
+  "answer": "The team that owns the service the Slot Booking Service requests for van capacity is led by Priya Nair. This team is responsible for the Compass Route Planner, which optimizes delivery routes and manages van capacity, thereby contributing to the overall efficiency of the delivery process within the Saffron Market logistics community [Data: Reports (3, 13)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10464,
+  "completion_tokens": 178,
+  "latency_s": 3.52
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q4",
+  "answer": "To ensure that new allergen information for a product reaches the search bar, a systematic process involving several components is employed. Initially, the Catalog Service manages all product information, including allergen data. When updates occur\u2014such as changes to allergen details\u2014the Catalog Service publishes ProductUpdated events. These events are crucial as they signal that the product information has changed. The Lantern Search Indexer then consumes these ProductUpdated events, which allows it to update the search index in real-time. This updated index is what the Saffron Market App relies on to provide users with the most current allergen information when they search for products. This integration emphasizes the importance of real-time data processing, ensuring that users receive accurate and timely allergen details, thereby maintaining user trust and safety [Data: Reports (10, 1, 9, 8, 7, +more)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10685,
+  "completion_tokens": 515,
+  "latency_s": 7.36
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q5",
+  "answer": "The Checkout Service utilizes the Pricing Engine to compute the final totals for shopping baskets, which is crucial for ensuring accurate pricing during the checkout process and maintaining customer satisfaction within the Saffron Market ecosystem [Data: Reports (2, 5)]. The Pricing Team, responsible for managing the Pricing Engine, is led by Hannah Weiss. This leadership is vital as it ensures the Pricing Engine operates effectively and can adapt to changes in pricing strategies or market conditions [Data: Reports (3, 4)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10497,
+  "completion_tokens": 237,
+  "latency_s": 3.89
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q6",
+  "answer": "After an order is placed, several key systems react to ensure efficient processing and fulfillment of the order. \n\n### Orion Event Bus\nThe Orion Event Bus serves as the central communication hub that responds to the OrderPlaced event, facilitating interaction among various services. This integration is crucial for maintaining operational efficiency across the logistics framework [Data: Reports (3, 14)].\n\n### Slot Booking Service\nThe Slot Booking Service allows customers to reserve delivery time slots in response to the OrderPlaced event. This service optimizes delivery scheduling based on customer preferences, which is essential for enhancing customer satisfaction and operational efficiency [Data: Reports (3, 13)].\n\n### Picker Robots API\nThe Picker Robots API automates the order fulfillment process by controlling robotic pickers in warehouses. This system responds to the OrderPlaced event, significantly improving the speed and accuracy of order processing, which is vital for operational efficiency [Data: Reports (3, 12)].\n\n### Compass Route Planner\nThe Compass Route Planner computes delivery routes and manages van capacity in reaction to the OrderPlaced event. By publishing RoutePlanned events to the Orion Event Bus, it ensures that delivery operations are well-coordinated and efficient [Data: Reports (3, 13)].\n\n### Lantern Search Indexer\nThe Lantern Search Indexer updates the search index in real-time based on product updates triggered by the OrderPlaced event. This ensures that users have access to the most current product information, which is critical for maintaining user satisfaction and trust in the Saffron Market App [Data: Reports (1, 9)].\n\nIn summary, these systems collectively enhance the order processing workflow, ensuring timely and accurate fulfillment while maintaining customer satisfaction.",
+  "llm_calls": 2,
+  "prompt_tokens": 10711,
+  "completion_tokens": 689,
+  "latency_s": 9.09
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q7",
+  "answer": "In the event of a broker loss within the Orion Event Bus, the Platform Team, led by Samuel Adeyemi, shall execute Runbook RB-201 to address the operational challenges that arise from such incidents. This runbook provides a structured approach to resolving issues and maintaining system integrity during broker loss scenarios [Data: Reports (5, 14)]. The initial services impacted by the broker loss include the Slot Booking Service and the Compass Route Planner, as both services depend on the Orion Event Bus for efficient event processing and communication [Data: Reports (3, 13)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10506,
+  "completion_tokens": 262,
+  "latency_s": 4.29
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q8",
+  "answer": "Under runbook RB-114, the failover process for Ledger DB allows for the promotion of a replica to primary status within approximately ninety seconds in the event of a primary node failure. This quick failover process is crucial for minimizing downtime and ensuring continuous operation of the payment processing system [Data: Reports (1)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10427,
+  "completion_tokens": 134,
+  "latency_s": 2.79
+ },
+ {
+  "system": "graphrag_global",
+  "id": "q9",
+  "answer": "In the event of a failure at the payment step of the Checkout Service due to a database write failure, the on-call lead to contact is Dana Okafor, who oversees operations related to the Ledger DB, which manages payment transactions [Data: Reports (8, 7, 0)]. To address the issue effectively, the applicable runbook is Runbook RB-114. This runbook provides detailed steps for promoting a replica to primary status, which is crucial for minimizing downtime and ensuring the continuous operation of the payment processing system [Data: Reports (8)].",
+  "llm_calls": 2,
+  "prompt_tokens": 10495,
+  "completion_tokens": 250,
+  "latency_s": 3.91
+ },
+ {
+  "system": "graphrag_drift",
+  "id": "q1",
+  "answer": "In the event that the Checkout service cannot process payments due to failing writes in the Ledger DB, the on-call lead to page is Dana Okafor, who oversees the Storage Reliability Team responsible for managing the Ledger DB. The applicable runbook for this situation is Runbook RB-114, which outlines the procedures to promote a replica to primary status within approximately ninety seconds to minimize downtime and restore payment processing capabilities [Data: Sources (5)].",
+  "llm_calls": 67,
+  "prompt_tokens": 197020,
+  "completion_tokens": 30215,
+  "latency_s": 52.63
+ },
+ {
+  "system": "graphrag_drift",
+  "id": "q6",
+  "answer": "After an order is placed in the Saffron Market ecosystem, several systems react to ensure efficient processing and fulfillment. The **Slot Booking Service** consumes the `OrderPlaced` event from the Orion Event Bus to manage delivery windows, optimizing scheduling based on real-time order data. Simultaneously, the **Picker Robots API** also listens for the `OrderPlaced` event, directing robotic pickers to fulfill the order promptly, thereby enhancing speed and accuracy in the warehouse operations. Additionally, the **Payments Gateway** interacts with the Sentinel Fraud Scorer to assess the transaction risk before processing the payment, ensuring that only secure transactions are approved. Finally, the **Catalog Service** may update product availability based on the order, ensuring that inventory levels are accurately reflected across the system. This interconnectedness highlights the importance of real-time event processing in maintaining operational efficiency and customer satisfaction [Data: Sources (3, 6, 10, 1, 14)].",
+  "llm_calls": 121,
+  "prompt_tokens": 368399,
+  "completion_tokens": 54258,
+  "latency_s": 40.46
+ },
+ {
+  "system": "graphrag_drift",
+  "id": "q7",
+  "answer": "If a broker of the Orion Event Bus is lost, the **Platform Team**, led by **Samuel Adeyemi**, runs **runbook RB-201** to address the issue. This incident can lead to immediate delays in processing critical events, particularly affecting the **Slot Booking Service** and the **Picker Robots API**. The Slot Booking Service may show stale delivery windows due to the delayed OrderPlaced events, while the Picker Robots API may start picking items late, impacting overall order fulfillment efficiency [Data: Sources (2, 13)].",
+  "llm_calls": 181,
+  "prompt_tokens": 551486,
+  "completion_tokens": 80703,
+  "latency_s": 39.35
+ }
+]

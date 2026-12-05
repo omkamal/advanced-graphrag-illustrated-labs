@@ -1,0 +1,53 @@
+February ADD    User's name is Lena Ortiz and she manages the Meridian Labs ac
+February ADD    User's main contact at Meridian Labs is Dana Reyes, who is the
+February ADD    User prefers to have client calls booked in the morning before
+March    ADD    User moved from Lisbon to Berlin around March 2, 2026, and is 
+March    ADD    User no longer wants client calls in the morning and now prefe
+July     ADD    User read an announcement that Dana Reyes left Meridian Labs i
+July     ADD    User learned that Priya Raman has been the CTO of Meridian Lab
+
+store: 7 memories
+  2026-12-04  User's name is Lena Ortiz and she manages the Meridian Labs accoun
+  2026-12-04  User's main contact at Meridian Labs is Dana Reyes, who is the CTO
+  2026-12-04  User prefers to have client calls booked in the morning before 10 
+  2026-12-04  User moved from Lisbon to Berlin around March 2, 2026, and is now 
+  2026-12-04  User no longer wants client calls in the morning and now prefers t
+  2026-12-04  User read an announcement that Dana Reyes left Meridian Labs in Ma
+  2026-12-04  User learned that Priya Raman has been the CTO of Meridian Labs si
+
+q1  Who is the CTO of Meridian Labs?
+  0.73  User's main contact at Meridian Labs is Dana Reyes, who is the CTO o
+  0.69  User learned that Priya Raman has been the CTO of Meridian Labs sinc
+  0.67  User read an announcement that Dana Reyes left Meridian Labs in Marc
+  0.52  User's name is Lena Ortiz and she manages the Meridian Labs account 
+q2  Where does Dana Reyes work?
+  0.70  User read an announcement that Dana Reyes left Meridian Labs in Marc
+  0.70  User's main contact at Meridian Labs is Dana Reyes, who is the CTO o
+  0.15  User's name is Lena Ortiz and she manages the Meridian Labs account 
+  0.10  User learned that Priya Raman has been the CTO of Meridian Labs sinc
+q3  When does Lena prefer client calls?
+  0.72  User prefers to have client calls booked in the morning before 10 am
+  0.52  User no longer wants client calls in the morning and now prefers the
+  0.38  User's name is Lena Ortiz and she manages the Meridian Labs account 
+  0.10  User's main contact at Meridian Labs is Dana Reyes, who is the CTO o
+q4  Where is Lena based?
+  0.51  User's name is Lena Ortiz and she manages the Meridian Labs account 
+  0.31  User moved from Lisbon to Berlin around March 2, 2026, and is now ba
+  0.11  User read an announcement that Dana Reyes left Meridian Labs in Marc
+  0.10  User learned that Priya Raman has been the CTO of Meridian Labs sinc
+q5  Who was the CTO of Meridian Labs in February 2026?
+  0.72  User learned that Priya Raman has been the CTO of Meridian Labs sinc
+  0.70  User read an announcement that Dana Reyes left Meridian Labs in Marc
+  0.58  User's main contact at Meridian Labs is Dana Reyes, who is the CTO o
+  0.44  User's name is Lena Ortiz and she manages the Meridian Labs account 
+
+manual update, then delete, of one memory:
+  ADD    old='None'                          new='User prefers to have client '
+  UPDATE old='User prefers to have client '  new='Until March 2026, User prefe'
+  DELETE old='Until March 2026, User prefe'  new='None'
+  get() after delete -> None
+
+tokens (this lab's meter):
+   write: llm calls=  6 in= 47552 out=  385 | embedding calls= 17 tokens=  552
+   query: llm calls=  0 in=     0 out=    0 | embedding calls= 10 tokens=   58
+    edit: llm calls=  0 in=     0 out=    0 | embedding calls=  4 tokens=   18

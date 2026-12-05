@@ -1,0 +1,16 @@
+{
+ "running question": {
+  "nodes kept": 8,
+  "five retrieved chunks": 418,
+  "raw subgraph lists": 940,
+  "chains + definitions": 958,
+  "chains only": 201
+ },
+ "broad question": {
+  "nodes kept": 31,
+  "five retrieved chunks": 406,
+  "raw subgraph lists": 4349,
+  "chains + definitions": 3108,
+  "chains only": 1591
+ }
+}

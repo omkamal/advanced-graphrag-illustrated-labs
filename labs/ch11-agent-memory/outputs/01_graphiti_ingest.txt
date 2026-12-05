@@ -1,0 +1,30 @@
+February s1-turn1: 3 entities, 2 facts touched
+February s1-turn2: 4 entities, 2 facts touched
+February s1-turn3: 2 entities, 1 facts touched
+March    s2-turn1: 2 entities, 2 facts touched
+March    s2-turn2: 2 entities, 2 facts touched
+July     s3-turn1: 5 entities, 4 facts touched
+
+graph: 6 episodes, 10 entity nodes, 9 entity edges
+entities: Atlas, Berlin, CTO of Meridian Labs, Dana Reyes, Helio Systems, Lena, Lena Ortiz, Lisbon, Meridian Labs, Priya Raman
+
+fact                                                      valid_at    invalid_at  created_at  expired_at  
+Dana Reyes is the CTO of Meridian Labs.                   2026-02-02  2026-03-01  2026-12-04  2026-12-04  
+Lena Ortiz is based in Lisbon.                            2026-02-02  2026-03-09  2026-12-04  2026-12-04  
+Lena Ortiz manages the Meridian Labs account.             2026-02-02  -           2026-12-04  -           
+Lena prefers client calls before 10 am.                   2026-02-02  2026-03-09  2026-12-04  2026-12-04  
+Lena's main contact at Meridian Labs is Dana Reyes.       2026-02-02  -           2026-12-04  -           
+Dana Reyes left Meridian Labs in March 2026 and joined H  2026-03-01  -           2026-12-04  -           
+Priya Raman has been the CTO of Meridian Labs since Marc  2026-03-01  -           2026-12-04  -           
+Lena moved from Lisbon to Berlin last week and is based   2026-03-09  -           2026-12-04  -           
+Lena prefers client calls in the afternoon, after 2 pm.   2026-03-09  -           2026-12-04  -           
+
+tokens by Graphiti prompt (its own tracker):
+  dedupe_edges.resolve_edge                   calls=7  in=7053   out=102
+  dedupe_nodes.nodes                          calls=6  in=7585   out=228
+  extract_edges.edge                          calls=6  in=12775  out=610
+  extract_nodes.extract_message               calls=6  in=13703  out=334
+  extract_nodes.extract_summaries_batch       calls=1  in=1071   out=85
+
+tokens by phase (this lab's meter, includes embeddings):
+   write: llm calls= 26 in= 42187 out= 1359 | embedding calls= 29 tokens=  388

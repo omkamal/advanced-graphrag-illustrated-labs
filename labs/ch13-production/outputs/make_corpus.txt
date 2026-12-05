@@ -1,0 +1,13 @@
+wrote 24 contracts and 1 memo, 2956 words
+L1 lookup gold: ['30 days']
+L2 lookup gold: ['Germany|German']
+L3 lookup gold: ['500,000']
+L4 lookup gold: ['5 years']
+R1 relational gold: ['Hollis Warehousing', 'Quarry Lane Repairs', 'Upwell Scanners', 'Westcombe Cleaning']
+R2 relational gold: ['Corvus Packaging', 'Stanmore Cloud', 'Upwell Scanners']
+R3 relational gold: ['Hollis Warehousing', 'Mossgate Pallets']
+R4 relational gold: ['Quarry Lane Repairs', 'Stanmore Cloud']
+O1 overview gold: ['8']
+O2 overview gold: ['Germany|German', '11']
+O3 overview gold: ['Eastfield Tyres', 'Greyling Software', 'Northgate Leasing', 'Pendle Analytics', 'Quarry Lane Repairs', 'Thornbury Signage', 'Upwell Scanners', 'Westcombe Cleaning']
+O4 overview gold: ['equipment:9', 'services:7', 'software:3', 'supply:5']

@@ -1,0 +1,10 @@
+# Chapter 11 lab, second environment for 05_mem0_classic.py only.
+# The last 1.x release of Mem0: it still has the ADD/UPDATE/DELETE gate
+# and graph memory, both removed from the open-source library in 2.0.
+# Do not install `mem0ai[graph]`: that extra needs a PostgreSQL client
+# build. Kuzu and rank-bm25 are enough for the embedded graph store.
+mem0ai==1.0.11
+kuzu==0.11.3
+rank-bm25==0.2.2
+qdrant-client==1.20.0
+openai==3.63.0

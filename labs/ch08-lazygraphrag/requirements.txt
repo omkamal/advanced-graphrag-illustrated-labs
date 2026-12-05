@@ -1,0 +1,20 @@
+# Chapter 8 lab - direct dependencies, pinned to the versions the lab ran with
+# (Python 3.12, 2026-12-04). Install with ONE command, so that pip takes
+# itk-core from the Git line below and not the unrelated "itk-core" on PyPI:
+#
+#   uv venv .venv --python 3.12
+#   uv pip install --python .venv/bin/python -r requirements.txt
+#
+# itk-query is the "Query Text Data" engine of Microsoft's Intelligence
+# Toolkit (MIT licence). It is not on PyPI; the commit below is pinned.
+itk-core @ git+https://github.com/microsoft/intelligence-toolkit@511200b0c76b4656d93757b139c03db48bd5a03e#subdirectory=packages/itk-core
+itk-query @ git+https://github.com/microsoft/intelligence-toolkit@511200b0c76b4656d93757b139c03db48bd5a03e#subdirectory=packages/itk-query
+openai==1.109.1
+networkx==3.7
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+matplotlib==3.11.2
+# used only by lazy_mini.py, the from-scratch teaching version
+spacy==3.8.18
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

@@ -1,0 +1,30 @@
+[
+ {
+  "label": "names two entities",
+  "max_anchor": 0.8555281295765362,
+  "tau": 0.46388203239413406,
+  "kept": 7,
+  "anchors": 7
+ },
+ {
+  "label": "names one entity",
+  "max_anchor": 0.8338776365690965,
+  "tau": 0.45846940914227413,
+  "kept": 8,
+  "anchors": 8
+ },
+ {
+  "label": "names a concept",
+  "max_anchor": 0.349740282305204,
+  "tau": 0.337435070576301,
+  "kept": 31,
+  "anchors": 8
+ },
+ {
+  "label": "vague",
+  "max_anchor": 0.35469714575895894,
+  "tau": 0.33867428643973974,
+  "kept": 18,
+  "anchors": 8
+ }
+]

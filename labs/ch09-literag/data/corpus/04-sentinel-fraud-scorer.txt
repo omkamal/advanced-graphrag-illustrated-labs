@@ -1,0 +1,1 @@
+Sentinel Fraud Scorer. The Sentinel Fraud Scorer is a machine-learning model that gives each payment a risk score between 0 and 1. It was trained by the Risk Analytics team, which is led by Lucia Romano. The Sentinel Fraud Scorer reads order history from the Orion Event Bus. It is called by the Payments Gateway before every approval.

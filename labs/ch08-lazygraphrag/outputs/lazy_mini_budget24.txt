@@ -1,0 +1,37 @@
+index: 50 concepts, 86 edges, 9 topics, 9 sub-topics, 1.0 s
+index tokens: chat 0, embedding 4243
+
+subquery: What factors are contributing to longer commutes in Port Alder
+    this autumn?
+  8/8 relevant  4:C1+ 4:C4+ 2:A2+ 2:D3+ 1:A5+ 1:B1+ 3:B3+ 3:B2+
+
+subquery: What specific repair work is being conducted that affects
+    transportation in the city?
+  5/8 relevant  1:A3+ 1:A5+ 3:A6+ 3:A2- 2:D2+ 2:C2- 4:C4- 4:C1+
+
+subquery: How is the city addressing the increased commute times for
+    residents and commuters?
+  5/8 relevant  2:A2- 2:D3+ 1:B1+ 1:C5+ 3:A3+ 3:A5- 4:C2+ 4:C4-
+
+relevant articles found: 13 of 20 labelled (13 said yes)
+
+ANSWER: Commuting times in Port Alder are increasing this autumn due to
+    several factors, including the closure of Quay Road for ten weeks
+    starting 15 September to replace failed storm drains [19], lane closures
+    on Harbour Bridge that have slowed north shore commuters since September
+    [5], and a significant rise in average peak crossing times from 9
+    minutes to 31 minutes [1]. Additionally, the signed detour along Mill
+    Street is adding fifteen minutes to cross-town journeys at peak times
+    [20]. In response to these delays, the city council has approved 4.2
+    million pounds of emergency funding to allow repair work on Harbour
+    Bridge to continue during night shifts [2], and they are also
+    implementing measures such as running six extra ferry sailings each
+    weekday morning to alleviate pressure on the bridge [6]. Furthermore,
+    temporary bus lanes have been painted on Mill Street to help buses
+    bypass the queues [13].
+
+refine    1 calls    242 in    94 out
+match    24 calls   3215 in    24 out
+map       9 calls   2318 in  1769 out
+reduce    1 calls    692 in   178 out
+seconds: 45.2   cost: $0.00221

@@ -1,0 +1,973 @@
+{
+ "entities": [
+  {
+   "title": "PRICING ENGINE",
+   "description": "The Pricing Engine is a crucial component of the Saffron Market's e-commerce infrastructure. Its primary function is to calculate the final total for the shopping basket before the payment is processed by the Checkout Service. This involves computing prices and applying promotions for every product available in the market. The Pricing Engine interacts with various other services to gather necessary pricing data and ensure accurate final totals for customers. By efficiently managing these calculations and integrations, the Pricing Engine plays a vital role in enhancing the overall shopping experience at Saffron Market.",
+   "type": "SERVICE",
+   "community": 2,
+   "degree": 5
+  },
+  {
+   "title": "CATALOG SERVICE",
+   "description": "The Catalog Service is a crucial component of the Saffron Market, serving as the central repository for product information. It holds a comprehensive product list that includes essential details such as product names, photos, allergen information, and shelf life. This service is responsible for publishing updates whenever there are changes to the product offerings, ensuring that users have access to the most current information.\n\nHosted on the Hangar Kubernetes cluster, the Catalog Service operates as a stateless service, which allows users to efficiently browse and search for products within the Saffron Market. It plays a vital role in managing product information, particularly allergen details, and is integral to the communication of updates to the Lantern Search Indexer, which enhances the search capabilities for users.\n\nIn addition to managing product details, the Catalog Service oversees stock counts and interacts with the Picker Robots API to receive reports on inventory levels. This functionality is essential for maintaining accurate stock information and ensuring that the availability of products is reflected in real-time.\n\nFurthermore, the Catalog Service provides critical product data to the Basil Recommender, which utilizes this information to suggest items to shoppers, thereby enhancing the shopping experience. Additionally, it supplies data to the Pricing Engine, which computes prices and promotions based on the product information it manages.\n\nOverall, the Catalog Service is a multifaceted system that not only maintains the integrity of product information but also supports various functionalities within the Saffron Market ecosystem, including inventory management, personalized recommendations, and pricing strategies.",
+   "type": "SERVICE",
+   "community": 1,
+   "degree": 11
+  },
+  {
+   "title": "CHECKOUT SERVICE",
+   "description": "The Checkout Service is a stateless service that operates within the Hangar Kubernetes cluster, specifically designed to streamline the checkout process for users of Saffron Market. Its primary function is to transform a shopper's basket into a completed paid order, ensuring a seamless transaction experience. \n\nDuring the checkout process, the Checkout Service interacts with various other services to facilitate essential functions such as payment processing and pricing. A critical aspect of its operation involves requesting the final basket total from the Pricing Engine, which plays a vital role in determining the total cost of the items in the shopper's basket. This interaction ensures that users receive accurate pricing information before finalizing their orders.\n\nOverall, the Checkout Service is integral to the Saffron Market ecosystem, providing a reliable and efficient means for users to complete their purchases.",
+   "type": "SERVICE",
+   "community": 2,
+   "degree": 6
+  },
+  {
+   "title": "PRICING TEAM",
+   "description": "The Pricing Team is responsible for managing the Pricing Engine and is led by Hannah Weiss.",
+   "type": "TEAM",
+   "community": 2,
+   "degree": 2
+  },
+  {
+   "title": "HANNAH WEISS",
+   "description": "Hannah Weiss is the leader of the Pricing Team overseeing the Pricing Engine.",
+   "type": "PERSON",
+   "community": 2,
+   "degree": 1
+  },
+  {
+   "title": "PRICECHANGED",
+   "description": "PriceChanged events are published by the Pricing Engine to notify other systems of changes in pricing.",
+   "type": "EVENT",
+   "community": 2,
+   "degree": 2
+  },
+  {
+   "title": "ORION EVENT BUS",
+   "description": "The Orion Event Bus is a crucial messaging system designed to facilitate communication between various services by transmitting a wide range of events. It serves as an infrastructure component that enables the seamless exchange of information, specifically focusing on events such as OrderPlaced, ProductUpdated, PriceChanged, PaymentSettled, and RoutePlanned.\n\nAs a central hub for event communication, the Orion Event Bus plays a vital role in ensuring that different services can effectively interact with one another. It receives events from multiple sources, including the Payments Gateway, which sends PaymentSettled events, and the Catalog Service, which publishes ProductUpdated events. Additionally, it integrates with the Pricing Engine to handle PriceChanged events and collaborates with the Compass Route Planner to manage RoutePlanned events.\n\nBy facilitating the communication of these events, the Orion Event Bus enhances the overall functionality and responsiveness of the services it connects. This infrastructure not only streamlines operations but also ensures that all relevant parties are informed of significant changes and updates in real-time, thereby improving the efficiency of service interactions and decision-making processes across the system.",
+   "type": "INFRASTRUCTURE",
+   "community": 3,
+   "degree": 18
+  },
+  {
+   "title": "SAFFRON MARKET",
+   "description": "",
+   "type": "",
+   "community": 5,
+   "degree": 5
+  },
+  {
+   "title": "SENTINEL FRAUD SCORER",
+   "description": "The Sentinel Fraud Scorer is an advanced machine-learning model designed to assess the risk associated with transactions processed through the Payments Gateway. Its primary function is to evaluate each payment's risk level by generating a risk score that ranges from 0 to 1. This scoring system is based on the transaction's order history, allowing the model to effectively analyze patterns and anomalies that may indicate fraudulent activity.\n\nBy providing these risk scores, the Sentinel Fraud Scorer plays a crucial role in enhancing the security of financial transactions. It enables businesses to make informed decisions regarding the approval or rejection of payments, thereby minimizing potential losses due to fraud. The integration of this model into the Payments Gateway signifies a proactive approach to fraud prevention, leveraging data-driven insights to protect both merchants and consumers.",
+   "type": "SERVICE",
+   "community": 0,
+   "degree": 3
+  },
+  {
+   "title": "RISK ANALYTICS TEAM",
+   "description": "The Risk Analytics team is responsible for developing the Sentinel Fraud Scorer and is led by Lucia Romano.",
+   "type": "TEAM",
+   "community": 4,
+   "degree": 2
+  },
+  {
+   "title": "LUCIA ROMANO",
+   "description": "Lucia Romano is the leader of the Risk Analytics team that developed the Sentinel Fraud Scorer.",
+   "type": "PERSON",
+   "community": 4,
+   "degree": 1
+  },
+  {
+   "title": "PAYMENTS GATEWAY",
+   "description": "The Payments Gateway is a crucial service that facilitates communication with card networks for Saffron Market. It plays a vital role in the payment processing ecosystem by assessing risk scores prior to approving transactions. This assessment is conducted through its integration with the Sentinel Fraud Scorer, which evaluates the potential risk associated with each payment attempt.\n\nIn addition to risk assessment, the Payments Gateway is responsible for recording all transactions in the Ledger Database (Ledger DB), ensuring that all payment activities are accurately documented for future reference and auditing purposes. This comprehensive approach not only enhances the security of payment transactions but also streamlines the overall payment approval process.\n\nFurthermore, the Payments Gateway specifically handles payment approvals for transactions that are initiated by the Checkout Service. This integration ensures a seamless user experience, allowing customers to complete their purchases efficiently while maintaining robust security measures.\n\nOverall, the Payments Gateway serves as a critical component in the payment processing framework for Saffron Market, combining risk assessment, transaction recording, and payment approval functionalities to provide a secure and efficient payment experience.",
+   "type": "SERVICE",
+   "community": 0,
+   "degree": 7
+  },
+  {
+   "title": "SLOT BOOKING SERVICE",
+   "description": "The Slot Booking Service is a stateless service designed to facilitate the reservation of delivery windows for shoppers. It operates within the Hangar Kubernetes cluster and is specifically tailored for use in Saffron Market. This service allows users to book time slots for various services, enhancing the overall shopping experience by providing a structured scheduling system.\n\nThe Slot Booking Service plays a crucial role in managing delivery windows and scheduling for orders. It consumes OrderPlaced events from the Orion Event Bus, which helps in coordinating and optimizing the delivery process. By integrating with the event bus, the service ensures that it remains responsive to order placements, allowing for efficient management of time slots and delivery scheduling.\n\nOverall, the Slot Booking Service streamlines the process of booking delivery windows, making it easier for shoppers to plan their purchases and receive their orders in a timely manner.",
+   "type": "SERVICE",
+   "community": 3,
+   "degree": 7
+  },
+  {
+   "title": "PICKER ROBOTS API",
+   "description": "The Picker Robots API is a specialized interface designed for the control and management of robotic pickers within warehouse and fulfillment center environments. This API plays a crucial role in optimizing the operations of robotic systems, particularly in the Saffron Market warehouses. It effectively consumes OrderPlaced events, which are notifications indicating that a customer order has been initiated. By processing these events, the Picker Robots API directs the actions of the picking robots, ensuring that they efficiently retrieve and prepare items for shipment.\n\nThrough its functionalities, the Picker Robots API enhances the automation of order fulfillment processes, allowing for improved accuracy and speed in handling customer orders. By integrating with the robotic pickers, the API facilitates seamless communication and coordination, enabling the robots to operate in a synchronized manner that aligns with the demands of the warehouse operations. This integration not only streamlines workflows but also contributes to increased productivity and reduced operational costs in the fulfillment centers where it is implemented.",
+   "type": "SERVICE",
+   "community": 3,
+   "degree": 4
+  },
+  {
+   "title": "SAMUEL ADEYEMI",
+   "description": "Samuel Adeyemi is a key individual in the operational framework of the organization, recognized for his leadership and technical expertise. He serves as the leader of the Platform team, which is responsible for managing the Orion Event Bus, a critical component of the system's infrastructure. In this capacity, Adeyemi oversees the team's efforts to ensure the smooth functioning and reliability of the event bus, which plays a vital role in facilitating communication and data flow within the system.\n\nIn addition to his leadership role, Samuel Adeyemi has demonstrated his problem-solving capabilities by executing runbook RB-201. This specific runbook was implemented to address and resolve delays that were affecting the system's performance. His proactive approach in executing this runbook highlights his commitment to maintaining operational efficiency and his ability to respond effectively to challenges that arise within the technological environment.\n\nOverall, Samuel Adeyemi's contributions as both a leader and a problem-solver are instrumental in the successful operation of the Platform team and the Orion Event Bus, ensuring that the system operates smoothly and efficiently.",
+   "type": "PERSON",
+   "community": 5,
+   "degree": 2
+  },
+  {
+   "title": "RUNBOOK RB-201",
+   "description": "Runbook RB-201 is a documented procedure utilized by the Platform team to address specific operational challenges within the Orion Event Bus system. This runbook serves as a procedural guide that outlines the steps necessary to resolve issues, particularly when a broker is lost in the system. \n\nIn a recent incident, Samuel Adeyemi adhered to the guidelines set forth in Runbook RB-201 to effectively clear delays that arose due to the broker's loss. The runbook provides a structured approach to troubleshooting and rectifying such incidents, ensuring that the Platform team can maintain system integrity and minimize downtime. \n\nOverall, Runbook RB-201 is an essential resource for the Platform team, facilitating efficient incident management and operational continuity within the Orion Event Bus framework.",
+   "type": "RUNBOOK",
+   "community": 5,
+   "degree": 2
+  },
+  {
+   "title": "PLATFORM TEAM",
+   "description": "The Platform Team is a dedicated group responsible for the maintenance and enhancement of critical infrastructure and services within the organization. Their primary duties include the operation and upkeep of the Orion Event Bus, where they manage its functionality and reliability, ensuring that it meets the operational needs of the organization. Additionally, the team is tasked with adding brokers to the Orion Event Bus, which is essential for facilitating communication and data flow across various services.\n\nFurthermore, the Platform Team oversees the Hangar Kubernetes cluster, a vital component for hosting services. They ensure that all services running on this cluster operate smoothly, which involves monitoring performance, troubleshooting issues, and implementing improvements as necessary. Through their efforts, the Platform Team plays a crucial role in maintaining a robust and efficient technological environment that supports the organization's objectives.",
+   "type": "TEAM",
+   "community": 5,
+   "degree": 4
+  },
+  {
+   "title": "INCIDENT REVIEW INC-2305",
+   "description": "Incident review INC-2305 refers to the review process following the incident involving the Orion Event Bus and its impact on services.",
+   "type": "EVENT",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "BROKER",
+   "description": "A broker in the context of the Orion Event Bus is a component that facilitates message passing and event handling within the system.",
+   "type": "INFRASTRUCTURE",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "DISK REPLACEMENT",
+   "description": "Disk Replacement refers to the maintenance activity that led to the loss of a broker in the Orion Event Bus, causing delays in event processing.",
+   "type": "EVENT",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "ORDERPLACED",
+   "description": "",
+   "type": "",
+   "community": 3,
+   "degree": 4
+  },
+  {
+   "title": "LEDGER DB",
+   "description": "Ledger DB is a specialized PostgreSQL cluster designed to manage and store all payment transactions for Saffron Market. This database architecture consists of one primary node and two replicas, ensuring data redundancy and reliability. Unlike many other databases that may operate within a Kubernetes environment, Ledger DB runs on dedicated machines, which allows for optimized performance and security in handling financial transactions and records.\n\nThe primary function of Ledger DB is to maintain a comprehensive record of all payment transactions processed through the Payments Gateway. This includes both approved and declined transactions, providing a complete overview of the financial activities associated with Saffron Market. By storing every transaction, Ledger DB plays a crucial role in financial reporting, auditing, and transaction management, ensuring that all data is accurately captured and readily accessible for analysis and compliance purposes.",
+   "type": "DATABASE",
+   "community": 0,
+   "degree": 4
+  },
+  {
+   "title": "PAYMENTS TEAM",
+   "description": "The Payments Team is responsible for managing the Payments Gateway and is led by Arjun Mehta.",
+   "type": "TEAM",
+   "community": 0,
+   "degree": 2
+  },
+  {
+   "title": "ARJUN MEHTA",
+   "description": "Arjun Mehta is the leader of the Payments Team overseeing the Payments Gateway operations.",
+   "type": "PERSON",
+   "community": 0,
+   "degree": 1
+  },
+  {
+   "title": "PAYMENTSETTLED",
+   "description": "PaymentSettled events are published by the Payments Gateway to indicate the completion of payment transactions.",
+   "type": "EVENT",
+   "community": 0,
+   "degree": 2
+  },
+  {
+   "title": "TRANSACTION ROW",
+   "description": "Transaction rows are entries in Ledger DB that record the details of each approved or declined payment processed by the Payments Gateway.",
+   "type": "DATABASE",
+   "community": 0,
+   "degree": 1
+  },
+  {
+   "title": "CARD NETWORKS",
+   "description": "",
+   "type": "",
+   "community": 0,
+   "degree": 1
+  },
+  {
+   "title": "DRIVER APP",
+   "description": "The Driver App is an Android application specifically designed for Saffron Market drivers to efficiently manage their routes and deliveries. This application plays a crucial role in the logistics of Saffron Market by enabling drivers to optimize their delivery processes. One of its key features is the provision of live van positions, which are integrated with the Compass Route Planner. This functionality allows for real-time tracking and route adjustments, enhancing the overall efficiency of the delivery operations. Through the Driver App, Saffron Market drivers can ensure timely deliveries while effectively managing their daily routes.",
+   "type": "SERVICE",
+   "community": 3,
+   "degree": 3
+  },
+  {
+   "title": "COMPASS ROUTE PLANNER",
+   "description": "The Compass Route Planner is an essential service designed to optimize van routing and enhance delivery management. Each night, it computes the van routes for the following day, ensuring that all logistical considerations are accounted for. Once the routes are finalized, the Compass Route Planner publishes a RoutePlanned event to the Orion Event Bus, signaling that the routes are ready for use.\n\nIn addition to route planning, the Compass Route Planner plays a crucial role in managing van capacity. It provides vital information regarding van capacity to the Slot Booking Service, which is necessary for confirming delivery windows. This integration helps streamline the booking process and ensures that delivery schedules are adhered to efficiently.\n\nFurthermore, the Compass Route Planner supplies routing information directly to the Driver App. This feature is instrumental in facilitating effective delivery management, allowing drivers to navigate their routes with ease and efficiency. Overall, the Compass Route Planner serves as a comprehensive tool that enhances operational efficiency in the logistics and delivery sectors.",
+   "type": "SERVICE",
+   "community": 3,
+   "degree": 4
+  },
+  {
+   "title": "FIELD APPS TEAM",
+   "description": "The Field Apps team is responsible for the development and maintenance of the Driver App and is led by Kofi Boateng.",
+   "type": "TEAM",
+   "community": 3,
+   "degree": 2
+  },
+  {
+   "title": "KOFI BOATENG",
+   "description": "Kofi Boateng is the leader of the Field Apps team, overseeing the Driver App's development and operations.",
+   "type": "PERSON",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "STORAGE RELIABILITY TEAM",
+   "description": "The Storage Reliability team operates Ledger DB and is responsible for ensuring its reliability and performance.",
+   "type": "TEAM",
+   "community": 0,
+   "degree": 3
+  },
+  {
+   "title": "DANA OKAFOR",
+   "description": "Dana Okafor is the on-call lead of the Storage Reliability team, overseeing operations related to Ledger DB.",
+   "type": "PERSON",
+   "community": 0,
+   "degree": 1
+  },
+  {
+   "title": "RB-114",
+   "description": "Runbook RB-114 is the procedure followed by the Storage Reliability team when the primary node of Ledger DB fails, allowing for the promotion of a replica in about ninety seconds.",
+   "type": "RUNBOOK",
+   "community": 0,
+   "degree": 2
+  },
+  {
+   "title": "REPLICA",
+   "description": "The replicas are secondary servers in the Ledger DB PostgreSQL cluster that maintain copies of the primary node's data for redundancy and failover purposes.",
+   "type": "INFRASTRUCTURE",
+   "community": -1,
+   "degree": 1
+  },
+  {
+   "title": "PRIMARY NODE",
+   "description": "",
+   "type": "",
+   "community": -1,
+   "degree": 1
+  },
+  {
+   "title": "LOGISTICS TEAM",
+   "description": "The Logistics Team is a dedicated group responsible for overseeing critical operational services within the organization. Led by Priya Nair, the team manages the Slot Booking Service, ensuring efficient scheduling and resource allocation. In addition to this, the Logistics Team also owns and operates the Compass Route Planner, which is integral to optimizing routing and logistics processes. Through these responsibilities, the team plays a vital role in enhancing operational efficiency and supporting the overall logistics framework of the organization.",
+   "type": "TEAM",
+   "community": 3,
+   "degree": 3
+  },
+  {
+   "title": "VAN ROUTES",
+   "description": "Van routes are the computed paths for the vans that are generated by the Compass Route Planner for the next day.",
+   "type": "DATABASE",
+   "community": -1,
+   "degree": 0
+  },
+  {
+   "title": "LIVE VAN POSITIONS",
+   "description": "Live van positions are the real-time locations of the vans provided to the Compass Route Planner by the Driver App.)<|COMPLETE|>",
+   "type": "DATABASE",
+   "community": -1,
+   "degree": 0
+  },
+  {
+   "title": "PRIYA NAIR",
+   "description": "Priya Nair is the leader of the Logistics team overseeing the Slot Booking Service.",
+   "type": "PERSON",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "HANGAR KUBERNETES CLUSTER",
+   "description": "The Hangar Kubernetes cluster is a vital infrastructure component that supports the operations of Saffron Market by hosting its stateless services. This cluster serves as the foundational platform for several key services within the market, ensuring they operate efficiently and effectively. Specifically, the Hangar Kubernetes cluster is responsible for running the Catalog Service, which manages the inventory and product listings, as well as the Checkout Service, which facilitates the purchasing process for customers. Additionally, it supports the Slot Booking Service, which allows users to reserve time slots for various activities or services offered by Saffron Market. Overall, the Hangar Kubernetes cluster plays a crucial role in the seamless functioning of these essential services, contributing to the overall performance and reliability of Saffron Market's operations.",
+   "type": "INFRASTRUCTURE",
+   "community": 5,
+   "degree": 7
+  },
+  {
+   "title": "DELIVERY WINDOW",
+   "description": "A delivery window is a reserved time slot for delivery that shoppers can book using the Slot Booking Service.",
+   "type": "SERVICE",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "BASIL RECOMMENDER",
+   "description": "The Basil Recommender is a service that suggests products to shoppers based on their preferences and behaviors.",
+   "type": "SERVICE",
+   "community": 1,
+   "degree": 5
+  },
+  {
+   "title": "DISCOVERY TEAM",
+   "description": "The Discovery Team is a specialized group tasked with the development, maintenance, and operational management of several key services within the organization. One of their primary responsibilities is the Lantern Search Indexer, which they ensure is effectively integrated with other services to enhance functionality and user experience. Additionally, the team oversees the Basil Recommender service, focusing on its continuous improvement and reliability.\n\nFurthermore, the Discovery Team owns the Catalog Service, which is a critical component of their portfolio. This service is managed and operated under the leadership of Tomas Rivera, who guides the team in its efforts to optimize the service's performance and ensure it meets the needs of users. Through their multifaceted responsibilities, the Discovery Team plays a vital role in the organization's technological ecosystem, contributing to the seamless operation and enhancement of various services.",
+   "type": "TEAM",
+   "community": 1,
+   "degree": 4
+  },
+  {
+   "title": "BASKET",
+   "description": "The Basket is a service that holds the items a shopper intends to purchase, which the Basil Recommender interacts with to suggest additional products.",
+   "type": "SERVICE",
+   "community": 1,
+   "degree": 1
+  },
+  {
+   "title": "PANTRY DB",
+   "description": "Pantry DB is a specialized database designed to manage inventory and stock information effectively. Unlike many other databases, it does not operate on the Hangar Kubernetes cluster; instead, it runs on dedicated machines, ensuring optimized performance and reliability for its specific functions. Additionally, Pantry DB serves as a document database utilized by the Catalog Service, where it plays a crucial role in storing product information. This dual functionality highlights Pantry DB's importance in both inventory management and product cataloging, making it an essential component of the overall system architecture.",
+   "type": "DATABASE",
+   "community": 1,
+   "degree": 2
+  },
+  {
+   "title": "TOMAS RIVERA",
+   "description": "Tomas Rivera is the leader of the Discovery team that manages the Catalog Service.",
+   "type": "PERSON",
+   "community": 1,
+   "degree": 1
+  },
+  {
+   "title": "PRODUCTUPDATED EVENT",
+   "description": "The ProductUpdated event is published by the Catalog Service whenever there is a change in product information.",
+   "type": "EVENT",
+   "community": 1,
+   "degree": 2
+  },
+  {
+   "title": "WAREHOUSE AUTOMATION TEAM",
+   "description": "The Warehouse Automation team oversees the Picker Robots API and is responsible for the operation of picking robots in the warehouses.",
+   "type": "TEAM",
+   "community": 3,
+   "degree": 2
+  },
+  {
+   "title": "INGRID LARSEN",
+   "description": "Ingrid Larsen is the leader of the Warehouse Automation team, managing the Picker Robots API and its operations.",
+   "type": "PERSON",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "SAFFRON MARKET WAREHOUSES",
+   "description": "The Saffron Market warehouses are the physical locations where the picking robots operate under the control of the Picker Robots API.)<|COMPLETE|>",
+   "type": "INFRASTRUCTURE",
+   "community": -1,
+   "degree": 0
+  },
+  {
+   "title": "LANTERN SEARCH INDEXER",
+   "description": "The Lantern Search Indexer builds the search index for the Saffron Market app, ensuring that updates are reflected in real-time in the search bar.",
+   "type": "SERVICE",
+   "community": 1,
+   "degree": 5
+  },
+  {
+   "title": "SAFFRON MARKET APP",
+   "description": "The Saffron Market app is an application that allows users to search for products and view allergen information.",
+   "type": "SERVICE",
+   "community": 1,
+   "degree": 1
+  },
+  {
+   "title": "PRODUCTUPDATED",
+   "description": "",
+   "type": "",
+   "community": 1,
+   "degree": 2
+  },
+  {
+   "title": "APACHE KAFKA",
+   "description": "",
+   "type": "",
+   "community": 3,
+   "degree": 1
+  },
+  {
+   "title": "STORE FRONT TEAM",
+   "description": "The Storefront team is responsible for the Checkout Service and is led by Mei Tanaka.",
+   "type": "TEAM",
+   "community": 2,
+   "degree": 2
+  },
+  {
+   "title": "MEI TANAKA",
+   "description": "Mei Tanaka is the leader of the Storefront team that owns the Checkout Service.",
+   "type": "PERSON",
+   "community": 2,
+   "degree": 1
+  }
+ ],
+ "edges": [
+  {
+   "source": "PRICING ENGINE",
+   "target": "CATALOG SERVICE",
+   "description": "The Pricing Engine reads product data from the Catalog Service to compute prices and promotions",
+   "weight": 8.0
+  },
+  {
+   "source": "PRICING ENGINE",
+   "target": "CHECKOUT SERVICE",
+   "description": "The Checkout Service requests the final basket total from the Pricing Engine before completing the order",
+   "weight": 8.0
+  },
+  {
+   "source": "PRICING ENGINE",
+   "target": "PRICING TEAM",
+   "description": "The Pricing Team owns and manages the Pricing Engine",
+   "weight": 9.0
+  },
+  {
+   "source": "PRICING ENGINE",
+   "target": "PRICECHANGED",
+   "description": "The Pricing Engine publishes PriceChanged events to notify changes in pricing",
+   "weight": 7.0
+  },
+  {
+   "source": "PRICING ENGINE",
+   "target": "SAFFRON MARKET",
+   "description": "The Pricing Engine computes prices and promotions for every product at Saffron Market",
+   "weight": 1.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "BASIL RECOMMENDER",
+   "description": "The Basil Recommender reads product data from the Catalog Service to generate relevant product suggestions for shoppers.",
+   "weight": 9.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "PANTRY DB",
+   "description": "The Catalog Service uses Pantry DB to store its product information.",
+   "weight": 8.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "PRODUCTUPDATED EVENT",
+   "description": "The Catalog Service publishes the ProductUpdated event whenever product information changes.",
+   "weight": 9.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "DISCOVERY TEAM",
+   "description": "The Discovery team owns and manages the Catalog Service.",
+   "weight": 9.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "HANGAR KUBERNETES CLUSTER",
+   "description": "The Catalog Service is hosted on the Hangar Kubernetes cluster, utilizing its infrastructure to operate.",
+   "weight": 8.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "SAFFRON MARKET",
+   "description": "The Catalog Service manages the product list for Saffron Market, providing essential product information.",
+   "weight": 1.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "PICKER ROBOTS API",
+   "description": "The Picker Robots API reports stock counts back to the Catalog Service to update inventory levels.",
+   "weight": 8.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "LANTERN SEARCH INDEXER",
+   "description": "The Catalog Service sends updates to the Lantern Search Indexer, which reflects changes in allergen information in the search index.",
+   "weight": 8.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "ORION EVENT BUS",
+   "description": "The Catalog Service communicates product updates through the Orion Event Bus, which are then consumed by the Lantern Search Indexer.",
+   "weight": 1.0
+  },
+  {
+   "source": "CATALOG SERVICE",
+   "target": "PRODUCTUPDATED",
+   "description": "The Catalog Service generates ProductUpdated events whenever there is a change in product information, which is then consumed by the Lantern Search Indexer.",
+   "weight": 1.0
+  },
+  {
+   "source": "CHECKOUT SERVICE",
+   "target": "HANGAR KUBERNETES CLUSTER",
+   "description": "The Checkout Service runs on the Hangar Kubernetes cluster",
+   "weight": 1.0
+  },
+  {
+   "source": "CHECKOUT SERVICE",
+   "target": "PAYMENTS GATEWAY",
+   "description": "The Checkout Service calls the Payments Gateway to process payment approvals for orders",
+   "weight": 8.0
+  },
+  {
+   "source": "CHECKOUT SERVICE",
+   "target": "ORDERPLACED",
+   "description": "The Checkout Service publishes the OrderPlaced event to indicate a successful transaction",
+   "weight": 7.0
+  },
+  {
+   "source": "CHECKOUT SERVICE",
+   "target": "STORE FRONT TEAM",
+   "description": "The Storefront team owns and manages the Checkout Service",
+   "weight": 9.0
+  },
+  {
+   "source": "CHECKOUT SERVICE",
+   "target": "SAFFRON MARKET",
+   "description": "The Checkout Service operates within the Saffron Market platform to process shopper transactions",
+   "weight": 1.0
+  },
+  {
+   "source": "PRICING TEAM",
+   "target": "HANNAH WEISS",
+   "description": "Hannah Weiss is the leader of the Pricing Team",
+   "weight": 9.0
+  },
+  {
+   "source": "PRICECHANGED",
+   "target": "ORION EVENT BUS",
+   "description": "PriceChanged events are sent to the Orion Event Bus for distribution to other systems",
+   "weight": 1.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "SENTINEL FRAUD SCORER",
+   "description": "The Sentinel Fraud Scorer reads order history data from the Orion Event Bus to calculate risk scores.",
+   "weight": 8.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "SLOT BOOKING SERVICE",
+   "description": "The Slot Booking Service consumes events from the Orion Event Bus to function effectively.",
+   "weight": 8.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "PICKER ROBOTS API",
+   "description": "The Picker Robots API consumes events from the Orion Event Bus to operate the picking robots based on order placements.",
+   "weight": 8.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "PLATFORM TEAM",
+   "description": "The Orion Event Bus is a critical component managed by the Platform Team, which is tasked with its maintenance and improvement. This includes the addition of brokers to enhance the performance of the event bus, ensuring that it operates efficiently. The Platform Team not only oversees the operational aspects of the Orion Event Bus but also focuses on its reliability and overall functionality. Their responsibilities encompass both the technical management and the strategic enhancements necessary to support the event bus's performance, making it a vital resource for the organization.",
+   "weight": 15.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "INCIDENT REVIEW INC-2305",
+   "description": "Incident review INC-2305 was initiated due to the issues experienced with the Orion Event Bus during the incident.",
+   "weight": 5.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "BROKER",
+   "description": "The broker is a critical infrastructure component of the Orion Event Bus that was lost during the incident, affecting service performance.",
+   "weight": 1.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "ORDERPLACED",
+   "description": "The OrderPlaced event is published to the Orion Event Bus for communication with other services",
+   "weight": 6.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "DISK REPLACEMENT",
+   "description": "The incident involving the Orion Event Bus was triggered by a disk replacement that resulted in the loss of a broker.",
+   "weight": 1.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "PAYMENTSETTLED",
+   "description": "PaymentSettled events are sent to the Orion Event Bus for further processing",
+   "weight": 1.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "DRIVER APP",
+   "description": "The Driver App sends DeliveryCompleted events to the Orion Event Bus after each drop-off.",
+   "weight": 9.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "COMPASS ROUTE PLANNER",
+   "description": "The Compass Route Planner publishes RoutePlanned events to the Orion Event Bus when routes are ready.",
+   "weight": 7.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "BASIL RECOMMENDER",
+   "description": "The Basil Recommender consumes OrderPlaced events from the Orion Event Bus to improve its product suggestions.",
+   "weight": 7.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "PRODUCTUPDATED EVENT",
+   "description": "The ProductUpdated event is sent to the Orion Event Bus for processing.",
+   "weight": 7.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "LANTERN SEARCH INDEXER",
+   "description": "The Lantern Search Indexer consumes events from the Orion Event Bus to update the search index in real-time.",
+   "weight": 9.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "SAFFRON MARKET",
+   "description": "Saffron Market utilizes the Orion Event Bus for company-wide messaging and event handling.",
+   "weight": 1.0
+  },
+  {
+   "source": "ORION EVENT BUS",
+   "target": "APACHE KAFKA",
+   "description": "The Orion Event Bus is built on Apache Kafka, utilizing its capabilities for event publishing and consumption.",
+   "weight": 1.0
+  },
+  {
+   "source": "SAFFRON MARKET",
+   "target": "HANGAR KUBERNETES CLUSTER",
+   "description": "The Hangar Kubernetes cluster hosts the services of Saffron Market, providing the necessary infrastructure for its operations.",
+   "weight": 1.0
+  },
+  {
+   "source": "SENTINEL FRAUD SCORER",
+   "target": "PAYMENTS GATEWAY",
+   "description": "The Payments Gateway relies on the Sentinel Fraud Scorer to obtain risk scores before approving payments",
+   "weight": 8.0
+  },
+  {
+   "source": "SENTINEL FRAUD SCORER",
+   "target": "RISK ANALYTICS TEAM",
+   "description": "The Risk Analytics team developed the Sentinel Fraud Scorer to assess payment risks using machine learning.",
+   "weight": 1.0
+  },
+  {
+   "source": "RISK ANALYTICS TEAM",
+   "target": "LUCIA ROMANO",
+   "description": "Lucia Romano leads the Risk Analytics team responsible for the development of the Sentinel Fraud Scorer.",
+   "weight": 9.0
+  },
+  {
+   "source": "PAYMENTS GATEWAY",
+   "target": "LEDGER DB",
+   "description": "The Payments Gateway records all transaction outcomes in Ledger DB, which is essential for payment processing",
+   "weight": 9.0
+  },
+  {
+   "source": "PAYMENTS GATEWAY",
+   "target": "PAYMENTS TEAM",
+   "description": "The Payments Team owns and manages the Payments Gateway",
+   "weight": 10.0
+  },
+  {
+   "source": "PAYMENTS GATEWAY",
+   "target": "PAYMENTSETTLED",
+   "description": "The Payments Gateway publishes PaymentSettled events to indicate the status of payment transactions",
+   "weight": 7.0
+  },
+  {
+   "source": "PAYMENTS GATEWAY",
+   "target": "CARD NETWORKS",
+   "description": "The Payments Gateway communicates with card networks to process payment transactions",
+   "weight": 8.0
+  },
+  {
+   "source": "PAYMENTS GATEWAY",
+   "target": "TRANSACTION ROW",
+   "description": "The Payments Gateway creates transaction rows in Ledger DB for each payment processed",
+   "weight": 1.0
+  },
+  {
+   "source": "SLOT BOOKING SERVICE",
+   "target": "PICKER ROBOTS API",
+   "description": "The Slot Booking Service and Picker Robots API are related as they both rely on timely event processing from the Orion Event Bus.",
+   "weight": 5.0
+  },
+  {
+   "source": "SLOT BOOKING SERVICE",
+   "target": "COMPASS ROUTE PLANNER",
+   "description": "The Slot Booking Service queries the Compass Route Planner for van capacity before confirming delivery windows.",
+   "weight": 7.0
+  },
+  {
+   "source": "SLOT BOOKING SERVICE",
+   "target": "LOGISTICS TEAM",
+   "description": "The Logistics team owns and manages the Slot Booking Service.",
+   "weight": 9.0
+  },
+  {
+   "source": "SLOT BOOKING SERVICE",
+   "target": "HANGAR KUBERNETES CLUSTER",
+   "description": "The Slot Booking Service is hosted on the Hangar Kubernetes cluster, utilizing its infrastructure to operate.",
+   "weight": 8.0
+  },
+  {
+   "source": "SLOT BOOKING SERVICE",
+   "target": "ORDERPLACED",
+   "description": "The Slot Booking Service consumes OrderPlaced events to process delivery reservations.",
+   "weight": 8.0
+  },
+  {
+   "source": "SLOT BOOKING SERVICE",
+   "target": "DELIVERY WINDOW",
+   "description": "The Slot Booking Service allows shoppers to reserve a delivery window through its functionality.",
+   "weight": 1.0
+  },
+  {
+   "source": "PICKER ROBOTS API",
+   "target": "WAREHOUSE AUTOMATION TEAM",
+   "description": "The Warehouse Automation team owns and manages the Picker Robots API, ensuring its functionality in the warehouses.",
+   "weight": 9.0
+  },
+  {
+   "source": "SAMUEL ADEYEMI",
+   "target": "RUNBOOK RB-201",
+   "description": "Samuel Adeyemi executed runbook RB-201 to address the delays caused by the incident with the Orion Event Bus.",
+   "weight": 8.0
+  },
+  {
+   "source": "SAMUEL ADEYEMI",
+   "target": "PLATFORM TEAM",
+   "description": "Samuel Adeyemi is the leader of the Platform team responsible for the Orion Event Bus.",
+   "weight": 8.0
+  },
+  {
+   "source": "RUNBOOK RB-201",
+   "target": "PLATFORM TEAM",
+   "description": "The Platform team follows runbook RB-201 when a broker is lost in the Orion Event Bus system.",
+   "weight": 7.0
+  },
+  {
+   "source": "PLATFORM TEAM",
+   "target": "HANGAR KUBERNETES CLUSTER",
+   "description": "The Platform team operates the Hangar Kubernetes cluster, ensuring the services hosted on it function correctly.",
+   "weight": 9.0
+  },
+  {
+   "source": "ORDERPLACED",
+   "target": "BASIL RECOMMENDER",
+   "description": "The OrderPlaced event is used to train the Basil Recommender, enhancing its ability to suggest products.",
+   "weight": 1.0
+  },
+  {
+   "source": "LEDGER DB",
+   "target": "STORAGE RELIABILITY TEAM",
+   "description": "The Storage Reliability team operates and maintains Ledger DB, ensuring its reliability and performance.",
+   "weight": 9.0
+  },
+  {
+   "source": "LEDGER DB",
+   "target": "RB-114",
+   "description": "Runbook RB-114 is specifically designed for handling failures in Ledger DB's primary node.",
+   "weight": 1.0
+  },
+  {
+   "source": "LEDGER DB",
+   "target": "HANGAR KUBERNETES CLUSTER",
+   "description": "Ledger DB does not run on the Hangar Kubernetes cluster, indicating a separation of infrastructure for database management.",
+   "weight": 3.0
+  },
+  {
+   "source": "PAYMENTS TEAM",
+   "target": "ARJUN MEHTA",
+   "description": "Arjun Mehta is the leader of the Payments Team, responsible for the Payments Gateway",
+   "weight": 9.0
+  },
+  {
+   "source": "DRIVER APP",
+   "target": "COMPASS ROUTE PLANNER",
+   "description": "The Compass Route Planner receives live van positions from the Driver App to compute routes.",
+   "weight": 1.0
+  },
+  {
+   "source": "DRIVER APP",
+   "target": "FIELD APPS TEAM",
+   "description": "The Field Apps team is responsible for the development and maintenance of the Driver App.",
+   "weight": 7.0
+  },
+  {
+   "source": "COMPASS ROUTE PLANNER",
+   "target": "LOGISTICS TEAM",
+   "description": "The Logistics team owns and manages the Compass Route Planner service.",
+   "weight": 8.0
+  },
+  {
+   "source": "FIELD APPS TEAM",
+   "target": "KOFI BOATENG",
+   "description": "Kofi Boateng leads the Field Apps team that manages the Driver App.",
+   "weight": 1.0
+  },
+  {
+   "source": "STORAGE RELIABILITY TEAM",
+   "target": "DANA OKAFOR",
+   "description": "Dana Okafor is the on-call lead responsible for the operations of the Storage Reliability team.",
+   "weight": 8.0
+  },
+  {
+   "source": "STORAGE RELIABILITY TEAM",
+   "target": "RB-114",
+   "description": "The Storage Reliability team follows runbook RB-114 to manage failures of the primary node in Ledger DB.",
+   "weight": 7.0
+  },
+  {
+   "source": "REPLICA",
+   "target": "PRIMARY NODE",
+   "description": "The replicas serve as backup servers to the primary node in the Ledger DB cluster, ensuring data availability in case of primary node failure.",
+   "weight": 1.0
+  },
+  {
+   "source": "LOGISTICS TEAM",
+   "target": "PRIYA NAIR",
+   "description": "Priya Nair is the leader of the Logistics team that oversees the Slot Booking Service.",
+   "weight": 8.0
+  },
+  {
+   "source": "HANGAR KUBERNETES CLUSTER",
+   "target": "PANTRY DB",
+   "description": "Pantry DB does not run on the Hangar Kubernetes cluster, indicating a separation of infrastructure for database management.",
+   "weight": 1.0
+  },
+  {
+   "source": "BASIL RECOMMENDER",
+   "target": "DISCOVERY TEAM",
+   "description": "The Discovery team owns and manages the Basil Recommender service, ensuring its functionality and updates.",
+   "weight": 8.0
+  },
+  {
+   "source": "BASIL RECOMMENDER",
+   "target": "BASKET",
+   "description": "The Basil Recommender suggests products to add to the Basket based on the shopper's preferences and previous OrderPlaced events.",
+   "weight": 1.0
+  },
+  {
+   "source": "DISCOVERY TEAM",
+   "target": "TOMAS RIVERA",
+   "description": "Tomas Rivera is the leader of the Discovery team responsible for the Catalog Service.",
+   "weight": 8.0
+  },
+  {
+   "source": "DISCOVERY TEAM",
+   "target": "LANTERN SEARCH INDEXER",
+   "description": "The Discovery team owns and maintains the Lantern Search Indexer, ensuring its functionality and integration.",
+   "weight": 7.0
+  },
+  {
+   "source": "WAREHOUSE AUTOMATION TEAM",
+   "target": "INGRID LARSEN",
+   "description": "Ingrid Larsen leads the Warehouse Automation team, which is responsible for the Picker Robots API.",
+   "weight": 1.0
+  },
+  {
+   "source": "LANTERN SEARCH INDEXER",
+   "target": "SAFFRON MARKET APP",
+   "description": "The Lantern Search Indexer builds the search index for the Saffron Market app, allowing users to see updated product information.",
+   "weight": 8.0
+  },
+  {
+   "source": "LANTERN SEARCH INDEXER",
+   "target": "PRODUCTUPDATED",
+   "description": "The Lantern Search Indexer consumes ProductUpdated events to update the search index with the latest product information.",
+   "weight": 9.0
+  },
+  {
+   "source": "STORE FRONT TEAM",
+   "target": "MEI TANAKA",
+   "description": "Mei Tanaka is the leader of the Storefront team responsible for the Checkout Service",
+   "weight": 9.0
+  }
+ ],
+ "communities": [
+  {
+   "id": 0,
+   "title": "Saffron Market Payment Processing Community"
+  },
+  {
+   "id": 1,
+   "title": "Saffron Market Ecosystem"
+  },
+  {
+   "id": 2,
+   "title": "Saffron Market Pricing and Checkout Community"
+  },
+  {
+   "id": 3,
+   "title": "Saffron Market Logistics Community"
+  },
+  {
+   "id": 4,
+   "title": "Risk Analytics Team and Sentinel Fraud Scorer"
+  },
+  {
+   "id": 5,
+   "title": "Saffron Market and Hangar Kubernetes Cluster"
+  }
+ ],
+ "chunks": [
+  {
+   "id": "c438071fb02baff15d2a64afa87ab2b44ce8fdc4aa8b004fcf4112c57bb7a432b7d3cf28e2193fb70c2d0a05ba28e5338669ca782f09008070242da79f38992a",
+   "text": "Pricing Engine. The Pricing Engine computes prices and promotions for every product at Saffron Market. It reads product data from the Catalog Service. The Checkout Service asks the Pricing Engine for the final basket total. The Pricing Engine is owned by the Pricing team, which is led by Hannah Weiss. It publishes PriceChanged events to the Orion Event Bus.\n"
+  },
+  {
+   "id": "3f38a0494054737d21bbfec25b7de13f55bac664bc4ac88ff94ad53b533f40a7620853ca0188decb95ef5aeedc9cbaeb92d5689eb7df1cd57da58f73703896da",
+   "text": "Sentinel Fraud Scorer. The Sentinel Fraud Scorer is a machine-learning model that gives each payment a risk score between 0 and 1. It was trained by the Risk Analytics team, which is led by Lucia Romano. The Sentinel Fraud Scorer reads order history from the Orion Event Bus. It is called by the Payments Gateway before every approval.\n"
+  },
+  {
+   "id": "1139d773994ea2f4ec6ed4f98a828b5f9e649eb598190445c027ac2aea4b230402a1f887ca3fc0e37e7d6d5361a0042cd0f97e0759d30478d2a354122656b7a9",
+   "text": "Incident review INC-2305. On 12 May a broker of the Orion Event Bus was lost during a disk replacement. OrderPlaced events were delayed by six minutes. The Slot Booking Service showed stale delivery windows and the Picker Robots API started picking late. Samuel Adeyemi ran runbook RB-201 and the delay cleared. As a follow-up the Platform team added a fourth broker.\n"
+  },
+  {
+   "id": "4a350467427a89bd8d345b97fd8a06f9f9242380369e2ce3b72d7f872d77797e2637f76f6b9f6b446fd5f4b75ec98a44f2d6bbd6fc821bfe8aebd25c71caa647",
+   "text": "Payments Gateway. The Payments Gateway talks to the card networks on behalf of Saffron Market. Before it approves a payment it asks the Sentinel Fraud Scorer for a risk score. Every approved or declined payment is recorded as a transaction row in Ledger DB. If that database write fails, the Payments Gateway refuses the payment. The Payments Gateway is owned by the Payments team, which is led by Arjun Mehta. It publishes PaymentSettled events to the Orion Event Bus.\n"
+  },
+  {
+   "id": "64611b59f5e61b894f5df8416eaf5792b2ddb9e1636271b6e2456a6f540ed8b5eb1bebd2c835236c7c1c6b0cbac032fe7505367b178316685d1388e48a83a321",
+   "text": "Driver App. The Driver App is the Android app that Saffron Market drivers use on the road. It receives its route from the Compass Route Planner. After each drop-off it sends a DeliveryCompleted event to the Orion Event Bus. The Driver App is owned by the Field Apps team, which is led by Kofi Boateng.\n"
+  },
+  {
+   "id": "e0b791c776f4d589ecb46d474381e83729283687bf073d259363cb8094b0706e6db69835659594f93483e460aa41e356eeec1da1719f919ef2da0e040828291c",
+   "text": "Ledger DB. Ledger DB is the PostgreSQL cluster that stores every payment transaction at Saffron Market. It has one primary node and two replicas. Ledger DB is operated by the Storage Reliability team. The on-call lead of the Storage Reliability team is Dana Okafor. When the primary node fails, the Storage Reliability team follows runbook RB-114, which promotes a replica in about ninety seconds.\n"
+  },
+  {
+   "id": "fb280c0793b073221f72cf682ec5ef44cf9965df38a6db6490f9b77d69e8d8c8ffaadf3a056d8cc17ccca49251304c79af270b8978925df8553c0923a74cfc98",
+   "text": "Compass Route Planner. The Compass Route Planner computes the van routes for the next day every night. It receives live van positions from the Driver App. When the routes are ready it publishes a RoutePlanned event to the Orion Event Bus. The Compass Route Planner is owned by the Logistics team.\n"
+  },
+  {
+   "id": "ce4adf4caf6f239d794876879afb08a33b31a07f153d1c65cca6ed1c8f170b76237f458c711c57d4a4e120c7d736162e8ce69bccbbef8d4ae207cc7fc9ed8ccf",
+   "text": "Slot Booking Service. The Slot Booking Service lets a shopper reserve a delivery window. It consumes OrderPlaced events from the Orion Event Bus. Before it confirms a window, it asks the Compass Route Planner how much van capacity is left. The Slot Booking Service is owned by the Logistics team, which is led by Priya Nair. It runs on the Hangar Kubernetes cluster.\n"
+  },
+  {
+   "id": "4bd9d09c617c252cf579c6d1ba3b9204d152f06bccf5624a99005451176a94d83890e8d00ff0fccc5535d3ff936c3d9de6e2c0268c759cfd3d27fc74f7c84aa2",
+   "text": "Basil Recommender. The Basil Recommender suggests products a shopper may want to add to the basket. It is trained every night on OrderPlaced events that it consumes from the Orion Event Bus, and it reads product data from the Catalog Service. The Basil Recommender is owned by the Discovery team.\n"
+  },
+  {
+   "id": "c97c8cf7d39d6390b62d20f2570a18b200378695a21edf0e9fb72048a0d3b828b9a2753d579c47de1265bea3372d5058b8a1e0bb73eacc18bb4a1fff0ab43ce6",
+   "text": "Catalog Service. The Catalog Service holds the product list of Saffron Market: names, photos, allergen information and shelf life. It stores its data in Pantry DB, a document database. Whenever a product changes, the Catalog Service publishes a ProductUpdated event to the Orion Event Bus. The Catalog Service is owned by the Discovery team, which is led by Tomas Rivera. It runs on the Hangar Kubernetes cluster.\n"
+  },
+  {
+   "id": "58f75741141d659297da6eacdde42ae53d02d5cded35bc6b61d33b068208552b0325ad32385bd1d41d730cda23e428d7c8ab27b33939d02bc7e42513973d9915",
+   "text": "Picker Robots API. The Picker Robots API controls the picking robots in the Saffron Market warehouses. It consumes OrderPlaced events from the Orion Event Bus and tells the robots which items to pick. It reports stock counts back to the Catalog Service. The Picker Robots API is owned by the Warehouse Automation team, which is led by Ingrid Larsen.\n"
+  },
+  {
+   "id": "331d390706c3ce69f6db1c8ccc7334425bbe58008ef4469faea953eadf9a6f0a6784b6d44c574c7a3223b0dba8b71f37e8c744a35387adba1456d48657d0e806",
+   "text": "Lantern Search Indexer. The Lantern Search Indexer builds the search index behind the search bar of the Saffron Market app. It consumes ProductUpdated events from the Orion Event Bus, so a change in the Catalog Service, such as new allergen information, reaches the search bar within a minute. The Lantern Search Indexer is owned by the Discovery team.\n"
+  },
+  {
+   "id": "7b4b4e0fb6991721b75a280fd35608430bd38e9b86b21455b6af4e5b51708b53fd3b88bf2a82dbaf3c10cfc28b67fc7ede0093e55d8ba04d9e71e713a5f0641e",
+   "text": "Hangar Kubernetes cluster. The Hangar Kubernetes cluster hosts the stateless services of Saffron Market, including the Checkout Service, the Catalog Service and the Slot Booking Service. The Hangar Kubernetes cluster is operated by the Platform team. Databases such as Ledger DB and Pantry DB do not run on Hangar; they run on dedicated machines.\n"
+  },
+  {
+   "id": "cd9d95ae569056fca03c775b4e6fa5176e89f0c296a85c68e26e94d832eaaedb8ed60f1d96b36286ac0f3e3dbeca54ac1515f381bb7129a92e6d3a2e450889b4",
+   "text": "Orion Event Bus. The Orion Event Bus is the company-wide message bus of Saffron Market, built on Apache Kafka. Almost every service publishes events to it or consumes events from it. The Orion Event Bus is operated by the Platform team, which is led by Samuel Adeyemi. When a broker is lost, the Platform team follows runbook RB-201.\n"
+  },
+  {
+   "id": "ebe94930668931ea36fb52e9627469ada39e9bcc722aac6011007c9381901263cff158e1aef411f844f9d5e3140a892d110c9a2ec47ecf983d065b38b6df90e7",
+   "text": "Checkout Service. The Checkout Service turns a shopper's basket into a paid order at Saffron Market. For the payment step it calls the Payments Gateway and waits for an approval. It asks the Pricing Engine for the final basket total. When an order is paid, the Checkout Service publishes an OrderPlaced event to the Orion Event Bus. The Checkout Service is owned by the Storefront team, which is led by Mei Tanaka. It runs on the Hangar Kubernetes cluster.\n"
+  }
+ ]
+}

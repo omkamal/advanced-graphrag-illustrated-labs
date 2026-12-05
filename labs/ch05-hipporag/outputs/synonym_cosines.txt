@@ -1,0 +1,7 @@
+model: text-embedding-3-small   threshold tau = 0.8
+  0.90  linked      Stanford University | Stanford
+  0.75  not linked  Thomas Sudhof | Sudhof
+  0.69  not linked  USA | United States
+  0.65  not linked  USA | Canada
+  0.25  not linked  Thomas Sudhof | Stanford University
+embedding tokens: 15

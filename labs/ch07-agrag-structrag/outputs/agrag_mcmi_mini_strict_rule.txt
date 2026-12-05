@@ -1,0 +1,22 @@
+query: How exposed is Acme Motors to the bankruptcy of Borealis Metals?
+embedding tokens: 97  filter call tokens: 103 + 7
+  sim 0.73  cost 0.14  Borealis Metals | filed for | bankruptcy
+  sim 0.68  cost 0.16  Acme Motors | buys aluminium from | Borealis Metals
+  sim 0.53  cost 0.23  Acme Motors | holds a stake in | Tallinn smelter
+  sim 0.51  cost 0.25  supply contract | names as sole supplier | Borealis Metals
+  sim 0.49  cost 0.25  Borealis Metals | was founded in | 1987
+  sim 0.47  cost 0.26  Acme Motors | signed | supply contract
+  sim 0.46  cost 0.27  Acme Motors | is headquartered in | Rotterdam
+  sim 0.44  cost 0.28  Borealis Metals | operates | Tallinn smelter
+  sim 0.17  cost 0.42  supply contract | contains | penalty clause
+  sim 0.09  cost 0.46  Rotterdam | is a port in | Netherlands
+top-5 mapped facts: [1, 0, 6, 3, 7]  kept by the LLM filter: [1, 0, 3]
+terminals: ['Acme Motors', 'Borealis Metals', 'bankruptcy', 'supply contract']
+influence: {'Borealis Metals': 1.155, 'Acme Motors': 0.831, 'supply contract': 0.785, 'bankruptcy': 0.615, 'Tallinn smelter': 0.219, 'penalty clause': 0.131, 'Rotterdam': 0.119, '1987': 0.115, 'Netherlands': 0.03}
+Steiner tree: [('Acme Motors', 'Borealis Metals'), ('Borealis Metals', 'supply contract'), ('bankruptcy', 'Borealis Metals')]
+stop: Acme Motors --signed--> supply contract  c/s = 0.34  vs  r(G) = 0.29
+final edges: 3  nodes: 4
+cycles: []
+  (Acme Motors, buys aluminium from, Borealis Metals)
+  (bankruptcy, filed for, Borealis Metals)
+  (Borealis Metals, names as sole supplier, supply contract)

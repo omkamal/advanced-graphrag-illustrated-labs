@@ -1,0 +1,120 @@
+{
+  "meter": {
+    "write": {
+      "llm": {
+        "calls": 26,
+        "input_tokens": 42187,
+        "output_tokens": 1359
+      },
+      "embedding": {
+        "calls": 29,
+        "input_tokens": 388,
+        "output_tokens": 0
+      }
+    }
+  },
+  "episodes": 6,
+  "nodes": 10,
+  "edges": 9,
+  "facts": [
+    {
+      "fact": "Dana Reyes is the CTO of Meridian Labs.",
+      "name": "IS",
+      "source": "Dana Reyes",
+      "target": "CTO of Meridian Labs",
+      "valid_at": "2026-02-02",
+      "invalid_at": "2026-03-01",
+      "created_at": "2026-12-04",
+      "expired_at": "2026-12-04",
+      "episodes": 1
+    },
+    {
+      "fact": "Lena Ortiz is based in Lisbon.",
+      "name": "BASED_IN",
+      "source": "Lena Ortiz",
+      "target": "Lisbon",
+      "valid_at": "2026-02-02",
+      "invalid_at": "2026-03-09",
+      "created_at": "2026-12-04",
+      "expired_at": "2026-12-04",
+      "episodes": 1
+    },
+    {
+      "fact": "Lena Ortiz manages the Meridian Labs account.",
+      "name": "MANAGES",
+      "source": "Lena Ortiz",
+      "target": "Meridian Labs",
+      "valid_at": "2026-02-02",
+      "invalid_at": "-",
+      "created_at": "2026-12-04",
+      "expired_at": "-",
+      "episodes": 1
+    },
+    {
+      "fact": "Lena prefers client calls before 10 am.",
+      "name": "PREFERS_CALLS_BEFORE",
+      "source": "Lena Ortiz",
+      "target": "Atlas",
+      "valid_at": "2026-02-02",
+      "invalid_at": "2026-03-09",
+      "created_at": "2026-12-04",
+      "expired_at": "2026-12-04",
+      "episodes": 1
+    },
+    {
+      "fact": "Lena's main contact at Meridian Labs is Dana Reyes.",
+      "name": "HAS_CONTACT",
+      "source": "Lena Ortiz",
+      "target": "Dana Reyes",
+      "valid_at": "2026-02-02",
+      "invalid_at": "-",
+      "created_at": "2026-12-04",
+      "expired_at": "-",
+      "episodes": 1
+    },
+    {
+      "fact": "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO.",
+      "name": "JOINED",
+      "source": "Dana Reyes",
+      "target": "Helio Systems",
+      "valid_at": "2026-03-01",
+      "invalid_at": "-",
+      "created_at": "2026-12-04",
+      "expired_at": "-",
+      "episodes": 1
+    },
+    {
+      "fact": "Priya Raman has been the CTO of Meridian Labs since March 2026.",
+      "name": "HAS_POSITION",
+      "source": "Priya Raman",
+      "target": "Meridian Labs",
+      "valid_at": "2026-03-01",
+      "invalid_at": "-",
+      "created_at": "2026-12-04",
+      "expired_at": "-",
+      "episodes": 1
+    },
+    {
+      "fact": "Lena moved from Lisbon to Berlin last week and is based in Berlin now.",
+      "name": "LIVES_IN",
+      "source": "Lena Ortiz",
+      "target": "Berlin",
+      "valid_at": "2026-03-09",
+      "invalid_at": "-",
+      "created_at": "2026-12-04",
+      "expired_at": "-",
+      "episodes": 1
+    },
+    {
+      "fact": "Lena prefers client calls in the afternoon, after 2 pm.",
+      "name": "PREFERS_CLIENT_CALLS_IN",
+      "source": "Lena Ortiz",
+      "target": "Atlas",
+      "valid_at": "2026-03-09",
+      "invalid_at": "-",
+      "created_at": "2026-12-04",
+      "expired_at": "-",
+      "episodes": 1
+    }
+  ]
+}

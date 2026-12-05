@@ -1,0 +1,127 @@
+{
+  "answers": {
+    "q1": {
+      "graphiti": [
+        "Priya Raman has been the CTO since March 2026.",
+        "ok"
+      ],
+      "mem0": [
+        "Priya Raman since March 2026.",
+        "ok"
+      ],
+      "classic": [
+        "Priya Raman is the CTO of Meridian Labs.",
+        "ok"
+      ]
+    },
+    "q2": {
+      "graphiti": [
+        "not in memory",
+        "MISS"
+      ],
+      "mem0": [
+        "Dana Reyes is the CTO of Helio Systems.",
+        "ok"
+      ],
+      "classic": [
+        "Helio Systems",
+        "ok"
+      ]
+    },
+    "q3": {
+      "graphiti": [
+        "After 2 pm.",
+        "ok"
+      ],
+      "mem0": [
+        "After 2 pm.",
+        "ok"
+      ],
+      "classic": [
+        "After 2 pm in the afternoon.",
+        "ok"
+      ]
+    },
+    "q4": {
+      "graphiti": [
+        "Lena is based in Berlin now.",
+        "ok"
+      ],
+      "mem0": [
+        "Lena is based in Berlin.",
+        "ok"
+      ],
+      "classic": [
+        "Based in Berlin now.",
+        "ok"
+      ]
+    },
+    "q5": {
+      "graphiti": [
+        "Dana Reyes was the CTO of Meridian Labs.",
+        "ok"
+      ],
+      "mem0": [
+        "not in memory",
+        "MISS"
+      ],
+      "classic": [
+        "not in memory",
+        "MISS"
+      ]
+    }
+  },
+  "tokens": {
+    "Graphiti 0.32.1": {
+      "write": [
+        26,
+        42187,
+        1359,
+        388
+      ],
+      "query": [
+        0,
+        0,
+        0,
+        43
+      ]
+    },
+    "Mem0 2.2.1": {
+      "write": [
+        6,
+        47552,
+        385,
+        552
+      ],
+      "query": [
+        0,
+        0,
+        0,
+        58
+      ]
+    },
+    "Mem0 1.0.11 + graph": {
+      "write": [
+        30,
+        22297,
+        2905,
+        273
+      ],
+      "query": [
+        5,
+        789,
+        144,
+        63
+      ]
+    }
+  },
+  "answer_meter": {
+    "answer": {
+      "llm": {
+        "calls": 15,
+        "input_tokens": 2442,
+        "output_tokens": 101
+      }
+    }
+  }
+}

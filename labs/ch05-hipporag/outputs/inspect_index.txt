@@ -1,0 +1,17 @@
+nodes:
+  0 phrase  alzheimer s disease
+  1 phrase  california
+  2 phrase  molecular basis of alzheimer s disease
+  3 phrase  professor
+  4 phrase  stanford university
+  5 phrase  sudhof
+  6 phrase  sudhof s lab
+  7 phrase  thomas sudhof
+  8 passage Thomas Sudhof is a professor at Stanford University.
+  9 passage Sudhof's lab studies the molecular basis of Alzheimer's dise
+  10 passage Stanford University is located in California.
+synonymy edges (weight = cosine similarity):
+  sudhof <-> sudhof s lab  0.83
+recognition-memory filter reply:
+  {"fact":[["sudhof","studies","molecular basis of alzheimer s disease"],["sudhof s lab","studies","alzheimer s disease"],["thomas sudhof","works at","stanford university"],["thomas sudhof","is a","professor"]]}
+  usage: {"prompt_tokens": 2815, "completion_tokens": 73, "finish_reason": "stop"}

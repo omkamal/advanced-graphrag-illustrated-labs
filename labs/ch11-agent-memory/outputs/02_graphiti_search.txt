@@ -1,0 +1,61 @@
+RECIPE 1  search(): hybrid facts, RRF
+q1  Who is the CTO of Meridian Labs?
+  Dana Reyes is the CTO of Meridian Labs.                       2026-02-02 .. 2026-03-01
+  Priya Raman has been the CTO of Meridian Labs since March 20  2026-03-01 .. -
+  Dana Reyes left Meridian Labs in March 2026 and joined Helio  2026-03-01 .. -
+  Lena Ortiz manages the Meridian Labs account.                 2026-02-02 .. -
+q2  Where does Dana Reyes work?
+  Dana Reyes is the CTO of Meridian Labs.                       2026-02-02 .. 2026-03-01
+  Lena's main contact at Meridian Labs is Dana Reyes.           2026-02-02 .. -
+  Dana Reyes left Meridian Labs in March 2026 and joined Helio  2026-03-01 .. -
+  Lena Ortiz manages the Meridian Labs account.                 2026-02-02 .. -
+q3  When does Lena prefer client calls?
+  Lena prefers client calls before 10 am.                       2026-02-02 .. 2026-03-09
+  Lena prefers client calls in the afternoon, after 2 pm.       2026-03-09 .. -
+  Lena's main contact at Meridian Labs is Dana Reyes.           2026-02-02 .. -
+  Priya Raman has been the CTO of Meridian Labs since March 20  2026-03-01 .. -
+q4  Where is Lena based?
+  Lena Ortiz is based in Lisbon.                                2026-02-02 .. 2026-03-09
+  Lena moved from Lisbon to Berlin last week and is based in B  2026-03-09 .. -
+  Lena's main contact at Meridian Labs is Dana Reyes.           2026-02-02 .. -
+  Priya Raman has been the CTO of Meridian Labs since March 20  2026-03-01 .. -
+q5  Who was the CTO of Meridian Labs in February 2026?
+  Priya Raman has been the CTO of Meridian Labs since March 20  2026-03-01 .. -
+  Dana Reyes left Meridian Labs in March 2026 and joined Helio  2026-03-01 .. -
+  Dana Reyes is the CTO of Meridian Labs.                       2026-02-02 .. 2026-03-01
+  Lena Ortiz manages the Meridian Labs account.                 2026-02-02 .. -
+
+RECIPE 2  search() + filter: invalid_at IS NULL
+q1  Who is the CTO of Meridian Labs?
+  Priya Raman has been the CTO of Meridian Labs since March 20  2026-03-01 .. -
+  Dana Reyes left Meridian Labs in March 2026 and joined Helio  2026-03-01 .. -
+  Lena Ortiz manages the Meridian Labs account.                 2026-02-02 .. -
+  Lena's main contact at Meridian Labs is Dana Reyes.           2026-02-02 .. -
+
+RECIPE 3  search() + filter: valid on 2026-02-15
+q5  Who was the CTO of Meridian Labs in February 2026?
+  Dana Reyes is the CTO of Meridian Labs.                       2026-02-02 .. 2026-03-01
+  Lena Ortiz manages the Meridian Labs account.                 2026-02-02 .. -
+  Lena's main contact at Meridian Labs is Dana Reyes.           2026-02-02 .. -
+  Lena Ortiz is based in Lisbon.                                2026-02-02 .. 2026-03-09
+
+RECIPE 4  search_(): facts reranked by distance from 'Lena Ortiz'
+  Lena prefers client calls before 10 am.                       2026-02-02 .. 2026-03-09
+  Lena prefers client calls in the afternoon, after 2 pm.       2026-03-09 .. -
+  Lena Ortiz manages the Meridian Labs account.                 2026-02-02 .. -
+  Lena's main contact at Meridian Labs is Dana Reyes.           2026-02-02 .. -
+
+RECIPE 5  search_(): entity nodes, RRF
+  Dana Reyes: Lena's main contact at Meridian Labs is Dana Reyes. Dana Rey
+  Lena Ortiz: Lena Ortiz manages the Meridian Labs account. Lena Ortiz is 
+  Lena: Lena Ortiz manages the Meridian Labs account and is based in
+
+RECIPE 6  search_(): BM25 + cosine + BFS, cross-encoder rerank
+  1.000  Dana Reyes is the CTO of Meridian Labs.                 2026-02-02 .. 2026-03-01
+  1.000  Priya Raman has been the CTO of Meridian Labs since Ma  2026-03-01 .. -
+  0.000  Dana Reyes left Meridian Labs in March 2026 and joined  2026-03-01 .. -
+  0.000  Lena Ortiz manages the Meridian Labs account.           2026-02-02 .. -
+
+tokens (this lab's meter):
+   query: llm calls=  0 in=     0 out=    0 | embedding calls=  5 tokens=   43   <- 5 questions, recipe 1
+  query-rerank: llm calls=  8 in=   692 out=    8 | embedding calls=  1 tokens=   10   <- 1 question, recipe 6

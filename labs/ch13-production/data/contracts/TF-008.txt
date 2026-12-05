@@ -1,0 +1,8 @@
+This services agreement (reference TF-008) is made between Tessera Freight and Hollis Warehousing.
+It takes effect on 1 March 2022 and runs for an initial term of 5 years.
+Each party will name a contract manager within ten days.
+Either party may terminate on 120 days' written notice for a change of control of the other party, the insolvency of the other party or a material breach that is not cured within thirty days of written notice.
+Hollis Warehousing shall indemnify Tessera Freight against losses arising from data breaches. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 2,000,000.
+Confidentiality obligations continue for 5 years after termination.
+This agreement is governed by the law of the Netherlands.

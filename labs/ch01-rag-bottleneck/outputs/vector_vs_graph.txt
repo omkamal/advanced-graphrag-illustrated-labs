@@ -1,0 +1,16 @@
+Vector retrieval, top 3
+  0.646  Market conditions affect every executive's bonus, tied to revenue.
+  0.570  The executive team reviewed market conditions and revenue trends.
+  0.442  The Mac product line is our biggest revenue line this year.
+All nine chunks, ranked
+  0.646  Market conditions affect every executive's bonus, tied to revenue.
+  0.570  The executive team reviewed market conditions and revenue trends.
+  0.442  The Mac product line is our biggest revenue line this year.
+  0.383  Mira Tanaka, the chief financial officer, owns the Mac revenue line.
+  0.354  Mac revenue is highly sensitive to component supply.
+  0.318  Marketing owns the brand guidelines and the events calendar.
+  0.318  Our biggest customer renewed its contract for three more years.
+  0.228  A factory fire in Malaysia cut component supply for a quarter.
+  0.137  The office coffee machine was replaced in March.
+Graph traversal from CFO, up to 3 hops
+  CFO -[owns]-> Mac revenue -[affected_by]-> component supply

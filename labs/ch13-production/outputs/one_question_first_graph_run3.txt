@@ -1,0 +1,56 @@
+QUESTION: Which counterparties owe Tessera Freight an indemnity
+    that survives termination, in an agreement with a notice
+    period shorter than 60 days?
+
+[draft_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(tessera:Company
+    {name: 'Tessera Freight'}),
+      (counterparty)-[:PARTY_TO]->(c:Contract),
+      (tessera)-[:PARTY_TO]->(c)
+WHERE i.contract_id = c.id
+  AND i.survives_termination = true
+  AND c.notice_days < 60
+RETURN counterparty.name AS counterparty, c.id AS contract_id
+DISTINCT
+\u0ac7\u0aa3
+
+[run_query]
+FAILED: Unexpected clause following RETURN, errCtx:
+    ...c.notice_days < 60 RETURN counterparty.name AS
+    counterparty, c.id AS contract_id DISTINCT \u0ac7\u0aa3, pos
+    321
+
+[repair_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(tessera:Company
+    {name: 'Tessera Freight'}),
+      (counterparty)-[:PARTY_TO]->(c:Contract),
+      (tessera)-[:PARTY_TO]->(c)
+WHERE i.contract_id = c.id
+  AND i.survives_termination = true
+  AND c.notice_days < 60
+RETURN DISTINCT counterparty.name AS counterparty, c.id AS
+    contract_id
+
+[run_query]
+FAILED: The query ran but returned no rows. Check the labels, the
+    direction of each relationship and the spelling of every value
+    against the schema.
+
+[repair_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(tessera:Company
+    {name: 'Tessera Freight'}),
+      (counterparty)-[:PARTY_TO]->(c:Contract)
+WHERE i.contract_id = c.id
+  AND i.survives_termination = true
+  AND c.notice_days < 60
+RETURN DISTINCT counterparty.name AS counterparty, c.id AS
+    contract_id
+
+[run_query]
+2 rows
+
+[answer]
+Quarry Lane Repairs [TF-017] and Stanmore Cloud [TF-019].
+
+repairs: 2   model calls: 4   time: 19.5 s
+tokens: 1632 in, 2571 out, 27 embedded

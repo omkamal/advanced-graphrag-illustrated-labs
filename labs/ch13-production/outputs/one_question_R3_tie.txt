@@ -1,0 +1,23 @@
+QUESTION: Which counterparty has the highest liability cap among
+    the agreements governed by Dutch law?
+
+[draft_query]
+MATCH (company:Company {name: 'Tessera Freight'})-[:PARTY_TO]-
+    >(contract:Contract)<-[:PARTY_TO]-(counterparty:Company)
+WHERE contract.governing_law = 'Netherlands'
+  AND contract.liability_cap_eur IS NOT NULL
+  AND counterparty <> company
+RETURN counterparty.name AS counterparty, contract.id AS
+    contract_id, contract.liability_cap_eur AS liability_cap_eur
+ORDER BY liability_cap_eur DESC
+LIMIT 1
+
+[run_query]
+1 rows
+
+[answer]
+Hollis Warehousing has the highest liability cap at
+    \u20ac2,000,000 [TF-008].
+
+repairs: 0   model calls: 2   time: 5.8 s
+tokens: 635 in, 552 out, 16 embedded

@@ -1,0 +1,54 @@
+QUESTION: Which counterparties owe Tessera Freight an indemnity
+    that survives termination, in an agreement with a notice
+    period shorter than 60 days?
+
+[schema handed to the model]
+(:Company) properties: name
+(:Contract) properties: id, type, governing_law, start_year,
+    term_years, notice_days, liability_cap_eur,
+    confidentiality_years, source
+  Contract.type is one of: ['services agreement', 'supply
+      agreement', 'equipment lease', 'software licence']
+  Contract.governing_law is one of: ['Netherlands', 'Germany',
+      'Singapore', 'New York', 'England and Wales']
+(:Trigger) properties: name
+  Trigger.name is one of: ['insolvency', 'material breach',
+      'change of control', 'convenience']
+(:Company)-[:PARTY_TO]->(:Contract)
+(:Contract)-[:TERMINABLE_ON]->(:Trigger)
+(:Company)-[:INDEMNIFIES]->(:Company) properties: contract_id,
+    covers, survives_termination
+(:Company)-[:SUBSIDIARY_OF]->(:Company)
+  INDEMNIFIES.covers is one of: ['data breaches', 'intellectual
+      property claims', 'product defects', 'personal injury']
+
+[draft_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(tessera:Company
+    {name: "Tessera Freight"}),
+(tessera)-[:PARTY_TO]->(c:Contract)<-[:PARTY_TO]-(counterparty)
+WHERE i.contract_id = c.id
+  AND i.survives_termination = true
+  AND c.notice_days < 60
+RETURN counterparty.name AS counterparty, c.id AS contract_id
+\u0abe\u0aa8
+
+[run_query]
+FAILED: Invalid input at pos: 311 at char \u0abe
+
+[repair_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(tessera:Company
+    {name: "Tessera Freight"}),
+(tessera)-[:PARTY_TO]->(c:Contract)<-[:PARTY_TO]-(counterparty)
+WHERE i.contract_id = c.id
+  AND i.survives_termination = true
+  AND c.notice_days < 60
+RETURN counterparty.name AS counterparty, c.id AS contract_id
+
+[run_query]
+2 rows
+
+[answer]
+Quarry Lane Repairs [TF-017] and Stanmore Cloud [TF-019].
+
+repairs: 1   model calls: 3   time: 6.9 s
+tokens: 1183 in, 495 out, 27 embedded

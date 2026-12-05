@@ -1,0 +1,26 @@
+[
+ {
+  "delta": 0.0,
+  "nodes": 32,
+  "tokens": 3317,
+  "hub": true
+ },
+ {
+  "delta": 0.05,
+  "nodes": 31,
+  "tokens": 3108,
+  "hub": true
+ },
+ {
+  "delta": 0.1,
+  "nodes": 27,
+  "tokens": 2426,
+  "hub": true
+ },
+ {
+  "delta": 0.2,
+  "nodes": 25,
+  "tokens": 2461,
+  "hub": true
+ }
+]

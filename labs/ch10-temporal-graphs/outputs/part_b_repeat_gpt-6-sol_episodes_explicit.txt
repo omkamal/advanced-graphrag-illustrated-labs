@@ -1,0 +1,14 @@
+8 runs, gpt-6-sol, graphiti-core 0.32.1, episodes_explicit.json
+run  edges  March   old CTO edge   board seat   open CTO   tokens
+            calls   invalid_at     invalid_at   edges      in/out
+  1      9      8   2026-03-16     --               3      18691/1183
+  2      8      7   2026-03-16     --               3      17702/1097
+  3      8      7   2026-03-16     --               3      17691/1100
+  4      8      7   2026-03-16     --               3      17702/1099
+  5      9      8   2026-03-16     --               3      18684/1169
+  6      8      7   2026-03-16     --               3      17699/1109
+  7      8      7   2026-03-16     --               3      17694/1101
+  8      9      8   2026-03-16     --               3      18699/1163
+
+Old edge closed at 2026-03-16 in 8 of 8 runs.
+Board seat left open (correctly) in 8 of 8 runs.

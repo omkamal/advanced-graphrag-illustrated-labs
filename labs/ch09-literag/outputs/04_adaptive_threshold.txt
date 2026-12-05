@@ -1,0 +1,10 @@
+tau_dyn = min(1, 0.25 + 0.25 * max S(a));  d = 0.7
+
+query                max S(a)  tau_dyn  need@hop1  need@hop2  nodes kept
+names two entities     0.856    0.464      0.663      0.947       7
+names one entity       0.834    0.458      0.655      0.936       8
+names a concept        0.350    0.337      0.482      0.689      31
+vague                  0.355    0.339      0.484      0.691      18
+
+A similarity above 1.0 cannot exist: where need@hop2 > 1, the walk
+stops after one hop no matter what k_max says.

@@ -1,0 +1,20 @@
+[
+ {"id": "q1", "hops": 2, "question": "Checkout cannot take payments because Ledger DB writes are failing. Who is the on-call lead to page, and which runbook applies?",
+  "answer": "Page Dana Okafor, the on-call lead of the Storage Reliability team, which operates Ledger DB. The runbook is RB-114 (promote a replica)."},
+ {"id": "q2", "hops": 2, "question": "Which team trained the model that the Payments Gateway consults before approving a payment, and who leads that team?",
+  "answer": "The Sentinel Fraud Scorer was trained by the Risk Analytics team, led by Lucia Romano."},
+ {"id": "q3", "hops": 2, "question": "Who leads the team that owns the service the Slot Booking Service asks for van capacity?",
+  "answer": "The Slot Booking Service asks the Compass Route Planner, owned by the Logistics team, led by Priya Nair."},
+ {"id": "q4", "hops": 2, "question": "How does new allergen information for a product reach the search bar?",
+  "answer": "The Catalog Service publishes a ProductUpdated event to the Orion Event Bus; the Lantern Search Indexer consumes it and updates the search index within a minute."},
+ {"id": "q5", "hops": 2, "question": "What does the Checkout Service use to compute the final basket total, and who leads the team that owns it?",
+  "answer": "The Pricing Engine, owned by the Pricing team, led by Hannah Weiss."},
+ {"id": "q6", "hops": 3, "question": "Which systems react after an order is placed?",
+  "answer": "The Checkout Service publishes OrderPlaced to the Orion Event Bus; the Slot Booking Service, the Picker Robots API and the Basil Recommender consume it (the Sentinel Fraud Scorer also reads order history from the bus)."},
+ {"id": "q7", "hops": 3, "question": "If a broker of the Orion Event Bus is lost, who runs which runbook, and which services are affected first?",
+  "answer": "Samuel Adeyemi of the Platform team runs runbook RB-201. Consumers of OrderPlaced are affected first: the Slot Booking Service (stale delivery windows) and the Picker Robots API (late picking)."},
+ {"id": "q8", "hops": 1, "question": "How long does a Ledger DB failover take under runbook RB-114?",
+  "answer": "About ninety seconds: RB-114 promotes a replica."},
+ {"id": "q9", "hops": 4, "question": "The Checkout Service is failing at the payment step because a database write fails. Who is the on-call lead to page, and which runbook applies?",
+  "answer": "Page Dana Okafor, the on-call lead of the Storage Reliability team, which operates Ledger DB (where the Payments Gateway records payments). The runbook is RB-114."}
+]

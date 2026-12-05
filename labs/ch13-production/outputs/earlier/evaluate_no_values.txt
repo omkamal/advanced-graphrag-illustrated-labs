@@ -1,0 +1,62 @@
+run 1: graph
+  graph   L1 score 1.00 tokens  1045   7.4 s
+  graph   L2 score 1.00 tokens   988   8.6 s
+  graph   L3 score 1.00 tokens   700   8.3 s
+  graph   L4 score 1.00 tokens   701   7.4 s
+  graph   R1 score 1.00 tokens   904  12.0 s
+  graph   R2 score 1.00 tokens  1206   9.7 s
+  graph   R3 score 0.67 tokens   939   7.9 s
+  graph   R4 score 1.00 tokens  1067   7.7 s
+  graph   O1 score 1.00 tokens  1105   6.1 s
+  graph   O2 score 1.00 tokens  2007  14.1 s
+  graph   O3 score 1.00 tokens  2040  23.8 s
+  graph   O4 score 0.50 tokens  1016   5.8 s
+run 2: graph
+  graph   L1 score 1.00 tokens  1015   9.1 s
+  graph   L2 score 1.00 tokens   627   7.9 s
+  graph   L3 score 1.00 tokens   960  10.2 s
+  graph   L4 score 1.00 tokens  1333  14.4 s
+  graph   R1 score 1.00 tokens   947   8.9 s
+  graph   R2 score 1.00 tokens  1857  25.8 s
+  graph   R3 score 0.67 tokens  1247  12.4 s
+  graph   R4 score 1.00 tokens  1108  11.0 s
+  graph   O1 score 1.00 tokens   918  18.4 s
+  graph   O2 score 1.00 tokens  1647  26.6 s
+  graph   O3 score 1.00 tokens  2206  11.0 s
+  graph   O4 score 0.50 tokens  1063   6.9 s
+run 3: graph
+  graph   L1 score 1.00 tokens   728   9.8 s
+  graph   L2 score 1.00 tokens   641   4.2 s
+  graph   L3 score 1.00 tokens   980   8.8 s
+  graph   L4 score 1.00 tokens   679   4.5 s
+  graph   R1 score 1.00 tokens  1424  12.7 s
+  graph   R2 score 1.00 tokens  1169   8.5 s
+  graph   R3 score 0.67 tokens  1204  10.0 s
+  graph   R4 score 1.00 tokens  1089  24.7 s
+  graph   O1 score 1.00 tokens   947   6.1 s
+  graph   O2 score 1.00 tokens   987   5.4 s
+  graph   O3 score 1.00 tokens  1969  23.3 s
+  graph   O4 score 0.50 tokens  1159   6.2 s
+
+model: gpt-6-luna   questions: 12   runs: 3
+score: 0 to 1 per answer, by string rules against the
+gold answers; no model judges. tokens, sec: mean per
+question. USD/k: US dollars per 1,000 questions.
+
+policy      lookup relational   overview   all  tokens   sec USD/k
+------------------------------------------------------------------
+graph         1.00       0.92       0.88  0.93    1156  11.3  0.31
+
+model calls per question: graph 2.2
+mean score of each run, lowest to highest:
+  graph   0.93  0.93  0.93
+graph route: 8 of 36 answers needed a repair
+  (9 repairs in all; mean score of repaired answers 1.00)
+answers below 1.00, vector route aside (question, policy, run, score):
+   O4 graph 1 0.5
+   O4 graph 2 0.5
+   O4 graph 3 0.5
+   R3 graph 1 0.67
+   R3 graph 2 0.67
+   R3 graph 3 0.67
+total spend of these runs: $0.0111

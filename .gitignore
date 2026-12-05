@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.ipynb_checkpoints/
+labs/*/.cache/
+labs/*/work/
+labs/*/_upstream/
+labs/*/paper/
+labs/**/*.pdf
+# charts written by the labs' chart scripts
+figures/

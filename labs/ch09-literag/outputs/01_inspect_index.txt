@@ -1,0 +1,22 @@
+text units: 15   entities: 57   edges: 80   communities (level 0): 6
+
+highest-degree entities:
+   18  ORION EVENT BUS            community 3
+   11  CATALOG SERVICE            community 1
+    7  PAYMENTS GATEWAY           community 0
+    7  SLOT BOOKING SERVICE       community 3
+    7  HANGAR KUBERNETES CLUSTER  community 5
+
+communities (level 0):
+  C0  size 11  Saffron Market Payment Processing Community
+  C1  size 10  Saffron Market Ecosystem
+  C2  size  7  Saffron Market Pricing and Checkout Community
+  C3  size 17  Saffron Market Logistics Community
+  C4  size  2  Risk Analytics Team and Sentinel Fraud Scorer
+  C5  size  5  Saffron Market and Hangar Kubernetes Cluster
+
+one edge, as stored:
+  PAYMENTS GATEWAY -- LEDGER DB  weight=9
+  "The Payments Gateway records all transaction outcomes in Ledger DB, which is essential for payment processing"
+
+exported data/saffron_graph.json and data/saffron_vectors.npz

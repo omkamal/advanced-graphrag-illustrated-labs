@@ -1,0 +1,1 @@
+Lantern Search Indexer. The Lantern Search Indexer builds the search index behind the search bar of the Saffron Market app. It consumes ProductUpdated events from the Orion Event Bus, so a change in the Catalog Service, such as new allergen information, reaches the search bar within a minute. The Lantern Search Indexer is owned by the Discovery team.

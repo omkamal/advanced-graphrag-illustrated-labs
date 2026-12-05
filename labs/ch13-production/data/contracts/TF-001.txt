@@ -1,0 +1,8 @@
+Agreement TF-001: a services agreement between Tessera Freight and Aldgate Robotics.
+It takes effect on 1 March 2023 and runs for an initial term of 2 years.
+Each party will name a contract manager within ten days.
+Either party may terminate on 45 days' written notice for the insolvency of the other party or a material breach that is not cured within thirty days of written notice.
+Tessera Freight shall indemnify Aldgate Robotics against losses arising from data breaches. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 500,000.
+Confidentiality obligations continue for 3 years after termination.
+This agreement is governed by the law of the Netherlands.

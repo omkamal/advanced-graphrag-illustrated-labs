@@ -1,0 +1,1282 @@
+[
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_001",
+  "prompt_tokens": 1904,
+  "completion_tokens": 70,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.6676290089963004,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_001",
+  "prompt_tokens": 2112,
+  "completion_tokens": 105,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 2.175891160964966,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_001",
+  "prompt_tokens": 999,
+  "completion_tokens": 90,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 1.7558584213256836,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_001",
+  "prompt_tokens": 1114,
+  "completion_tokens": 60,
+  "anchors": 1,
+  "explored": 2,
+  "latency_s": 1.6064510345458984,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_002",
+  "prompt_tokens": 1669,
+  "completion_tokens": 32,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.3779389660339803,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_002",
+  "prompt_tokens": 1998,
+  "completion_tokens": 63,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 1.5065672397613525,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_002",
+  "prompt_tokens": 900,
+  "completion_tokens": 64,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 1.7644305229187012,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_002",
+  "prompt_tokens": 900,
+  "completion_tokens": 64,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 1.5448713302612305,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_003",
+  "prompt_tokens": 1804,
+  "completion_tokens": 19,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.485752978012897,
+  "judge": 0.833
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_003",
+  "prompt_tokens": 2004,
+  "completion_tokens": 36,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 1.2673041820526123,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_003",
+  "prompt_tokens": 645,
+  "completion_tokens": 17,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 0.9370546340942383,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_003",
+  "prompt_tokens": 1478,
+  "completion_tokens": 36,
+  "anchors": 1,
+  "explored": 9,
+  "latency_s": 0.9488067626953125,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_004",
+  "prompt_tokens": 1813,
+  "completion_tokens": 17,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 0.8986866140039638,
+  "judge": 0.667
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_004",
+  "prompt_tokens": 2079,
+  "completion_tokens": 73,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 1.5335121154785156,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_004",
+  "prompt_tokens": 717,
+  "completion_tokens": 73,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 1.7937183380126953,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_004",
+  "prompt_tokens": 1455,
+  "completion_tokens": 74,
+  "anchors": 2,
+  "explored": 10,
+  "latency_s": 1.7916288375854492,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_005",
+  "prompt_tokens": 1581,
+  "completion_tokens": 78,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 2.0401172790443525,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_005",
+  "prompt_tokens": 1993,
+  "completion_tokens": 154,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 3.6369810104370117,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_005",
+  "prompt_tokens": 1211,
+  "completion_tokens": 158,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 3.119908571243286,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_005",
+  "prompt_tokens": 1833,
+  "completion_tokens": 85,
+  "anchors": 2,
+  "explored": 8,
+  "latency_s": 1.8852574825286865,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_006",
+  "prompt_tokens": 1746,
+  "completion_tokens": 64,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.8946891769301146,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_006",
+  "prompt_tokens": 1994,
+  "completion_tokens": 107,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 2.108941078186035,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_006",
+  "prompt_tokens": 958,
+  "completion_tokens": 100,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 2.4392833709716797,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_006",
+  "prompt_tokens": 1224,
+  "completion_tokens": 108,
+  "anchors": 1,
+  "explored": 3,
+  "latency_s": 2.147888422012329,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_007",
+  "prompt_tokens": 1651,
+  "completion_tokens": 142,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 2.1877591349184513,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_007",
+  "prompt_tokens": 2082,
+  "completion_tokens": 81,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 1.677900791168213,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_007",
+  "prompt_tokens": 1140,
+  "completion_tokens": 79,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 1.6119778156280518,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_007",
+  "prompt_tokens": 1746,
+  "completion_tokens": 105,
+  "anchors": 4,
+  "explored": 14,
+  "latency_s": 1.6180014610290527,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lc_008",
+  "prompt_tokens": 1630,
+  "completion_tokens": 68,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.567593791987747,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lc_008",
+  "prompt_tokens": 1882,
+  "completion_tokens": 115,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 1.823622465133667,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lc_008",
+  "prompt_tokens": 898,
+  "completion_tokens": 105,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 1.682502269744873,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lc_008",
+  "prompt_tokens": 1656,
+  "completion_tokens": 121,
+  "anchors": 1,
+  "explored": 7,
+  "latency_s": 1.7252776622772217,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_001",
+  "prompt_tokens": 1754,
+  "completion_tokens": 410,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 6.056491772993468,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_001",
+  "prompt_tokens": 2595,
+  "completion_tokens": 511,
+  "anchors": 6,
+  "explored": 6,
+  "latency_s": 7.214258909225464,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_001",
+  "prompt_tokens": 1170,
+  "completion_tokens": 323,
+  "anchors": 6,
+  "explored": 6,
+  "latency_s": 4.973692893981934,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_001",
+  "prompt_tokens": 1458,
+  "completion_tokens": 359,
+  "anchors": 6,
+  "explored": 13,
+  "latency_s": 5.72734522819519,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_002",
+  "prompt_tokens": 1696,
+  "completion_tokens": 211,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.011680273921229,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_002",
+  "prompt_tokens": 2024,
+  "completion_tokens": 339,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 4.453709602355957,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_002",
+  "prompt_tokens": 1064,
+  "completion_tokens": 339,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 4.636873722076416,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_002",
+  "prompt_tokens": 1791,
+  "completion_tokens": 317,
+  "anchors": 3,
+  "explored": 11,
+  "latency_s": 5.305420637130737,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_003",
+  "prompt_tokens": 1735,
+  "completion_tokens": 82,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 2.0313942129723728,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_003",
+  "prompt_tokens": 2829,
+  "completion_tokens": 225,
+  "anchors": 2,
+  "explored": 8,
+  "latency_s": 3.8954715728759766,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_003",
+  "prompt_tokens": 1768,
+  "completion_tokens": 119,
+  "anchors": 2,
+  "explored": 8,
+  "latency_s": 2.0784575939178467,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_003",
+  "prompt_tokens": 1828,
+  "completion_tokens": 147,
+  "anchors": 2,
+  "explored": 13,
+  "latency_s": 2.6064035892486572,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_004",
+  "prompt_tokens": 1733,
+  "completion_tokens": 299,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.313481182092801,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_004",
+  "prompt_tokens": 2008,
+  "completion_tokens": 270,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 3.79366135597229,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_004",
+  "prompt_tokens": 1083,
+  "completion_tokens": 254,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 3.597705841064453,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_004",
+  "prompt_tokens": 1175,
+  "completion_tokens": 258,
+  "anchors": 1,
+  "explored": 2,
+  "latency_s": 3.7420403957366943,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_005",
+  "prompt_tokens": 1734,
+  "completion_tokens": 231,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.979179317015223,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_005",
+  "prompt_tokens": 2356,
+  "completion_tokens": 306,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 3.918043851852417,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_005",
+  "prompt_tokens": 1029,
+  "completion_tokens": 355,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 3.8736865520477295,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_005",
+  "prompt_tokens": 1029,
+  "completion_tokens": 354,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 3.9499218463897705,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_006",
+  "prompt_tokens": 1737,
+  "completion_tokens": 146,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.8955893230158836,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_006",
+  "prompt_tokens": 2154,
+  "completion_tokens": 277,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 3.984262704849243,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_006",
+  "prompt_tokens": 992,
+  "completion_tokens": 239,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 3.394285202026367,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_006",
+  "prompt_tokens": 1567,
+  "completion_tokens": 203,
+  "anchors": 4,
+  "explored": 7,
+  "latency_s": 3.256037473678589,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_007",
+  "prompt_tokens": 1586,
+  "completion_tokens": 387,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 5.656822117976844,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_007",
+  "prompt_tokens": 2167,
+  "completion_tokens": 540,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 6.5240020751953125,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_007",
+  "prompt_tokens": 1114,
+  "completion_tokens": 550,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 6.505449056625366,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_007",
+  "prompt_tokens": 1543,
+  "completion_tokens": 440,
+  "anchors": 4,
+  "explored": 8,
+  "latency_s": 5.185165643692017,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "lr_008",
+  "prompt_tokens": 1634,
+  "completion_tokens": 203,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.1124349989695475,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "lr_008",
+  "prompt_tokens": 2553,
+  "completion_tokens": 372,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 6.3451128005981445,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "lr_008",
+  "prompt_tokens": 1029,
+  "completion_tokens": 380,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 5.917080879211426,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "lr_008",
+  "prompt_tokens": 1508,
+  "completion_tokens": 320,
+  "anchors": 4,
+  "explored": 8,
+  "latency_s": 5.174991607666016,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_001",
+  "prompt_tokens": 1749,
+  "completion_tokens": 306,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.181947870994918,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_001",
+  "prompt_tokens": 2659,
+  "completion_tokens": 354,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 5.193401575088501,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_001",
+  "prompt_tokens": 938,
+  "completion_tokens": 278,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 4.577850818634033,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_001",
+  "prompt_tokens": 1039,
+  "completion_tokens": 282,
+  "anchors": 3,
+  "explored": 4,
+  "latency_s": 4.622387647628784,
+  "judge": 0.933
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_002",
+  "prompt_tokens": 1611,
+  "completion_tokens": 217,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.1221236209385097,
+  "judge": 0.767
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_002",
+  "prompt_tokens": 3267,
+  "completion_tokens": 349,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 4.195007801055908,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_002",
+  "prompt_tokens": 1080,
+  "completion_tokens": 359,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 4.9102089405059814,
+  "judge": 0.8
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_002",
+  "prompt_tokens": 1246,
+  "completion_tokens": 357,
+  "anchors": 3,
+  "explored": 5,
+  "latency_s": 4.213011741638184,
+  "judge": 0.8
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_003",
+  "prompt_tokens": 1743,
+  "completion_tokens": 90,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.9058228209614754,
+  "judge": 0.5
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_003",
+  "prompt_tokens": 1788,
+  "completion_tokens": 210,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.773357391357422,
+  "judge": 0.5
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_003",
+  "prompt_tokens": 717,
+  "completion_tokens": 108,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 2.2298803329467773,
+  "judge": 0.5
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_003",
+  "prompt_tokens": 717,
+  "completion_tokens": 110,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 2.2243735790252686,
+  "judge": 0.5
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_004",
+  "prompt_tokens": 1708,
+  "completion_tokens": 505,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 5.681970059056766,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_004",
+  "prompt_tokens": 1753,
+  "completion_tokens": 495,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 6.116153955459595,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_004",
+  "prompt_tokens": 650,
+  "completion_tokens": 335,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.215272426605225,
+  "judge": 0.8
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_004",
+  "prompt_tokens": 650,
+  "completion_tokens": 298,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.755915880203247,
+  "judge": 0.767
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_005",
+  "prompt_tokens": 1394,
+  "completion_tokens": 367,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.472174946102314,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_005",
+  "prompt_tokens": 2270,
+  "completion_tokens": 418,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 4.794111728668213,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_005",
+  "prompt_tokens": 892,
+  "completion_tokens": 264,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 3.475855827331543,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_005",
+  "prompt_tokens": 1157,
+  "completion_tokens": 255,
+  "anchors": 3,
+  "explored": 5,
+  "latency_s": 3.256164312362671,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_006",
+  "prompt_tokens": 1646,
+  "completion_tokens": 337,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.3428780829999596,
+  "judge": 0.8
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_006",
+  "prompt_tokens": 2466,
+  "completion_tokens": 309,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 4.290233373641968,
+  "judge": 0.7
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_006",
+  "prompt_tokens": 1104,
+  "completion_tokens": 236,
+  "anchors": 4,
+  "explored": 4,
+  "latency_s": 2.7323665618896484,
+  "judge": 0.667
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_006",
+  "prompt_tokens": 1655,
+  "completion_tokens": 222,
+  "anchors": 4,
+  "explored": 12,
+  "latency_s": 2.8624045848846436,
+  "judge": 0.7
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_007",
+  "prompt_tokens": 1558,
+  "completion_tokens": 285,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.7983930699992925,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_007",
+  "prompt_tokens": 1603,
+  "completion_tokens": 427,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 5.342824459075928,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_007",
+  "prompt_tokens": 817,
+  "completion_tokens": 279,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.1705121994018555,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_007",
+  "prompt_tokens": 817,
+  "completion_tokens": 293,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.53088641166687,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "g_008",
+  "prompt_tokens": 1700,
+  "completion_tokens": 351,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.455779692041688,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "g_008",
+  "prompt_tokens": 2309,
+  "completion_tokens": 482,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 6.130431175231934,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "g_008",
+  "prompt_tokens": 1026,
+  "completion_tokens": 273,
+  "anchors": 1,
+  "explored": 1,
+  "latency_s": 3.6257433891296387,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "g_008",
+  "prompt_tokens": 1177,
+  "completion_tokens": 279,
+  "anchors": 1,
+  "explored": 3,
+  "latency_s": 4.6516125202178955,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_001",
+  "prompt_tokens": 1807,
+  "completion_tokens": 227,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.7487614860292524,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_001",
+  "prompt_tokens": 2532,
+  "completion_tokens": 290,
+  "anchors": 5,
+  "explored": 5,
+  "latency_s": 3.8495421409606934,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_001",
+  "prompt_tokens": 1324,
+  "completion_tokens": 294,
+  "anchors": 5,
+  "explored": 5,
+  "latency_s": 3.641549825668335,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_001",
+  "prompt_tokens": 1705,
+  "completion_tokens": 363,
+  "anchors": 5,
+  "explored": 24,
+  "latency_s": 3.8791844844818115,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_002",
+  "prompt_tokens": 1781,
+  "completion_tokens": 409,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 7.269686152925715,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_002",
+  "prompt_tokens": 4010,
+  "completion_tokens": 435,
+  "anchors": 7,
+  "explored": 7,
+  "latency_s": 5.677245855331421,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_002",
+  "prompt_tokens": 1383,
+  "completion_tokens": 434,
+  "anchors": 7,
+  "explored": 7,
+  "latency_s": 5.8768627643585205,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_002",
+  "prompt_tokens": 1836,
+  "completion_tokens": 416,
+  "anchors": 7,
+  "explored": 25,
+  "latency_s": 5.450051546096802,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_003",
+  "prompt_tokens": 1853,
+  "completion_tokens": 108,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 2.060299745062366,
+  "judge": 0.333
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_003",
+  "prompt_tokens": 3261,
+  "completion_tokens": 556,
+  "anchors": 5,
+  "explored": 8,
+  "latency_s": 6.016266345977783,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_003",
+  "prompt_tokens": 1638,
+  "completion_tokens": 300,
+  "anchors": 5,
+  "explored": 8,
+  "latency_s": 3.498018503189087,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_003",
+  "prompt_tokens": 1815,
+  "completion_tokens": 299,
+  "anchors": 5,
+  "explored": 21,
+  "latency_s": 3.579458713531494,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_004",
+  "prompt_tokens": 1628,
+  "completion_tokens": 263,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.039080679998733,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_004",
+  "prompt_tokens": 3320,
+  "completion_tokens": 403,
+  "anchors": 5,
+  "explored": 5,
+  "latency_s": 5.74077033996582,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_004",
+  "prompt_tokens": 1069,
+  "completion_tokens": 489,
+  "anchors": 5,
+  "explored": 5,
+  "latency_s": 6.173444747924805,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_004",
+  "prompt_tokens": 1513,
+  "completion_tokens": 453,
+  "anchors": 5,
+  "explored": 13,
+  "latency_s": 6.349252939224243,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_005",
+  "prompt_tokens": 1771,
+  "completion_tokens": 268,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 4.363177385996096,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_005",
+  "prompt_tokens": 2897,
+  "completion_tokens": 436,
+  "anchors": 7,
+  "explored": 7,
+  "latency_s": 7.0472376346588135,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_005",
+  "prompt_tokens": 1656,
+  "completion_tokens": 364,
+  "anchors": 7,
+  "explored": 7,
+  "latency_s": 4.760233163833618,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_005",
+  "prompt_tokens": 1731,
+  "completion_tokens": 371,
+  "anchors": 7,
+  "explored": 8,
+  "latency_s": 4.595052719116211,
+  "judge": 0.933
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_006",
+  "prompt_tokens": 1503,
+  "completion_tokens": 112,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 1.7602029709378257,
+  "judge": 0.933
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_006",
+  "prompt_tokens": 1689,
+  "completion_tokens": 317,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 5.1248695850372314,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_006",
+  "prompt_tokens": 877,
+  "completion_tokens": 296,
+  "anchors": 2,
+  "explored": 2,
+  "latency_s": 4.370495319366455,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_006",
+  "prompt_tokens": 1317,
+  "completion_tokens": 299,
+  "anchors": 2,
+  "explored": 7,
+  "latency_s": 4.641085863113403,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_007",
+  "prompt_tokens": 1565,
+  "completion_tokens": 530,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 6.4074341770028695,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_007",
+  "prompt_tokens": 2502,
+  "completion_tokens": 297,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 3.7797837257385254,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_007",
+  "prompt_tokens": 1094,
+  "completion_tokens": 524,
+  "anchors": 3,
+  "explored": 3,
+  "latency_s": 6.945338487625122,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_007",
+  "prompt_tokens": 1572,
+  "completion_tokens": 505,
+  "anchors": 3,
+  "explored": 7,
+  "latency_s": 6.655732154846191,
+  "judge": 1.0
+ },
+ {
+  "system": "vector_rag_top5",
+  "id": "d_008",
+  "prompt_tokens": 1797,
+  "completion_tokens": 234,
+  "anchors": 0,
+  "explored": 0,
+  "latency_s": 3.40680647501722,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_repo_config",
+  "id": "d_008",
+  "prompt_tokens": 2746,
+  "completion_tokens": 331,
+  "anchors": 4,
+  "explored": 5,
+  "latency_s": 4.3527586460113525,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000",
+  "id": "d_008",
+  "prompt_tokens": 1199,
+  "completion_tokens": 303,
+  "anchors": 4,
+  "explored": 5,
+  "latency_s": 3.3882808685302734,
+  "judge": 1.0
+ },
+ {
+  "system": "literag_budget_2000_recal",
+  "id": "d_008",
+  "prompt_tokens": 1690,
+  "completion_tokens": 278,
+  "anchors": 4,
+  "explored": 16,
+  "latency_s": 3.7314932346343994,
+  "judge": 1.0
+ }
+]

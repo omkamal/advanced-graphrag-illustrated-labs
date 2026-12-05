@@ -1,0 +1,4 @@
+wrote fig-08-05-concept-graph-measured.png
+wrote fig-08-06-index-bill-measured.png
+wrote fig-08-13-budget-dial-measured.png
+wrote fig-08-14-total-cost-measured.png

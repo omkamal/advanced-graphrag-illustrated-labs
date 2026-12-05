@@ -1,0 +1,82 @@
+[
+  {
+    "run": 1,
+    "edges": 6,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "--",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 15540,
+    "output_tokens": 876
+  },
+  {
+    "run": 2,
+    "edges": 6,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "--",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 15532,
+    "output_tokens": 875
+  },
+  {
+    "run": 3,
+    "edges": 5,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 13377,
+    "output_tokens": 733
+  },
+  {
+    "run": 4,
+    "edges": 7,
+    "march_llm_calls": 6,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 16588,
+    "output_tokens": 997
+  },
+  {
+    "run": 5,
+    "edges": 6,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 15539,
+    "output_tokens": 876
+  },
+  {
+    "run": 6,
+    "edges": 5,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "--",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 13377,
+    "output_tokens": 732
+  },
+  {
+    "run": 7,
+    "edges": 6,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 15539,
+    "output_tokens": 875
+  },
+  {
+    "run": 8,
+    "edges": 5,
+    "march_llm_calls": 5,
+    "old_edge_invalid_at": "--",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 13377,
+    "output_tokens": 732
+  }
+]

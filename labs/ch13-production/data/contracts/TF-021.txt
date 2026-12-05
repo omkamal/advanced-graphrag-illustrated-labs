@@ -1,0 +1,8 @@
+Tessera Freight and Upwell Scanners enter into this equipment lease, reference TF-021.
+It takes effect on 1 March 2022 and runs for an initial term of 2 years.
+Invoices are payable within thirty days of receipt.
+Either party may terminate on 90 days' written notice for a change of control of the other party, its own convenience, without giving a reason, the insolvency of the other party or a material breach that is not cured within thirty days of written notice.
+Upwell Scanners shall indemnify Tessera Freight against losses arising from data breaches. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 250,000.
+Confidentiality obligations continue for 3 years after termination.
+This agreement is governed by the law of Singapore.

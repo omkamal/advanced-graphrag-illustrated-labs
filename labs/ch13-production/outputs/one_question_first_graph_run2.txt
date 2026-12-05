@@ -1,0 +1,36 @@
+QUESTION: Which counterparties owe Tessera Freight an indemnity
+    that survives termination, in an agreement with a notice
+    period shorter than 60 days?
+
+[draft_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(:Company {name:
+    'Tessera Freight'}),
+      (counterparty)-[:PARTY_TO]->(c:Contract)
+WHERE i.survives_termination = true
+  AND i.contract_id = c.id
+  AND c.notice_days < 60
+RETURN counterparty.name AS counterparty, c.id AS contract_id
+\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0433\u043e
+
+[run_query]
+FAILED: Invalid input at pos: 281 at char \u0441
+
+[repair_query]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(:Company {name:
+    'Tessera Freight'}),
+      (counterparty)-[:PARTY_TO]->(c:Contract)
+WHERE i.survives_termination = true
+  AND i.contract_id = c.id
+  AND c.notice_days < 60
+RETURN counterparty.name AS counterparty, c.id AS contract_id
+
+[run_query]
+2 rows
+
+[answer]
+Quarry Lane Repairs [TF-017] and Stanmore Cloud [TF-019] owe
+    Tessera Freight an indemnity that survives termination under
+    agreements with notice periods shorter than 60 days.
+
+repairs: 1   model calls: 3   time: 8.2 s
+tokens: 1152 in, 493 out, 27 embedded

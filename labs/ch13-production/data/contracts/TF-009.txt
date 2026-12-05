@@ -1,0 +1,8 @@
+This equipment lease (reference TF-009) is made between Tessera Freight and Ironbridge Fuel.
+It takes effect on 1 March 2024 and runs for an initial term of 1 year.
+Neither party may assign this agreement without consent.
+Either party may terminate on 90 days' written notice for its own convenience, without giving a reason or a material breach that is not cured within thirty days of written notice.
+Ironbridge Fuel shall indemnify Tessera Freight against losses arising from product defects. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 2,000,000.
+Confidentiality obligations continue for 2 years after termination.
+This agreement is governed by the law of Germany.

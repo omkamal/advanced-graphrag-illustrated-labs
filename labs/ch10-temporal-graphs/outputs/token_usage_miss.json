@@ -1,0 +1,75 @@
+{
+  "library": "graphiti-core 0.32.1",
+  "llm_model": "gpt-6-luna",
+  "embedding_model": "text-embedding-3-small",
+  "run_utc": "2026-12-04T21:20:16+00:00",
+  "per_episode": [
+    {
+      "episode": "wiki-leadership-page",
+      "llm_calls": 2,
+      "input_tokens": 3066,
+      "output_tokens": 221,
+      "by_prompt": {
+        "extract_edges.edge": {
+          "calls": 1,
+          "input_tokens": 1949,
+          "output_tokens": 154
+        },
+        "extract_nodes.extract_text": {
+          "calls": 1,
+          "input_tokens": 1117,
+          "output_tokens": 67
+        }
+      }
+    },
+    {
+      "episode": "march-announcement",
+      "llm_calls": 2,
+      "input_tokens": 3087,
+      "output_tokens": 28,
+      "by_prompt": {
+        "extract_edges.edge": {
+          "calls": 1,
+          "input_tokens": 1965,
+          "output_tokens": 13
+        },
+        "extract_nodes.extract_text": {
+          "calls": 1,
+          "input_tokens": 1122,
+          "output_tokens": 15
+        }
+      }
+    },
+    {
+      "episode": "september-board-seat",
+      "llm_calls": 3,
+      "input_tokens": 4115,
+      "output_tokens": 162,
+      "by_prompt": {
+        "dedupe_edges.resolve_edge": {
+          "calls": 1,
+          "input_tokens": 968,
+          "output_tokens": 21
+        },
+        "extract_edges.edge": {
+          "calls": 1,
+          "input_tokens": 2041,
+          "output_tokens": 91
+        },
+        "extract_nodes.extract_text": {
+          "calls": 1,
+          "input_tokens": 1106,
+          "output_tokens": 50
+        }
+      }
+    }
+  ],
+  "llm_total": {
+    "input_tokens": 10268,
+    "output_tokens": 411
+  },
+  "embedding_total": {
+    "calls": 12,
+    "tokens": 176
+  }
+}

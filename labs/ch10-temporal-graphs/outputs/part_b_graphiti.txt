@@ -1,0 +1,71 @@
+wiki-leadership-page: 3 entities, 2 edges touched, 2 LLM calls, 3066 in / 221 out tokens
+march-announcement: 4 entities, 3 edges touched, 5 LLM calls, 6137 in / 335 out tokens
+september-board-seat: 2 entities, 1 edges touched, 3 LLM calls, 4175 in / 162 out tokens
+
+Every edge in the graph, with its four timestamps:
+  Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6
+  January 2025.
+      valid_at   2025-01-06  invalid_at 2026-03-16
+      created_at 21:24:31    expired_at 21:24:39
+  Meridian Labs is headquartered in Lisbon.
+      valid_at   2026-02-10  invalid_at --
+      created_at 21:24:31    expired_at --
+  On 16 March 2026, Dana Reyes joined Helio Systems as its Chief Technology
+  Officer.
+      valid_at   2026-03-16  invalid_at --
+      created_at 21:24:37    expired_at --
+  Priya Raman became Chief Technology Officer of Meridian Labs on 16 March
+  2026.
+      valid_at   2026-03-16  invalid_at --
+      created_at 21:24:37    expired_at --
+  Since 1 September 2026, Dana Reyes has also served on the advisory board
+  of Meridian Labs.
+      valid_at   2026-09-01  invalid_at --
+      created_at 21:24:44    expired_at --
+
+True on 20 Feb 2026 (world clock):
+  Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6
+  January 2025.
+      valid_at   2025-01-06  invalid_at 2026-03-16
+      created_at 21:24:31    expired_at 21:24:39
+  Meridian Labs is headquartered in Lisbon.
+      valid_at   2026-02-10  invalid_at --
+      created_at 21:24:31    expired_at --
+
+True on 3 Apr 2026 (world clock):
+  Priya Raman became Chief Technology Officer of Meridian Labs on 16 March
+  2026.
+      valid_at   2026-03-16  invalid_at --
+      created_at 21:24:37    expired_at --
+  On 16 March 2026, Dana Reyes joined Helio Systems as its Chief Technology
+  Officer.
+      valid_at   2026-03-16  invalid_at --
+      created_at 21:24:37    expired_at --
+  Meridian Labs is headquartered in Lisbon.
+      valid_at   2026-02-10  invalid_at --
+      created_at 21:24:31    expired_at --
+
+Asserted after episode 1, before episode 2 (ledger):
+  Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6
+  January 2025.
+      valid_at   2025-01-06  invalid_at 2026-03-16
+      created_at 21:24:31    expired_at 21:24:39
+  Meridian Labs is headquartered in Lisbon.
+      valid_at   2026-02-10  invalid_at --
+      created_at 21:24:31    expired_at --
+
+Asserted after the last episode (ledger):
+  Priya Raman became Chief Technology Officer of Meridian Labs on 16 March
+  2026.
+      valid_at   2026-03-16  invalid_at --
+      created_at 21:24:37    expired_at --
+  On 16 March 2026, Dana Reyes joined Helio Systems as its Chief Technology
+  Officer.
+      valid_at   2026-03-16  invalid_at --
+      created_at 21:24:37    expired_at --
+  Meridian Labs is headquartered in Lisbon.
+      valid_at   2026-02-10  invalid_at --
+      created_at 21:24:31    expired_at --
+
+LLM tokens for the whole run: 13378 in, 718 out (gpt-6-luna)
+Embedding tokens: 303 in 17 calls (text-embedding-3-small)

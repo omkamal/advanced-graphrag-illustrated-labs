@@ -1,0 +1,24 @@
+model: gpt-6-luna   questions: 12   runs: 3
+score: 0 to 1 per answer, by string rules against the
+gold answers; no model judges. tokens, sec: mean per
+question. USD/k: US dollars per 1,000 questions.
+
+policy      lookup relational   overview   all  tokens   sec USD/k
+------------------------------------------------------------------
+graph         1.00       0.92       0.88  0.93    1104   4.7  0.29
+
+model calls per question:
+  graph 2.2
+mean score of each run, lowest to highest:
+  graph   0.93  0.93  0.93
+graph route: 7 of 36 answers needed a repair
+  (7 repairs in all; mean score of repaired answers 1.00)
+answers below 1.00, vector route aside
+  (question, policy, run, score):
+   O4 graph 1 0.5
+   O4 graph 2 0.5
+   O4 graph 3 0.5
+   R3 graph 1 0.67
+   R3 graph 2 0.67
+   R3 graph 3 0.67
+total spend of these runs: $0.0104

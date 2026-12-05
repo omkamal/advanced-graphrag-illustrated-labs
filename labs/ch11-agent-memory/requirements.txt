@@ -1,0 +1,13 @@
+# Chapter 11 lab, main environment (Python 3.12).
+# Trimmed from `uv pip freeze` to the direct dependencies; versions as run
+# on 2026-12-04.
+graphiti-core[falkordblite]==0.32.1   # Apache-2.0; pulls falkordblite 0.13.0
+falkordblite==0.13.0                  # embedded FalkorDB, no server
+mem0ai[nlp]==2.2.1                    # Apache-2.0; [nlp] adds spaCy
+fastembed==0.9.1                      # Mem0's BM25 keyword search
+spacy==3.8.18
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+qdrant-client==1.20.0                 # embedded (on-disk) vector store
+openai==3.63.0
+tiktoken==0.14.0
+matplotlib==3.11.2

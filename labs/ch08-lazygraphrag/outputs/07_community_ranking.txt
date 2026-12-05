@@ -1,0 +1,11 @@
+community chunks  five best chunks (rank)                  promise
+1.1            9  A2(1) A5(2) A3(4) A1(5) B1(6)                3.6
+1.2           13  C1(0) A2(1) C4(3) C3(9) D3(10)               4.6
+1.3            6  A2(1) B1(6) B3(11) B4(18) B2(19)            11.0
+1.5           10  E4(14) E1(22) H2(23) E5(31) E3(36)          25.2
+1.6            6  G6(21) G3(27) G1(30) G2(34) G4(35)          29.4
+1.4            6  F6(20) F1(24) F4(32) F3(40) F2(41)          31.4
+16 best chunks by embedding alone: C1 A2 A5 C4 A3 A1 B1 B5 A4 C3 D3 B3 C5 D2 E4 C2
+relevant among them: 16
+rank of E4, the schools article: 14
+rank of the last relevant article: 19

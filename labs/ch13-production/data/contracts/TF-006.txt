@@ -1,0 +1,8 @@
+This equipment lease (reference TF-006) is made between Tessera Freight and Fenwick Customs.
+It takes effect on 1 March 2023 and runs for an initial term of 5 years.
+Invoices are payable within thirty days of receipt.
+Either party may terminate on 60 days' written notice for a change of control of the other party, its own convenience, without giving a reason or a material breach that is not cured within thirty days of written notice.
+Tessera Freight shall indemnify Fenwick Customs against losses arising from intellectual property claims. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 750,000.
+Confidentiality obligations continue for 5 years after termination.
+This agreement is governed by the law of Germany.

@@ -1,0 +1,1 @@
+Orion Event Bus. The Orion Event Bus is the company-wide message bus of Saffron Market, built on Apache Kafka. Almost every service publishes events to it or consumes events from it. The Orion Event Bus is operated by the Platform team, which is led by Samuel Adeyemi. When a broker is lost, the Platform team follows runbook RB-201.

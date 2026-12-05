@@ -1,0 +1,9 @@
+communityCount: 5   modularity: 0.523   ranLevels: 2
+  levels [5, 0]: CLOT-3, Cardivex, Thrombarin, atrial fibrillation, bruising, clot recurrence, clots from forming in the heart, deep vein thrombosis, major bleeding
+  levels [11, 4]: HEART-1, major bleeding in a small number of patients, stroke rate over two years
+  levels [16, 4]: HEART-2, bleeding time, stroke rate
+  levels [19, 7]: META-4, body weight
+  levels [21, 7]: Insumet, hypoglycemia, nausea
+  levels [23, 7]: Glucorel, obesity, type 2 diabetes
+  levels [26, 8]: HbA1c reduction after one year, Phase III, SUGAR-1
+  levels [28, 9]: HbA1c reduction, Phase II, SUGAR-2

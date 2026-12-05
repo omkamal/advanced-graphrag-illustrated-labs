@@ -1,0 +1,18 @@
+wrote 48 input files
+== graphrag index --method standard
+index seconds: 88.76
+== graphrag index --method fast
+index seconds: 43.82
+== graphrag query --method global (standard index)
+query seconds: 17.58
+== graphrag query --method local (standard index)
+query seconds: 11.07
+run             chat calls  chat tokens  embed tokens      cost
+index_standard         194       372213         35349 $  0.0839
+query_global             3        24955             0 $  0.0041 *
+query_local              1            0            22 $  0.0000 *
+index_fast              15        46338         14165 $  0.0128
+* graphrag streams the final answer call of a query and reports no
+  tokens for it, so these rows undercount (by 1 call each).
+standard: 148 entities, 214 relationships, 35 community reports
+fast: 68 entities, 236 relationships, 14 community reports

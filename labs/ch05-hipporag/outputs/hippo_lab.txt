@@ -1,0 +1,16 @@
+# python hippo_lab.py   (hipporag 2.0.0a3, gpt-4o-mini, text-embedding-3-small, run 2026-12-04)
+# progress bars and library warnings removed; nothing else edited
+{'num_phrase_nodes': 8, 'num_passage_nodes': 3, 'num_total_nodes': 11, 'num_extracted_triples': 5, 'num_triples_with_passage_node': 9, 'num_synonymy_triples': 7, 'num_total_triples': 21}
+=== RETRIEVAL ===
+Which Stanford professor studies Alzheimer's?
+  0.1173  Sudhof's lab studies the molecular basis of Alzheimer's disease.
+  0.0072  Thomas Sudhof is a professor at Stanford University.
+=== ANSWER ===
+Which Stanford professor studies Alzheimer's? -> Thomas Sudhof.
+=== QA METADATA ===
+[{'prompt_tokens': 715, 'completion_tokens': 68, 'finish_reason': 'stop'}]
+=== GRAPH ===
+nodes: 11 edges: 21
+# index-time LLM usage reported by the library's progress bars:
+NER total_prompt_tokens=483, total_completion_tokens=46
+OpenIE total_prompt_tokens=1399, total_completion_tokens=101

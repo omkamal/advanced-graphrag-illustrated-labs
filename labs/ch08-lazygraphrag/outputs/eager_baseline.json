@@ -1,0 +1,46 @@
+{
+  "index_standard": {
+    "chat_calls": 194,
+    "chat_in": 311315,
+    "chat_out": 60898,
+    "chat_tokens": 372213,
+    "embed_tokens": 35349,
+    "dollars": 0.083943,
+    "calls_counted": 194,
+    "entities": 148,
+    "relationships": 214,
+    "communities": 35,
+    "community_reports": 35
+  },
+  "query_global": {
+    "chat_calls": 3,
+    "chat_in": 24232,
+    "chat_out": 723,
+    "chat_tokens": 24955,
+    "embed_tokens": 0,
+    "dollars": 0.004069,
+    "calls_counted": 2
+  },
+  "query_local": {
+    "chat_calls": 1,
+    "chat_in": 0,
+    "chat_out": 0,
+    "chat_tokens": 0,
+    "embed_tokens": 22,
+    "dollars": 0.0,
+    "calls_counted": 0
+  },
+  "index_fast": {
+    "chat_calls": 15,
+    "chat_in": 34064,
+    "chat_out": 12274,
+    "chat_tokens": 46338,
+    "embed_tokens": 14165,
+    "dollars": 0.012757,
+    "calls_counted": 15,
+    "entities": 68,
+    "relationships": 236,
+    "communities": 14,
+    "community_reports": 14
+  }
+}

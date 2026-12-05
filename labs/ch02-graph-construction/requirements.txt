@@ -1,0 +1,7 @@
+# Chapter 2 lab -- versions that were run on 2026-12-04 (Python 3.12)
+llama-index-core==0.14.26
+llama-index-graph-stores-neo4j==0.9.0
+llama-index-llms-openai==0.9.1
+llama-index-embeddings-openai==0.8.0
+neo4j==5.28.8
+networkx==3.7

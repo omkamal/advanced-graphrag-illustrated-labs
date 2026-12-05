@@ -1,0 +1,238 @@
+2026-12-04 13:21:21,170 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/hypergraphrag
+2026-12-04 13:21:21,170 - hypergraphrag - INFO - Creating working directory <lab>/work/hypergraphrag
+2026-12-04 13:21:21,170 - hypergraphrag - INFO - Load KV llm_response_cache with 0 data
+2026-12-04 13:21:21,170 - hypergraphrag - INFO - Load KV full_docs with 0 data
+2026-12-04 13:21:21,170 - hypergraphrag - INFO - Load KV text_chunks with 0 data
+2026-12-04 13:21:21,170 - hypergraphrag - INFO - [New Docs] inserting 6 docs
+2026-12-04 13:21:21,316 - hypergraphrag - INFO - [New Chunks] inserting 6 chunks
+2026-12-04 13:21:21,316 - hypergraphrag - INFO - Inserting 6 vectors to chunks
+2026-12-04 13:21:21,662 - hypergraphrag - INFO - [Entity Extraction]...
+2026-12-04 13:21:33,258 - hypergraphrag - INFO - Inserting hyperedges into storage...
+2026-12-04 13:21:33,258 - hypergraphrag - INFO - Inserting entities into storage...
+2026-12-04 13:21:33,259 - hypergraphrag - INFO - Inserting relationships into storage...
+2026-12-04 13:21:33,260 - hypergraphrag - INFO - Inserting 35 vectors to hyperedges
+2026-12-04 13:21:33,674 - hypergraphrag - INFO - Inserting 49 vectors to entities
+2026-12-04 13:21:34,154 - hypergraphrag - INFO - Writing graph with 84 nodes, 83 edges
+2026-12-04 13:22:10,030 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/try_glean0
+2026-12-04 13:22:10,030 - hypergraphrag - INFO - Creating working directory <lab>/work/try_glean0
+2026-12-04 13:22:10,030 - hypergraphrag - INFO - Load KV llm_response_cache with 0 data
+2026-12-04 13:22:10,030 - hypergraphrag - INFO - Load KV full_docs with 0 data
+2026-12-04 13:22:10,030 - hypergraphrag - INFO - Load KV text_chunks with 0 data
+2026-12-04 13:22:10,031 - hypergraphrag - INFO - [New Docs] inserting 6 docs
+2026-12-04 13:22:10,178 - hypergraphrag - INFO - [New Chunks] inserting 6 chunks
+2026-12-04 13:22:10,178 - hypergraphrag - INFO - Inserting 6 vectors to chunks
+2026-12-04 13:22:10,501 - hypergraphrag - INFO - [Entity Extraction]...
+2026-12-04 13:22:17,499 - hypergraphrag - INFO - Inserting hyperedges into storage...
+2026-12-04 13:22:17,499 - hypergraphrag - INFO - Inserting entities into storage...
+2026-12-04 13:22:17,500 - hypergraphrag - INFO - Inserting relationships into storage...
+2026-12-04 13:22:17,500 - hypergraphrag - INFO - Inserting 17 vectors to hyperedges
+2026-12-04 13:22:18,050 - hypergraphrag - INFO - Inserting 38 vectors to entities
+2026-12-04 13:22:18,547 - hypergraphrag - INFO - Writing graph with 55 nodes, 53 edges
+2026-12-04 13:24:03,400 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/lean
+2026-12-04 13:24:03,400 - hypergraphrag - INFO - Creating working directory <lab>/work/lean
+2026-12-04 13:24:03,400 - hypergraphrag - INFO - Load KV llm_response_cache with 0 data
+2026-12-04 13:24:03,400 - hypergraphrag - INFO - Load KV full_docs with 0 data
+2026-12-04 13:24:03,401 - hypergraphrag - INFO - Load KV text_chunks with 0 data
+2026-12-04 13:24:03,402 - hypergraphrag - INFO - [New Docs] inserting 6 docs
+2026-12-04 13:24:03,557 - hypergraphrag - INFO - [New Chunks] inserting 6 chunks
+2026-12-04 13:24:03,558 - hypergraphrag - INFO - Inserting 6 vectors to chunks
+2026-12-04 13:24:03,871 - hypergraphrag - INFO - [Entity Extraction]...
+2026-12-04 13:24:09,441 - hypergraphrag - INFO - Inserting hyperedges into storage...
+2026-12-04 13:24:09,648 - hypergraphrag - INFO - Inserting entities into storage...
+2026-12-04 13:24:09,649 - hypergraphrag - INFO - Inserting relationships into storage...
+2026-12-04 13:24:09,649 - hypergraphrag - INFO - Inserting 16 vectors to hyperedges
+2026-12-04 13:24:09,997 - hypergraphrag - INFO - Inserting 37 vectors to entities
+2026-12-04 13:24:10,393 - hypergraphrag - INFO - Writing graph with 53 nodes, 49 edges
+2026-12-04 13:24:10,397 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/shipped
+2026-12-04 13:24:10,397 - hypergraphrag - INFO - Creating working directory <lab>/work/shipped
+2026-12-04 13:24:10,397 - hypergraphrag - INFO - Load KV llm_response_cache with 0 data
+2026-12-04 13:24:10,397 - hypergraphrag - INFO - Load KV full_docs with 0 data
+2026-12-04 13:24:10,397 - hypergraphrag - INFO - Load KV text_chunks with 0 data
+2026-12-04 13:24:10,397 - hypergraphrag - INFO - [New Docs] inserting 6 docs
+2026-12-04 13:24:10,398 - hypergraphrag - INFO - [New Chunks] inserting 6 chunks
+2026-12-04 13:24:10,398 - hypergraphrag - INFO - Inserting 6 vectors to chunks
+2026-12-04 13:24:10,753 - hypergraphrag - INFO - [Entity Extraction]...
+2026-12-04 13:24:20,919 - hypergraphrag - INFO - Inserting hyperedges into storage...
+2026-12-04 13:24:20,920 - hypergraphrag - INFO - Inserting entities into storage...
+2026-12-04 13:24:20,921 - hypergraphrag - INFO - Inserting relationships into storage...
+2026-12-04 13:24:20,921 - hypergraphrag - INFO - Inserting 33 vectors to hyperedges
+2026-12-04 13:24:21,357 - hypergraphrag - INFO - Inserting 56 vectors to entities
+2026-12-04 13:24:21,829 - hypergraphrag - INFO - Writing graph with 89 nodes, 81 edges
+2026-12-04 13:25:46,402 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/lean
+2026-12-04 13:25:46,403 - hypergraphrag - INFO - Load KV full_docs with 6 data
+2026-12-04 13:25:46,403 - hypergraphrag - INFO - Load KV text_chunks with 6 data
+2026-12-04 13:25:46,406 - hypergraphrag - INFO - Loaded graph from <lab>/work/lean/graph_chunk_entity_relation.graphml with 53 nodes, 49 edges
+2026-12-04 13:25:46,407 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/shipped
+2026-12-04 13:25:46,408 - hypergraphrag - INFO - Load KV full_docs with 6 data
+2026-12-04 13:25:46,408 - hypergraphrag - INFO - Load KV text_chunks with 6 data
+2026-12-04 13:25:46,409 - hypergraphrag - INFO - Loaded graph from <lab>/work/shipped/graph_chunk_entity_relation.graphml with 89 nodes, 81 edges
+2026-12-04 13:25:51,277 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:25:51,542 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:25:51,822 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:25:54,659 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:25:54,881 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:25:55,079 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:25:58,195 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:25:58,446 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:25:58,713 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:26:03,103 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:03,316 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:26:03,532 - hypergraphrag - INFO - Global query uses 8 entites, 5 relations, 3 text units
+2026-12-04 13:26:06,348 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:06,510 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:26:06,706 - hypergraphrag - INFO - Global query uses 8 entites, 5 relations, 3 text units
+2026-12-04 13:26:08,761 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:08,971 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:26:09,233 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:26:14,527 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:14,817 - hypergraphrag - INFO - Local query uses 5 entites, 7 relations, 2 text units
+2026-12-04 13:26:15,041 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 3 text units
+2026-12-04 13:26:18,049 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:18,270 - hypergraphrag - INFO - Local query uses 5 entites, 7 relations, 2 text units
+2026-12-04 13:26:18,454 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 3 text units
+2026-12-04 13:26:20,866 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:21,076 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:26:21,266 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:26:25,698 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:25,937 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:26:26,168 - hypergraphrag - INFO - Global query uses 10 entites, 5 relations, 4 text units
+2026-12-04 13:26:28,866 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:29,056 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:26:29,323 - hypergraphrag - INFO - Global query uses 10 entites, 5 relations, 4 text units
+2026-12-04 13:26:32,096 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:32,302 - hypergraphrag - INFO - Local query uses 53 entites, 78 relations, 6 text units
+2026-12-04 13:26:32,573 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:26:37,833 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:38,048 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:26:38,237 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:26:42,047 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:42,276 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:26:42,473 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:26:46,173 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:46,414 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:26:46,612 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:26:51,738 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:52,131 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 5 text units
+2026-12-04 13:26:52,373 - hypergraphrag - INFO - Global query uses 11 entites, 5 relations, 4 text units
+2026-12-04 13:26:55,643 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:55,949 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 5 text units
+2026-12-04 13:26:56,120 - hypergraphrag - INFO - Global query uses 11 entites, 5 relations, 4 text units
+2026-12-04 13:26:58,551 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:26:58,826 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:26:59,018 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:27:04,693 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:04,916 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 4 text units
+2026-12-04 13:27:05,182 - hypergraphrag - INFO - Global query uses 17 entites, 5 relations, 4 text units
+2026-12-04 13:27:09,666 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:09,924 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 4 text units
+2026-12-04 13:27:10,219 - hypergraphrag - INFO - Global query uses 17 entites, 5 relations, 4 text units
+2026-12-04 13:27:13,082 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:13,347 - hypergraphrag - INFO - Local query uses 53 entites, 76 relations, 6 text units
+2026-12-04 13:27:13,525 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:27:20,065 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:20,222 - hypergraphrag - INFO - Local query uses 5 entites, 13 relations, 6 text units
+2026-12-04 13:27:20,393 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:27:26,723 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:26,925 - hypergraphrag - INFO - Local query uses 5 entites, 13 relations, 6 text units
+2026-12-04 13:27:27,142 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:27:31,044 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:31,250 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:27:31,508 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:27:35,039 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:35,280 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:27:35,499 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:27:37,759 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:37,996 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:27:38,140 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:27:40,742 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:27:40,996 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:27:41,224 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:28:49,938 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/lean
+2026-12-04 13:28:49,938 - hypergraphrag - INFO - Load KV full_docs with 6 data
+2026-12-04 13:28:49,938 - hypergraphrag - INFO - Load KV text_chunks with 6 data
+2026-12-04 13:28:49,940 - hypergraphrag - INFO - Loaded graph from <lab>/work/lean/graph_chunk_entity_relation.graphml with 53 nodes, 49 edges
+2026-12-04 13:28:49,941 - hypergraphrag - INFO - Logger initialized for working directory: <lab>/work/shipped
+2026-12-04 13:28:49,941 - hypergraphrag - INFO - Load KV full_docs with 6 data
+2026-12-04 13:28:49,941 - hypergraphrag - INFO - Load KV text_chunks with 6 data
+2026-12-04 13:28:49,943 - hypergraphrag - INFO - Loaded graph from <lab>/work/shipped/graph_chunk_entity_relation.graphml with 89 nodes, 81 edges
+2026-12-04 13:28:54,947 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:28:55,150 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:28:55,388 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:28:58,310 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:28:58,576 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:28:58,837 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:29:01,898 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:02,145 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:29:02,349 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:29:07,601 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:07,813 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:29:08,068 - hypergraphrag - INFO - Global query uses 8 entites, 5 relations, 3 text units
+2026-12-04 13:29:10,243 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:10,457 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:29:10,647 - hypergraphrag - INFO - Global query uses 8 entites, 5 relations, 3 text units
+2026-12-04 13:29:12,748 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:12,964 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:29:13,120 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:29:18,867 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:19,048 - hypergraphrag - INFO - Local query uses 5 entites, 7 relations, 2 text units
+2026-12-04 13:29:19,335 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 3 text units
+2026-12-04 13:29:22,082 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:22,309 - hypergraphrag - INFO - Local query uses 5 entites, 6 relations, 3 text units
+2026-12-04 13:29:22,555 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 3 text units
+2026-12-04 13:29:25,163 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:25,429 - hypergraphrag - INFO - Local query uses 55 entites, 80 relations, 6 text units
+2026-12-04 13:29:25,724 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:29:31,641 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:31,942 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:29:32,323 - hypergraphrag - INFO - Global query uses 10 entites, 5 relations, 4 text units
+2026-12-04 13:29:35,102 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:35,352 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:29:35,614 - hypergraphrag - INFO - Global query uses 10 entites, 5 relations, 4 text units
+2026-12-04 13:29:38,422 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:38,617 - hypergraphrag - INFO - Local query uses 53 entites, 78 relations, 6 text units
+2026-12-04 13:29:38,907 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:29:45,159 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:45,361 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:29:45,596 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:29:50,180 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:50,396 - hypergraphrag - INFO - Local query uses 5 entites, 5 relations, 3 text units
+2026-12-04 13:29:50,656 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:29:53,623 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:53,892 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:29:54,063 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:29:59,533 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:29:59,746 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 5 text units
+2026-12-04 13:29:59,964 - hypergraphrag - INFO - Global query uses 11 entites, 5 relations, 4 text units
+2026-12-04 13:30:02,223 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:02,557 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 5 text units
+2026-12-04 13:30:02,763 - hypergraphrag - INFO - Global query uses 11 entites, 5 relations, 4 text units
+2026-12-04 13:30:05,629 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:05,896 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:30:06,187 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:30:12,270 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:12,457 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 4 text units
+2026-12-04 13:30:12,760 - hypergraphrag - INFO - Global query uses 17 entites, 5 relations, 4 text units
+2026-12-04 13:30:17,018 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:17,319 - hypergraphrag - INFO - Local query uses 5 entites, 8 relations, 4 text units
+2026-12-04 13:30:17,475 - hypergraphrag - INFO - Global query uses 17 entites, 5 relations, 4 text units
+2026-12-04 13:30:20,777 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:21,022 - hypergraphrag - INFO - Local query uses 53 entites, 76 relations, 6 text units
+2026-12-04 13:30:21,214 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:30:27,436 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:27,620 - hypergraphrag - INFO - Local query uses 5 entites, 13 relations, 6 text units
+2026-12-04 13:30:27,810 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:30:31,715 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:31,931 - hypergraphrag - INFO - Local query uses 5 entites, 13 relations, 6 text units
+2026-12-04 13:30:32,122 - hypergraphrag - INFO - Global query uses 12 entites, 5 relations, 4 text units
+2026-12-04 13:30:35,670 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:35,911 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:30:36,154 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:30:39,211 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:39,390 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:30:40,127 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units
+2026-12-04 13:30:42,039 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:42,247 - hypergraphrag - INFO - Local query uses 56 entites, 81 relations, 6 text units
+2026-12-04 13:30:42,592 - hypergraphrag - INFO - Global query uses 56 entites, 33 relations, 6 text units
+2026-12-04 13:30:44,981 - hypergraphrag - INFO - kw_prompt result:
+2026-12-04 13:30:45,255 - hypergraphrag - INFO - Local query uses 5 entites, 11 relations, 5 text units
+2026-12-04 13:30:45,613 - hypergraphrag - INFO - Global query uses 7 entites, 5 relations, 3 text units

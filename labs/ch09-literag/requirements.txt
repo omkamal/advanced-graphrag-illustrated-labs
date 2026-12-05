@@ -1,0 +1,19 @@
+# Lab environment for Chapter 9 (Python 3.12), direct dependencies only.
+# The official LiteRAG engine is not on PyPI under this name; install it
+# from the pinned commit (MIT licence, package version 1.0.0):
+literag @ git+https://github.com/CLOUDLAB-URV/LiteRAG.git@90d8110f902a41ec6b78445041d498ea0a4aecd2
+lancedb==0.42.1
+litellm==1.112.1
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.5
+openai==3.63.0
+pandas==3.1.2
+pyarrow==26.0.1
+tiktoken==0.14.0
+
+# The indexing step and the GraphRAG baselines (00_index_with_graphrag.sh,
+# 08a_graphrag_baselines.py) run in a SECOND environment, work/index-venv,
+# because graphrag 2.7.1 needs NumPy 1.x:
+#   graphrag==2.7.1
+#   pyarrow==19.0.1

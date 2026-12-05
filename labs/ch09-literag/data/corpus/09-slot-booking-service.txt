@@ -1,0 +1,1 @@
+Slot Booking Service. The Slot Booking Service lets a shopper reserve a delivery window. It consumes OrderPlaced events from the Orion Event Bus. Before it confirms a window, it asks the Compass Route Planner how much van capacity is left. The Slot Booking Service is owned by the Logistics team, which is led by Priya Nair. It runs on the Hangar Kubernetes cluster.

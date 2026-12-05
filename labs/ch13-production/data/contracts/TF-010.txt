@@ -1,0 +1,8 @@
+This equipment lease (reference TF-010) is made between Tessera Freight and Juniper Insurance.
+It takes effect on 1 March 2023 and runs for an initial term of 3 years.
+Invoices are payable within thirty days of receipt.
+Either party may terminate on 30 days' written notice for a change of control of the other party, the insolvency of the other party or a material breach that is not cured within thirty days of written notice.
+Tessera Freight shall indemnify Juniper Insurance against losses arising from intellectual property claims. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 1,000,000.
+Confidentiality obligations continue for 5 years after termination.
+This agreement is governed by the law of the Netherlands.

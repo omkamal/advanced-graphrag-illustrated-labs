@@ -1,0 +1,488 @@
+{
+ "us": "Tessera Freight",
+ "parents": {
+  "Orion Holdings": [
+   "Corvus Packaging",
+   "Greyling Software",
+   "Kelso Telematics",
+   "Stanmore Cloud",
+   "Upwell Scanners"
+  ],
+  "Halden Group": [
+   "Dunmore Cold Chain",
+   "Hollis Warehousing",
+   "Mossgate Pallets",
+   "Varley Forklifts"
+  ],
+  "Marlow Capital": [
+   "Juniper Insurance",
+   "Northgate Leasing",
+   "Pendle Analytics"
+  ]
+ },
+ "contracts": [
+  {
+   "id": "TF-001",
+   "party": "Aldgate Robotics",
+   "type": "services agreement",
+   "law": "the Netherlands",
+   "year": 2023,
+   "term_years": 2,
+   "notice_days": 45,
+   "cap_eur": 500000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Aldgate Robotics",
+   "covers": "data breaches",
+   "indemnity_survives": false,
+   "conf_years": 3,
+   "triggers": [
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-002",
+   "party": "Brightwater Foods",
+   "type": "supply agreement",
+   "law": "Germany",
+   "year": 2023,
+   "term_years": 1,
+   "notice_days": 60,
+   "cap_eur": 1000000,
+   "indemnifier": "Brightwater Foods",
+   "indemnified": "Tessera Freight",
+   "covers": "personal injury",
+   "indemnity_survives": false,
+   "conf_years": 5,
+   "triggers": [
+    "change of control",
+    "convenience",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-003",
+   "party": "Corvus Packaging",
+   "type": "equipment lease",
+   "law": "Germany",
+   "year": 2025,
+   "term_years": 3,
+   "notice_days": 30,
+   "cap_eur": 750000,
+   "indemnifier": "Corvus Packaging",
+   "indemnified": "Tessera Freight",
+   "covers": "product defects",
+   "indemnity_survives": false,
+   "conf_years": 3,
+   "triggers": [
+    "change of control",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-004",
+   "party": "Dunmore Cold Chain",
+   "type": "services agreement",
+   "law": "Singapore",
+   "year": 2024,
+   "term_years": 3,
+   "notice_days": 60,
+   "cap_eur": 1000000,
+   "indemnifier": "Dunmore Cold Chain",
+   "indemnified": "Tessera Freight",
+   "covers": "product defects",
+   "indemnity_survives": false,
+   "conf_years": 7,
+   "triggers": [
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-005",
+   "party": "Eastfield Tyres",
+   "type": "services agreement",
+   "law": "Germany",
+   "year": 2023,
+   "term_years": 1,
+   "notice_days": 90,
+   "cap_eur": 5000000,
+   "indemnifier": "Eastfield Tyres",
+   "indemnified": "Tessera Freight",
+   "covers": "personal injury",
+   "indemnity_survives": true,
+   "conf_years": 7,
+   "triggers": [
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-006",
+   "party": "Fenwick Customs",
+   "type": "equipment lease",
+   "law": "Germany",
+   "year": 2023,
+   "term_years": 5,
+   "notice_days": 60,
+   "cap_eur": 750000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Fenwick Customs",
+   "covers": "intellectual property claims",
+   "indemnity_survives": false,
+   "conf_years": 5,
+   "triggers": [
+    "change of control",
+    "convenience",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-007",
+   "party": "Greyling Software",
+   "type": "services agreement",
+   "law": "New York",
+   "year": 2023,
+   "term_years": 1,
+   "notice_days": 120,
+   "cap_eur": 5000000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Greyling Software",
+   "covers": "data breaches",
+   "indemnity_survives": true,
+   "conf_years": 5,
+   "triggers": [
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-008",
+   "party": "Hollis Warehousing",
+   "type": "services agreement",
+   "law": "the Netherlands",
+   "year": 2022,
+   "term_years": 5,
+   "notice_days": 120,
+   "cap_eur": 2000000,
+   "indemnifier": "Hollis Warehousing",
+   "indemnified": "Tessera Freight",
+   "covers": "data breaches",
+   "indemnity_survives": false,
+   "conf_years": 5,
+   "triggers": [
+    "change of control",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-009",
+   "party": "Ironbridge Fuel",
+   "type": "equipment lease",
+   "law": "Germany",
+   "year": 2024,
+   "term_years": 1,
+   "notice_days": 90,
+   "cap_eur": 2000000,
+   "indemnifier": "Ironbridge Fuel",
+   "indemnified": "Tessera Freight",
+   "covers": "product defects",
+   "indemnity_survives": false,
+   "conf_years": 2,
+   "triggers": [
+    "convenience",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-010",
+   "party": "Juniper Insurance",
+   "type": "equipment lease",
+   "law": "the Netherlands",
+   "year": 2023,
+   "term_years": 3,
+   "notice_days": 30,
+   "cap_eur": 1000000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Juniper Insurance",
+   "covers": "intellectual property claims",
+   "indemnity_survives": false,
+   "conf_years": 5,
+   "triggers": [
+    "change of control",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-011",
+   "party": "Kelso Telematics",
+   "type": "services agreement",
+   "law": "Germany",
+   "year": 2023,
+   "term_years": 3,
+   "notice_days": 90,
+   "cap_eur": 500000,
+   "indemnifier": "Kelso Telematics",
+   "indemnified": "Tessera Freight",
+   "covers": "product defects",
+   "indemnity_survives": true,
+   "conf_years": 5,
+   "triggers": [
+    "convenience",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-012",
+   "party": "Larkhill Staffing",
+   "type": "supply agreement",
+   "law": "Germany",
+   "year": 2023,
+   "term_years": 5,
+   "notice_days": 90,
+   "cap_eur": 2000000,
+   "indemnifier": "Larkhill Staffing",
+   "indemnified": "Tessera Freight",
+   "covers": "personal injury",
+   "indemnity_survives": true,
+   "conf_years": 5,
+   "triggers": [
+    "change of control",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-013",
+   "party": "Mossgate Pallets",
+   "type": "software licence",
+   "law": "the Netherlands",
+   "year": 2023,
+   "term_years": 3,
+   "notice_days": 60,
+   "cap_eur": 2000000,
+   "indemnifier": "Mossgate Pallets",
+   "indemnified": "Tessera Freight",
+   "covers": "personal injury",
+   "indemnity_survives": true,
+   "conf_years": 5,
+   "triggers": [
+    "convenience",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-014",
+   "party": "Northgate Leasing",
+   "type": "equipment lease",
+   "law": "England and Wales",
+   "year": 2024,
+   "term_years": 3,
+   "notice_days": 45,
+   "cap_eur": 250000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Northgate Leasing",
+   "covers": "product defects",
+   "indemnity_survives": true,
+   "conf_years": 3,
+   "triggers": [
+    "change of control",
+    "convenience",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-015",
+   "party": "Oakhurst Security",
+   "type": "supply agreement",
+   "law": "New York",
+   "year": 2024,
+   "term_years": 1,
+   "notice_days": 60,
+   "cap_eur": 750000,
+   "indemnifier": "Oakhurst Security",
+   "indemnified": "Tessera Freight",
+   "covers": "intellectual property claims",
+   "indemnity_survives": true,
+   "conf_years": 3,
+   "triggers": [
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-016",
+   "party": "Pendle Analytics",
+   "type": "equipment lease",
+   "law": "the Netherlands",
+   "year": 2025,
+   "term_years": 1,
+   "notice_days": 120,
+   "cap_eur": 250000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Pendle Analytics",
+   "covers": "data breaches",
+   "indemnity_survives": false,
+   "conf_years": 5,
+   "triggers": [
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-017",
+   "party": "Quarry Lane Repairs",
+   "type": "supply agreement",
+   "law": "Germany",
+   "year": 2022,
+   "term_years": 1,
+   "notice_days": 45,
+   "cap_eur": 5000000,
+   "indemnifier": "Quarry Lane Repairs",
+   "indemnified": "Tessera Freight",
+   "covers": "data breaches",
+   "indemnity_survives": true,
+   "conf_years": 5,
+   "triggers": [
+    "change of control",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-018",
+   "party": "Redfern Couriers",
+   "type": "software licence",
+   "law": "England and Wales",
+   "year": 2022,
+   "term_years": 1,
+   "notice_days": 60,
+   "cap_eur": 1000000,
+   "indemnifier": "Redfern Couriers",
+   "indemnified": "Tessera Freight",
+   "covers": "personal injury",
+   "indemnity_survives": true,
+   "conf_years": 5,
+   "triggers": [
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-019",
+   "party": "Stanmore Cloud",
+   "type": "software licence",
+   "law": "Germany",
+   "year": 2024,
+   "term_years": 2,
+   "notice_days": 45,
+   "cap_eur": 750000,
+   "indemnifier": "Stanmore Cloud",
+   "indemnified": "Tessera Freight",
+   "covers": "personal injury",
+   "indemnity_survives": true,
+   "conf_years": 7,
+   "triggers": [
+    "change of control",
+    "convenience",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-020",
+   "party": "Thornbury Signage",
+   "type": "equipment lease",
+   "law": "the Netherlands",
+   "year": 2025,
+   "term_years": 5,
+   "notice_days": 45,
+   "cap_eur": 250000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Thornbury Signage",
+   "covers": "data breaches",
+   "indemnity_survives": true,
+   "conf_years": 3,
+   "triggers": [
+    "change of control",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-021",
+   "party": "Upwell Scanners",
+   "type": "equipment lease",
+   "law": "Singapore",
+   "year": 2022,
+   "term_years": 2,
+   "notice_days": 90,
+   "cap_eur": 250000,
+   "indemnifier": "Upwell Scanners",
+   "indemnified": "Tessera Freight",
+   "covers": "data breaches",
+   "indemnity_survives": false,
+   "conf_years": 3,
+   "triggers": [
+    "change of control",
+    "convenience",
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-022",
+   "party": "Varley Forklifts",
+   "type": "equipment lease",
+   "law": "Germany",
+   "year": 2023,
+   "term_years": 5,
+   "notice_days": 30,
+   "cap_eur": 2000000,
+   "indemnifier": "Tessera Freight",
+   "indemnified": "Varley Forklifts",
+   "covers": "data breaches",
+   "indemnity_survives": true,
+   "conf_years": 2,
+   "triggers": [
+    "insolvency",
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-023",
+   "party": "Westcombe Cleaning",
+   "type": "supply agreement",
+   "law": "Singapore",
+   "year": 2025,
+   "term_years": 2,
+   "notice_days": 120,
+   "cap_eur": 5000000,
+   "indemnifier": "Westcombe Cleaning",
+   "indemnified": "Tessera Freight",
+   "covers": "data breaches",
+   "indemnity_survives": true,
+   "conf_years": 3,
+   "triggers": [
+    "material breach"
+   ]
+  },
+  {
+   "id": "TF-024",
+   "party": "Yarrow Maps",
+   "type": "services agreement",
+   "law": "Germany",
+   "year": 2022,
+   "term_years": 3,
+   "notice_days": 45,
+   "cap_eur": 500000,
+   "indemnifier": "Yarrow Maps",
+   "indemnified": "Tessera Freight",
+   "covers": "intellectual property claims",
+   "indemnity_survives": false,
+   "conf_years": 2,
+   "triggers": [
+    "material breach"
+   ]
+  }
+ ]
+}

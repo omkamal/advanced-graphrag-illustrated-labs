@@ -1,0 +1,242 @@
+{
+  "meter": {
+    "write": {
+      "llm": {
+        "calls": 30,
+        "input_tokens": 22297,
+        "output_tokens": 2905
+      },
+      "embedding": {
+        "calls": 72,
+        "input_tokens": 273,
+        "output_tokens": 0
+      }
+    },
+    "query": {
+      "embedding": {
+        "calls": 12,
+        "input_tokens": 63,
+        "output_tokens": 0
+      },
+      "llm": {
+        "calls": 5,
+        "input_tokens": 789,
+        "output_tokens": 144
+      }
+    }
+  },
+  "memories": 7,
+  "store": [
+    "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO",
+    "Moved from Lisbon to Berlin last week",
+    "Manages the Meridian Labs account",
+    "Prefers client calls in the afternoon, after 2 pm",
+    "Priya Raman has been the CTO of Meridian Labs since March 2026",
+    "Name is Lena Ortiz",
+    "Based in Berlin now"
+  ],
+  "graph": [
+    {
+      "source": "client_calls",
+      "relationship": "scheduled_in",
+      "target": "afternoon"
+    },
+    {
+      "source": "client_calls",
+      "relationship": "after",
+      "target": "2_pm"
+    },
+    {
+      "source": "dana_reyes",
+      "relationship": "left",
+      "target": "meridian_labs"
+    },
+    {
+      "source": "dana_reyes",
+      "relationship": "joined",
+      "target": "helio_systems"
+    },
+    {
+      "source": "dana_reyes",
+      "relationship": "is",
+      "target": "cto"
+    },
+    {
+      "source": "meridian_labs",
+      "relationship": "has",
+      "target": "priya_raman"
+    },
+    {
+      "source": "lena",
+      "relationship": "moved_from",
+      "target": "lisbon"
+    },
+    {
+      "source": "lena",
+      "relationship": "moved_to",
+      "target": "berlin"
+    },
+    {
+      "source": "lena",
+      "relationship": "based_in",
+      "target": "berlin"
+    },
+    {
+      "source": "user_id:_lena",
+      "relationship": "prefers",
+      "target": "client_calls"
+    },
+    {
+      "source": "helio_systems",
+      "relationship": "has",
+      "target": "dana_reyes"
+    },
+    {
+      "source": "priya_raman",
+      "relationship": "has_been",
+      "target": "cto"
+    },
+    {
+      "source": "priya_raman",
+      "relationship": "of",
+      "target": "meridian_labs"
+    }
+  ],
+  "answers": {
+    "q1": {
+      "memories": [
+        "Manages the Meridian Labs account",
+        "Priya Raman has been the CTO of Meridian Labs since March 2026",
+        "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO",
+        "Based in Berlin now"
+      ],
+      "relations": [
+        {
+          "source": "priya_raman",
+          "relationship": "of",
+          "destination": "meridian_labs"
+        },
+        {
+          "source": "dana_reyes",
+          "relationship": "left",
+          "destination": "meridian_labs"
+        },
+        {
+          "source": "meridian_labs",
+          "relationship": "has",
+          "destination": "priya_raman"
+        }
+      ]
+    },
+    "q2": {
+      "memories": [
+        "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO",
+        "Name is Lena Ortiz",
+        "Manages the Meridian Labs account",
+        "Priya Raman has been the CTO of Meridian Labs since March 2026"
+      ],
+      "relations": [
+        {
+          "source": "helio_systems",
+          "relationship": "has",
+          "destination": "dana_reyes"
+        },
+        {
+          "source": "dana_reyes",
+          "relationship": "left",
+          "destination": "meridian_labs"
+        },
+        {
+          "source": "dana_reyes",
+          "relationship": "is",
+          "destination": "cto"
+        },
+        {
+          "source": "dana_reyes",
+          "relationship": "joined",
+          "destination": "helio_systems"
+        }
+      ]
+    },
+    "q3": {
+      "memories": [
+        "Prefers client calls in the afternoon, after 2 pm",
+        "Name is Lena Ortiz",
+        "Manages the Meridian Labs account",
+        "Priya Raman has been the CTO of Meridian Labs since March 2026"
+      ],
+      "relations": [
+        {
+          "source": "lena",
+          "relationship": "moved_from",
+          "destination": "lisbon"
+        },
+        {
+          "source": "lena",
+          "relationship": "based_in",
+          "destination": "berlin"
+        },
+        {
+          "source": "lena",
+          "relationship": "moved_to",
+          "destination": "berlin"
+        }
+      ]
+    },
+    "q4": {
+      "memories": [
+        "Name is Lena Ortiz",
+        "Based in Berlin now",
+        "Moved from Lisbon to Berlin last week",
+        "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO"
+      ],
+      "relations": [
+        {
+          "source": "lena",
+          "relationship": "moved_from",
+          "destination": "lisbon"
+        },
+        {
+          "source": "lena",
+          "relationship": "based_in",
+          "destination": "berlin"
+        },
+        {
+          "source": "lena",
+          "relationship": "moved_to",
+          "destination": "berlin"
+        }
+      ]
+    },
+    "q5": {
+      "memories": [
+        "Priya Raman has been the CTO of Meridian Labs since March 2026",
+        "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO",
+        "Manages the Meridian Labs account",
+        "Based in Berlin now"
+      ],
+      "relations": [
+        {
+          "source": "priya_raman",
+          "relationship": "of",
+          "destination": "meridian_labs"
+        },
+        {
+          "source": "dana_reyes",
+          "relationship": "is",
+          "destination": "cto"
+        },
+        {
+          "source": "priya_raman",
+          "relationship": "has_been",
+          "destination": "cto"
+        },
+        {
+          "source": "dana_reyes",
+          "relationship": "left",
+          "destination": "meridian_labs"
+        }
+      ]
+    }
+  }
+}

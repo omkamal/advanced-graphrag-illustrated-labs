@@ -1,0 +1,40 @@
+corpus: 25 documents, 2956 words
+vector index: 97 chunks, 5250 embedding tokens, 0 LLM calls
+form: loose (first attempt)
+extraction: 25 LLM calls, 8488 tokens in, 7203 out, 66 s
+graph: 64 nodes, 139 edges
+  wrong TF-001.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-002.txt counterparty: 'Tessera Freight and Brightwater Foods', should be 'Brightwater Foods'
+  wrong TF-002.txt indemnity_covers: 'losses arising from personal injury', should be 'personal injury'
+  wrong TF-003.txt counterparty: 'Tessera Freight and Corvus Packaging', should be 'Corvus Packaging'
+  wrong TF-003.txt indemnity_covers: 'losses arising from product defects', should be 'product defects'
+  wrong TF-004.txt indemnity_covers: 'losses arising from product defects', should be 'product defects'
+  wrong TF-005.txt indemnity_covers: 'losses arising from personal injury', should be 'personal injury'
+  wrong TF-006.txt counterparty: 'Tessera Freight and Fenwick Customs', should be 'Fenwick Customs'
+  wrong TF-006.txt indemnity_covers: 'Losses arising from intellectual property claims', should be 'intellectual property claims'
+  wrong TF-007.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-008.txt counterparty: 'Tessera Freight and Hollis Warehousing', should be 'Hollis Warehousing'
+  wrong TF-008.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-009.txt counterparty: 'Tessera Freight and Ironbridge Fuel', should be 'Ironbridge Fuel'
+  wrong TF-009.txt indemnity_covers: 'losses arising from product defects', should be 'product defects'
+  wrong TF-010.txt counterparty: 'Tessera Freight and Juniper Insurance', should be 'Juniper Insurance'
+  wrong TF-010.txt indemnity_covers: 'losses arising from intellectual property claims', should be 'intellectual property claims'
+  wrong TF-011.txt indemnity_covers: 'losses arising from product defects', should be 'product defects'
+  wrong TF-012.txt indemnity_covers: 'losses arising from personal injury', should be 'personal injury'
+  wrong TF-013.txt counterparty: 'Tessera Freight and Mossgate Pallets', should be 'Mossgate Pallets'
+  wrong TF-013.txt indemnity_covers: 'losses arising from personal injury', should be 'personal injury'
+  wrong TF-014.txt indemnity_covers: 'losses arising from product defects', should be 'product defects'
+  wrong TF-015.txt indemnity_covers: 'losses arising from intellectual property claims', should be 'intellectual property claims'
+  wrong TF-016.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-017.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-018.txt indemnity_covers: 'losses arising from personal injury', should be 'personal injury'
+  wrong TF-019.txt indemnity_covers: 'losses arising from personal injury', should be 'personal injury'
+  wrong TF-020.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-021.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-022.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-023.txt indemnity_covers: 'losses arising from data breaches', should be 'data breaches'
+  wrong TF-024.txt counterparty: 'Tessera Freight and Yarrow Maps', should be 'Yarrow Maps'
+  wrong TF-024.txt indemnity_covers: 'Losses arising from intellectual property claims', should be 'intellectual property claims'
+extraction check: 304 of 336 contract fields correct; 12 of 12 subsidiary links correct
+model: gpt-6-luna
+index cost: vector $0.00011, graph $0.00445

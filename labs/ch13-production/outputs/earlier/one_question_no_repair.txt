@@ -1,0 +1,44 @@
+QUESTION: Which counterparties owe Tessera Freight an indemnity
+    that survives termination, in an agreement with a notice
+    period shorter than 60 days?
+
+[schema handed to the model]
+(:Company) properties: name
+(:Contract) properties: id, type, governing_law, start_year,
+    term_years, notice_days, liability_cap_eur,
+    confidentiality_years, source
+  Contract.type is one of: ['services agreement', 'supply
+      agreement', 'equipment lease', 'software licence']
+  Contract.governing_law is one of: ['Netherlands', 'Germany',
+      'Singapore', 'New York', 'England and Wales']
+(:Trigger) properties: name
+  Trigger.name is one of: ['insolvency', 'material breach',
+      'change of control', 'convenience']
+(:Company)-[:PARTY_TO]->(:Contract)
+(:Contract)-[:TERMINABLE_ON]->(:Trigger)
+(:Company)-[:INDEMNIFIES]->(:Company) properties: contract_id,
+    covers, survives_termination
+(:Company)-[:SUBSIDIARY_OF]->(:Company)
+  INDEMNIFIES.covers is one of: ['data breaches', 'intellectual
+      property claims', 'product defects', 'personal injury']
+
+[generate_cypher]
+MATCH (counterparty:Company)-[i:INDEMNIFIES]->(tessera:Company),
+      (counterparty)-[:PARTY_TO]->(c:Contract),
+      (tessera)-[:PARTY_TO]->(c)
+WHERE tessera.name = 'Tessera Freight'
+  AND i.contract_id = c.id
+  AND i.survives_termination = true
+  AND c.notice_days < 60
+RETURN DISTINCT counterparty.name AS counterparty, c.id AS
+    contract_id, c.notice_days AS notice_days
+
+[execute_query]
+2 rows
+
+[summarize]
+- Quarry Lane Repairs \u2014 TF-017, 45-day notice period [TF-017]
+- Stanmore Cloud \u2014 TF-019, 45-day notice period [TF-019]
+
+repairs: 0   model calls: 2   time: 5.8 s
+tokens: 795 in, 394 out, 27 embedded

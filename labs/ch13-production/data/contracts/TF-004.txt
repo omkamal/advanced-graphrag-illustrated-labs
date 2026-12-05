@@ -1,0 +1,8 @@
+Agreement TF-004: a services agreement between Tessera Freight and Dunmore Cold Chain.
+It takes effect on 1 March 2024 and runs for an initial term of 3 years.
+Invoices are payable within thirty days of receipt.
+Either party may terminate on 60 days' written notice for the insolvency of the other party or a material breach that is not cured within thirty days of written notice.
+Dunmore Cold Chain shall indemnify Tessera Freight against losses arising from product defects. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 1,000,000.
+Confidentiality obligations continue for 7 years after termination.
+This agreement is governed by the law of Singapore.

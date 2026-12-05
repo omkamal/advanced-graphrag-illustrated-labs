@@ -1,0 +1,30 @@
+A. Flattening facts into pairs
+  world 1: 1 fact(s) -> pairwise edges:
+      Aalto Motors -- Cedar Optics
+      Aalto Motors -- Northwind Robotics
+      Cedar Optics -- Northwind Robotics
+  world 2: 3 fact(s) -> pairwise edges:
+      Aalto Motors -- Cedar Optics
+      Aalto Motors -- Northwind Robotics
+      Cedar Optics -- Northwind Robotics
+  same edges? True
+  same facts? False
+
+B. 2 licence facts -> 8 triples
+     ('Tri-Lens patent', 'licensed_to', 'Helix Drones')
+     ('Tri-Lens patent', 'licensed_in', 'Japan')
+     ('Tri-Lens patent', 'royalty', '4 percent')
+     ('Tri-Lens patent', 'licensed_in_year', '2020')
+     ('Tri-Lens patent', 'licensed_to', 'Kestrel Aero')
+     ('Tri-Lens patent', 'licensed_in', 'Canada')
+     ('Tri-Lens patent', 'royalty', '6 percent')
+     ('Tri-Lens patent', 'licensed_in_year', '2021')
+  facts consistent with the triples: 16
+  of which true: 2   ghosts: 14
+  one ghost: ('Helix Drones', 'Canada', '6 percent', '2020') -> consistent? True
+  'What royalty does Helix Drones pay?' -> ['4 percent', '6 percent']
+
+C. The same facts as hyperedges
+    arity 6: ('Tri-Lens patent', 'Northwind Robotics', 'Helix Drones', 'Japan', '4 percent', '2020')
+    arity 6: ('Tri-Lens patent', 'Northwind Robotics', 'Kestrel Aero', 'Canada', '6 percent', '2021')
+  'What royalty does Helix Drones pay?' -> ['4 percent']

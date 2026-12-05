@@ -1,0 +1,6 @@
+# Chapter 5 lab -- versions that were run on 2026-12-04 (Python 3.10)
+hipporag==2.0.0a3
+# pulled in by hipporag at these versions; the scripts import them directly
+numpy==1.26.4
+openai==1.58.1
+python-igraph==0.11.8

@@ -1,0 +1,5 @@
+# Chapter 7 lab -- versions that were run on 2026-12-04 (Python 3.12)
+networkx==3.7
+numpy==2.5.5
+scipy==1.18.1        # needed by networkx.pagerank
+openai==3.63.0

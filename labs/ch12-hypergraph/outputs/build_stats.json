@@ -1,0 +1,20 @@
+{
+  "lean": {
+    "hyperedges": 16,
+    "entities": 37,
+    "memberships": 49,
+    "llm_calls": 6,
+    "llm_prompt_tokens": 22880,
+    "llm_completion_tokens": 2585,
+    "embedding_tokens": 2126
+  },
+  "shipped": {
+    "hyperedges": 33,
+    "entities": 56,
+    "memberships": 81,
+    "llm_calls": 18,
+    "llm_prompt_tokens": 77265,
+    "llm_completion_tokens": 5361,
+    "embedding_tokens": 3120
+  }
+}

@@ -1,0 +1,7 @@
+corpus: 25 documents, 2956 words
+vector index: 97 chunks, 5250 embedding tokens, 0 LLM calls
+form: tight
+graph: 56 nodes, 139 edges
+extraction check: 336 of 336 contract fields correct; 12 of 12 subsidiary links correct
+model: gpt-6-luna
+index cost: vector $0.00011, graph $0.00000

@@ -1,0 +1,22 @@
+Believed on 15 Feb:
+  Dana Reyes    vp_eng  Meridian Labs  world [2025-01-06, --)
+True on 15 Feb, as we know it today:
+  (nothing)
+
+True on 13 Jun:
+  Dana Reyes    badge   Meridian Labs  world [2026-03-16, 2026-06-14)
+True on 14 Jun:
+  (nothing)
+
+True on 1 Aug (known, not yet true):
+  (nothing)
+True on 1 Sep:
+  Dana Reyes    board   Helio Systems  world [2026-09-01, --)
+
+True on 29 Sep:
+  Dana Reyes    board   Helio Systems  world [2026-09-01, --)
+  Meridian Labs office  Lisbon         world [2019-05-01, 2026-09-30)
+True on 30 Sep:
+  Dana Reyes    board   Helio Systems  world [2026-09-01, --)
+
+Rows written: 5   rows deleted: 0

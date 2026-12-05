@@ -1,0 +1,1 @@
+Compass Route Planner. The Compass Route Planner computes the van routes for the next day every night. It receives live van positions from the Driver App. When the routes are ready it publishes a RoutePlanned event to the Orion Event Bus. The Compass Route Planner is owned by the Logistics team.

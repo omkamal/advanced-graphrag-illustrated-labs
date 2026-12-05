@@ -1,0 +1,132 @@
+{
+  "meter": {
+    "write": {
+      "embedding": {
+        "calls": 17,
+        "input_tokens": 552,
+        "output_tokens": 0
+      },
+      "llm": {
+        "calls": 6,
+        "input_tokens": 47552,
+        "output_tokens": 385
+      }
+    },
+    "query": {
+      "embedding": {
+        "calls": 10,
+        "input_tokens": 58,
+        "output_tokens": 0
+      }
+    },
+    "edit": {
+      "embedding": {
+        "calls": 4,
+        "input_tokens": 18,
+        "output_tokens": 0
+      }
+    }
+  },
+  "memories": 7,
+  "store": [
+    "User's name is Lena Ortiz and she manages the Meridian Labs account from Lisbon.",
+    "User moved from Lisbon to Berlin around March 2, 2026, and is now based in Berlin.",
+    "User prefers to have client calls booked in the morning before 10 am.",
+    "User no longer wants client calls in the morning and now prefers them in the afternoon, after 2 pm.",
+    "User learned that Priya Raman has been the CTO of Meridian Labs since March 2026.",
+    "User's main contact at Meridian Labs is Dana Reyes, who is the CTO of the company.",
+    "User read an announcement that Dana Reyes left Meridian Labs in March 2026 to become the CTO of Helio Systems."
+  ],
+  "answers": {
+    "q1": [
+      {
+        "memory": "User's main contact at Meridian Labs is Dana Reyes, who is the CTO of the company.",
+        "score": 0.733
+      },
+      {
+        "memory": "User learned that Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "score": 0.688
+      },
+      {
+        "memory": "User read an announcement that Dana Reyes left Meridian Labs in March 2026 to become the CTO of Helio Systems.",
+        "score": 0.665
+      },
+      {
+        "memory": "User's name is Lena Ortiz and she manages the Meridian Labs account from Lisbon.",
+        "score": 0.518
+      }
+    ],
+    "q2": [
+      {
+        "memory": "User read an announcement that Dana Reyes left Meridian Labs in March 2026 to become the CTO of Helio Systems.",
+        "score": 0.704
+      },
+      {
+        "memory": "User's main contact at Meridian Labs is Dana Reyes, who is the CTO of the company.",
+        "score": 0.7
+      },
+      {
+        "memory": "User's name is Lena Ortiz and she manages the Meridian Labs account from Lisbon.",
+        "score": 0.149
+      },
+      {
+        "memory": "User learned that Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "score": 0.1
+      }
+    ],
+    "q3": [
+      {
+        "memory": "User prefers to have client calls booked in the morning before 10 am.",
+        "score": 0.722
+      },
+      {
+        "memory": "User no longer wants client calls in the morning and now prefers them in the afternoon, after 2 pm.",
+        "score": 0.522
+      },
+      {
+        "memory": "User's name is Lena Ortiz and she manages the Meridian Labs account from Lisbon.",
+        "score": 0.382
+      },
+      {
+        "memory": "User's main contact at Meridian Labs is Dana Reyes, who is the CTO of the company.",
+        "score": 0.103
+      }
+    ],
+    "q4": [
+      {
+        "memory": "User's name is Lena Ortiz and she manages the Meridian Labs account from Lisbon.",
+        "score": 0.509
+      },
+      {
+        "memory": "User moved from Lisbon to Berlin around March 2, 2026, and is now based in Berlin.",
+        "score": 0.305
+      },
+      {
+        "memory": "User read an announcement that Dana Reyes left Meridian Labs in March 2026 to become the CTO of Helio Systems.",
+        "score": 0.107
+      },
+      {
+        "memory": "User learned that Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "score": 0.099
+      }
+    ],
+    "q5": [
+      {
+        "memory": "User learned that Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "score": 0.715
+      },
+      {
+        "memory": "User read an announcement that Dana Reyes left Meridian Labs in March 2026 to become the CTO of Helio Systems.",
+        "score": 0.704
+      },
+      {
+        "memory": "User's main contact at Meridian Labs is Dana Reyes, who is the CTO of the company.",
+        "score": 0.583
+      },
+      {
+        "memory": "User's name is Lena Ortiz and she manages the Meridian Labs account from Lisbon.",
+        "score": 0.443
+      }
+    ]
+  }
+}

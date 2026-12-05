@@ -1,0 +1,8 @@
+This services agreement (reference TF-011) is made between Tessera Freight and Kelso Telematics.
+It takes effect on 1 March 2023 and runs for an initial term of 3 years.
+Invoices are payable within thirty days of receipt.
+Either party may terminate on 90 days' written notice for its own convenience, without giving a reason, the insolvency of the other party or a material breach that is not cured within thirty days of written notice.
+Kelso Telematics shall indemnify Tessera Freight against losses arising from product defects. This indemnity survives termination of the agreement.
+The total liability of each party under this agreement is capped at EUR 500,000.
+Confidentiality obligations continue for 5 years after termination.
+This agreement is governed by the law of Germany.

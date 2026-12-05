@@ -1,0 +1,16 @@
+DistComp D40 sample, 32 questions; generator and judge gpt-4o-mini,
+embeddings text-embedding-3-small
+
+system                     tokens latency anchors entities  judge
+vector_rag_top5              1915   3.32s     0.0      0.0  0.928
+literag_repo_config          2675   4.29s     2.9      3.2  0.971
+literag_budget_2000          1330   3.71s     2.9      3.2  0.957
+literag_budget_2000_recal    1659   3.63s     2.9      8.4  0.957
+
+judge score by category    literal   local  global   drift
+vector_rag_top5               0.93    0.99    0.88    0.91
+literag_repo_config           1.00    1.00    0.88    1.00
+literag_budget_2000           1.00    1.00    0.83    1.00
+literag_budget_2000_recal     1.00    1.00    0.84    0.99
+
+questions on which the engine found no anchor: 3

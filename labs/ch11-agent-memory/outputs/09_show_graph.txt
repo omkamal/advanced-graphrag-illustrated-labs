@@ -1,0 +1,21 @@
+fact                              valid_at   invalid_at created_at expired_at
+Dana Reyes is the CTO of Meridia  2026-02-02 2026-03-01 2026-12-04 2026-12-04
+Lena Ortiz is based in Lisbon.    2026-02-02 2026-03-09 2026-12-04 2026-12-04
+Lena Ortiz manages the Meridian   2026-02-02 -          2026-12-04 -         
+Lena prefers client calls before  2026-02-02 2026-03-09 2026-12-04 2026-12-04
+Lena's main contact at Meridian   2026-02-02 -          2026-12-04 -         
+Dana Reyes left Meridian Labs in  2026-03-01 -          2026-12-04 -         
+Priya Raman has been the CTO of   2026-03-01 -          2026-12-04 -         
+Lena moved from Lisbon to Berlin  2026-03-09 -          2026-12-04 -         
+Lena prefers client calls in the  2026-03-09 -          2026-12-04 -         
+
+where each fact came from (episode names):
+  Dana Reyes is the CTO of Meridian Labs.       <- s1-turn2
+  Lena Ortiz is based in Lisbon.                <- s1-turn1
+  Lena Ortiz manages the Meridian Labs account  <- s1-turn1
+  Lena prefers client calls before 10 am.       <- s1-turn3
+  Lena's main contact at Meridian Labs is Dana  <- s1-turn2
+  Dana Reyes left Meridian Labs in March 2026   <- s3-turn1
+  Priya Raman has been the CTO of Meridian Lab  <- s3-turn1
+  Lena moved from Lisbon to Berlin last week a  <- s2-turn1
+  Lena prefers client calls in the afternoon,   <- s2-turn2

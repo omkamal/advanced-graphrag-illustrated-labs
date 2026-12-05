@@ -1,0 +1,1 @@
+Basil Recommender. The Basil Recommender suggests products a shopper may want to add to the basket. It is trained every night on OrderPlaced events that it consumes from the Orion Event Bus, and it reads product data from the Catalog Service. The Basil Recommender is owned by the Discovery team.

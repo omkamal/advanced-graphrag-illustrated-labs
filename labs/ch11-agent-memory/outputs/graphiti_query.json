@@ -1,0 +1,142 @@
+{
+  "meter": {
+    "query": {
+      "embedding": {
+        "calls": 5,
+        "input_tokens": 43,
+        "output_tokens": 0
+      }
+    },
+    "query-extra": {
+      "embedding": {
+        "calls": 4,
+        "input_tokens": 30,
+        "output_tokens": 0
+      }
+    },
+    "query-rerank": {
+      "embedding": {
+        "calls": 1,
+        "input_tokens": 10,
+        "output_tokens": 0
+      },
+      "llm": {
+        "calls": 8,
+        "input_tokens": 692,
+        "output_tokens": 8
+      }
+    }
+  },
+  "answers": {
+    "q1": [
+      {
+        "fact": "Dana Reyes is the CTO of Meridian Labs.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "2026-03-01"
+      },
+      {
+        "fact": "Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Lena Ortiz manages the Meridian Labs account.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "-"
+      }
+    ],
+    "q2": [
+      {
+        "fact": "Dana Reyes is the CTO of Meridian Labs.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "2026-03-01"
+      },
+      {
+        "fact": "Lena's main contact at Meridian Labs is Dana Reyes.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Lena Ortiz manages the Meridian Labs account.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "-"
+      }
+    ],
+    "q3": [
+      {
+        "fact": "Lena prefers client calls before 10 am.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "2026-03-09"
+      },
+      {
+        "fact": "Lena prefers client calls in the afternoon, after 2 pm.",
+        "valid_at": "2026-03-09",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Lena's main contact at Meridian Labs is Dana Reyes.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      }
+    ],
+    "q4": [
+      {
+        "fact": "Lena Ortiz is based in Lisbon.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "2026-03-09"
+      },
+      {
+        "fact": "Lena moved from Lisbon to Berlin last week and is based in Berlin now.",
+        "valid_at": "2026-03-09",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Lena's main contact at Meridian Labs is Dana Reyes.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      }
+    ],
+    "q5": [
+      {
+        "fact": "Priya Raman has been the CTO of Meridian Labs since March 2026.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO.",
+        "valid_at": "2026-03-01",
+        "invalid_at": "-"
+      },
+      {
+        "fact": "Dana Reyes is the CTO of Meridian Labs.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "2026-03-01"
+      },
+      {
+        "fact": "Lena Ortiz manages the Meridian Labs account.",
+        "valid_at": "2026-02-02",
+        "invalid_at": "-"
+      }
+    ]
+  }
+}

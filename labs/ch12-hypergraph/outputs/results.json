@@ -1,0 +1,481 @@
+{
+  "methods": {
+    "vector": {
+      "correct": 7,
+      "plan_tokens": 0,
+      "answer_tokens": 1673,
+      "completion_tokens": 195,
+      "llm_calls": 8,
+      "answers": {
+        "Q1": {
+          "answer": "Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed a patent for a shared sensor design called Tri-Lens in 2019.",
+          "correct": true
+        },
+        "Q2": {
+          "answer": "Cedar Optics and Aalto Motors filed the heated sensor housing patent in 2022.",
+          "correct": true
+        },
+        "Q3": {
+          "answer": "Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent, and it may use the patent in Japan only.",
+          "correct": true
+        },
+        "Q4": {
+          "answer": "Kestrel Aero may use the Tri-Lens patent in Canada, at a royalty of 6 percent of sales.",
+          "correct": true
+        },
+        "Q5": {
+          "answer": "Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at 310 euros per module for the Aalto Vela sedan.",
+          "correct": true
+        },
+        "Q6": {
+          "answer": "Northwind Robotics pays 275 euros per Tri-Lens module, and it builds the Pallet-Runner warehouse robot with them.",
+          "correct": true
+        },
+        "Q7": {
+          "answer": "Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.",
+          "correct": true
+        },
+        "Q8": {
+          "answer": "I do not know.",
+          "correct": false
+        }
+      },
+      "context_tokens_q1": 130
+    },
+    "triples": {
+      "correct": 3,
+      "plan_tokens": 0,
+      "answer_tokens": 1993,
+      "completion_tokens": 159,
+      "llm_calls": 8,
+      "answers": {
+        "Q1": {
+          "answer": "I do not know.",
+          "correct": false
+        },
+        "Q2": {
+          "answer": "I do not know.",
+          "correct": false
+        },
+        "Q3": {
+          "answer": "Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent and may use it in Japan only.",
+          "correct": true
+        },
+        "Q4": {
+          "answer": "Kestrel Aero may use the Tri-Lens patent in Canada, but the context does not specify a royalty rate for them.",
+          "correct": false
+        },
+        "Q5": {
+          "answer": "Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.",
+          "correct": true
+        },
+        "Q6": {
+          "answer": "The context does not provide information on how much Northwind Robotics pays per Tri-Lens module or which specific product it builds with them.",
+          "correct": false
+        },
+        "Q7": {
+          "answer": "Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.",
+          "correct": true
+        },
+        "Q8": {
+          "answer": "I do not know.",
+          "correct": false
+        }
+      },
+      "context_tokens_q1": 303
+    },
+    "triples_all": {
+      "correct": 3,
+      "plan_tokens": 0,
+      "answer_tokens": 5926,
+      "completion_tokens": 205,
+      "llm_calls": 8,
+      "answers": {
+        "Q1": {
+          "answer": "The three companies jointly filed a single patent for the Tri-Lens patent, but the context does not specify the year of the filing.",
+          "correct": false
+        },
+        "Q2": {
+          "answer": "I do not know.",
+          "correct": false
+        },
+        "Q3": {
+          "answer": "Helix Drones uses the Tri-Lens patent in Japan only, but the context does not specify the royalty it pays for the patent.",
+          "correct": false
+        },
+        "Q4": {
+          "answer": "Kestrel Aero may use the Tri-Lens patent in Canada at a royalty of 6 percent of sales.",
+          "correct": true
+        },
+        "Q5": {
+          "answer": "Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.",
+          "correct": true
+        },
+        "Q6": {
+          "answer": "The context does not provide information about what Northwind Robotics pays per Tri-Lens module or which product it builds with them.",
+          "correct": false
+        },
+        "Q7": {
+          "answer": "Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.",
+          "correct": true
+        },
+        "Q8": {
+          "answer": "Helix Drones builds the Kite-9 survey drone using the Tri-Lens patent, but the context does not specify the royalty that Helix Drones pays.",
+          "correct": false
+        }
+      },
+      "context_tokens_q1": 672
+    },
+    "hyperedges": {
+      "correct": 8,
+      "plan_tokens": 30158,
+      "answer_tokens": 3918,
+      "completion_tokens": 1760,
+      "llm_calls": 16,
+      "answers": {
+        "Q1": {
+          "answer": "Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed a patent for a shared sensor design called Tri-Lens in 2019.",
+          "correct": true
+        },
+        "Q2": {
+          "answer": "Cedar Optics and Aalto Motors filed the heated sensor housing patent in 2022.",
+          "correct": true
+        },
+        "Q3": {
+          "answer": "Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent, and it may use the patent in Japan only.",
+          "correct": true
+        },
+        "Q4": {
+          "answer": "Kestrel Aero may use the Tri-Lens patent in Canada, at a royalty of 6 percent of sales.",
+          "correct": true
+        },
+        "Q5": {
+          "answer": "Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.",
+          "correct": true
+        },
+        "Q6": {
+          "answer": "Northwind Robotics pays 275 euros per Tri-Lens module, and it builds the Pallet-Runner warehouse robot with them.",
+          "correct": true
+        },
+        "Q7": {
+          "answer": "Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.",
+          "correct": true
+        },
+        "Q8": {
+          "answer": "Helix Drones builds the Kite-9 survey drone using the Tri-Lens design, and it pays a royalty of 4 percent of sales.",
+          "correct": true
+        }
+      },
+      "context_tokens_q1": 537
+    },
+    "hypergraphrag": {
+      "correct": 8,
+      "plan_tokens": 30158,
+      "answer_tokens": 12211,
+      "completion_tokens": 1743,
+      "llm_calls": 16,
+      "answers": {
+        "Q1": {
+          "answer": "Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed the Tri-Lens patent in 2019.",
+          "correct": true
+        },
+        "Q2": {
+          "answer": "The heated sensor housing patent was filed by Cedar Optics and Aalto Motors in 2022.",
+          "correct": true
+        },
+        "Q3": {
+          "answer": "Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent and may use it in Japan.",
+          "correct": true
+        },
+        "Q4": {
+          "answer": "Kestrel Aero may use the Tri-Lens patent in Canada, and it is subject to a royalty of 6 percent of sales.",
+          "correct": true
+        },
+        "Q5": {
+          "answer": "Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module, for the Aalto Vela sedan.",
+          "correct": true
+        },
+        "Q6": {
+          "answer": "Northwind Robotics pays 275 euros per Tri-Lens module, which it uses to build the Pallet-Runner warehouse robot.",
+          "correct": true
+        },
+        "Q7": {
+          "answer": "Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to cover 60 percent of the recall cost.",
+          "correct": true
+        },
+        "Q8": {
+          "answer": "Helix Drones builds the Kite-9 survey drone using the Tri-Lens design, and it pays a royalty of 4 percent of sales for the license to use the Tri-Lens patent.",
+          "correct": true
+        }
+      },
+      "context_tokens_q1": 1397
+    },
+    "shipped": {
+      "correct": 8,
+      "plan_tokens": 30158,
+      "answer_tokens": 34406,
+      "completion_tokens": 1760,
+      "llm_calls": 16,
+      "answers": {
+        "Q1": {
+          "answer": "Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed a patent for a shared sensor design called Tri-Lens in 2019.",
+          "correct": true
+        },
+        "Q2": {
+          "answer": "The heated sensor housing patent was filed by Cedar Optics and Aalto Motors in 2022.",
+          "correct": true
+        },
+        "Q3": {
+          "answer": "Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent, which it may use exclusively in Japan.",
+          "correct": true
+        },
+        "Q4": {
+          "answer": "Kestrel Aero may use the Tri-Lens patent in Canada, and the royalty for this license is 6 percent of sales.",
+          "correct": true
+        },
+        "Q5": {
+          "answer": "Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.",
+          "correct": true
+        },
+        "Q6": {
+          "answer": "Northwind Robotics pays 275 euros per Tri-Lens module, which it uses to build the Pallet-Runner warehouse robot.",
+          "correct": true
+        },
+        "Q7": {
+          "answer": "Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics pays 60 percent of the recall cost.",
+          "correct": true
+        },
+        "Q8": {
+          "answer": "Helix Drones builds the Kite-9 survey drone using the Tri-Lens patent, for which it pays a royalty of 4 percent of sales.",
+          "correct": true
+        }
+      },
+      "context_tokens_q1": 4136
+    }
+  },
+  "build": {
+    "vector": {
+      "calls": 1,
+      "prompt": 413,
+      "completion": 0
+    },
+    "triples": {
+      "calls": 8,
+      "prompt": 1516,
+      "completion": 656
+    }
+  },
+  "n_questions": 8,
+  "triples": [
+    [
+      "Northwind Robotics",
+      "jointly filed",
+      "a single patent"
+    ],
+    [
+      "Cedar Optics",
+      "jointly filed",
+      "a single patent"
+    ],
+    [
+      "Aalto Motors",
+      "jointly filed",
+      "a single patent"
+    ],
+    [
+      "The three companies",
+      "own",
+      "the Tri-Lens patent"
+    ],
+    [
+      "The Tri-Lens patent",
+      "is owned by",
+      "the three companies"
+    ],
+    [
+      "The filing",
+      "was made at",
+      "the European Patent Office"
+    ],
+    [
+      "The European Patent Office",
+      "is located in",
+      "Munich"
+    ],
+    [
+      "The Tri-Lens patent",
+      "is for",
+      "a shared sensor design"
+    ],
+    [
+      "Northwind Robotics",
+      "filed",
+      "a patent for a lens calibration method"
+    ],
+    [
+      "Cedar Optics",
+      "filed",
+      "a patent for a lens calibration method"
+    ],
+    [
+      "Cedar Optics",
+      "filed",
+      "a patent for a heated sensor housing"
+    ],
+    [
+      "Aalto Motors",
+      "filed",
+      "a patent for a heated sensor housing"
+    ],
+    [
+      "Aalto Motors",
+      "filed",
+      "a patent for a roof mounting bracket"
+    ],
+    [
+      "Northwind Robotics",
+      "filed",
+      "a patent for a roof mounting bracket"
+    ],
+    [
+      "Northwind Robotics",
+      "manages",
+      "licensing of the Tri-Lens patent"
+    ],
+    [
+      "Northwind Robotics",
+      "licensed",
+      "the Tri-Lens patent to Helix Drones"
+    ],
+    [
+      "Helix Drones",
+      "uses",
+      "the Tri-Lens patent in Japan only"
+    ],
+    [
+      "Northwind Robotics",
+      "licensed",
+      "the Tri-Lens patent to Kestrel Aero"
+    ],
+    [
+      "Kestrel Aero",
+      "uses",
+      "the Tri-Lens patent in Canada only"
+    ],
+    [
+      "Northwind Robotics",
+      "licensed",
+      "the Tri-Lens patent at a royalty of 4 percent of sales"
+    ],
+    [
+      "Northwind Robotics",
+      "licensed",
+      "the Tri-Lens patent at a royalty of 6 percent of sales"
+    ],
+    [
+      "Cedar Optics",
+      "manufactures",
+      "the Tri-Lens module"
+    ],
+    [
+      "Cedar Optics",
+      "delivers",
+      "40,000 modules a year to Aalto Motors"
+    ],
+    [
+      "Cedar Optics",
+      "delivers",
+      "12,000 modules a year to Northwind Robotics"
+    ],
+    [
+      "Aalto Motors",
+      "receives",
+      "40,000 modules a year from Cedar Optics"
+    ],
+    [
+      "Northwind Robotics",
+      "receives",
+      "12,000 modules a year from Cedar Optics"
+    ],
+    [
+      "Cedar Optics",
+      "charges",
+      "310 euros per module for the Aalto Vela sedan"
+    ],
+    [
+      "Cedar Optics",
+      "charges",
+      "275 euros per module for the Pallet-Runner warehouse robot"
+    ],
+    [
+      "Aalto Vela sedan",
+      "is associated with",
+      "Aalto Motors"
+    ],
+    [
+      "Pallet-Runner warehouse robot",
+      "is associated with",
+      "Northwind Robotics"
+    ],
+    [
+      "Aalto Motors",
+      "recalled",
+      "8,200 Vela sedans"
+    ],
+    [
+      "8,200 Vela sedans",
+      "were built at",
+      "Aalto Motors Tampere plant"
+    ],
+    [
+      "Tri-Lens modules",
+      "fogged up",
+      "at temperatures below minus 20 degrees Celsius"
+    ],
+    [
+      "Tri-Lens modules",
+      "came from",
+      "Cedar Optics batch C-77"
+    ],
+    [
+      "Cedar Optics",
+      "agreed to pay",
+      "60 percent of the recall cost"
+    ],
+    [
+      "Aalto Motors",
+      "will pay",
+      "40 percent of the recall cost"
+    ],
+    [
+      "Helix Drones",
+      "uses",
+      "the Tri-Lens design"
+    ],
+    [
+      "Helix Drones",
+      "uses",
+      "its Kite-9 survey drone"
+    ],
+    [
+      "Helix Drones",
+      "sells",
+      "its Kite-9 survey drone to Japanese rail operators"
+    ],
+    [
+      "Kestrel Aero",
+      "uses",
+      "the Tri-Lens design"
+    ],
+    [
+      "Kestrel Aero",
+      "uses",
+      "its Osprey-2 inspection drone"
+    ],
+    [
+      "Kestrel Aero",
+      "sells",
+      "its Osprey-2 inspection drone to Canadian pipeline companies"
+    ]
+  ]
+}

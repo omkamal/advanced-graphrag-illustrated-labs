@@ -1,0 +1,34 @@
+LENA   I need to set up the renewal call with Meridian Labs. Who should I invite from their side, and what time of day should I propose?
+MEMORY
+- Lena Ortiz manages the Meridian Labs account. (2026-02-02 .. -)
+- Lena moved from Lisbon to Berlin last week and is based in Berlin now. (2026-03-09 .. -)
+- Lena prefers client calls before 10 am. (2026-02-02 .. 2026-03-09)
+- Lena prefers client calls in the afternoon, after 2 pm. (2026-03-09 .. -)
+- Dana Reyes is the CTO of Meridian Labs. (2026-02-02 .. 2026-03-01)
+- Lena's main contact at Meridian Labs is Dana Reyes. (2026-02-02 .. -)
+ATLAS  You should invite Dana Reyes from Meridian Labs, and propose a time in the afternoon after 2 pm.
+
+LENA   Good. One more thing: Priya Raman prefers to be contacted on Slack, not by email.
+MEMORY
+- Priya Raman has been the CTO of Meridian Labs since March 2026. (2026-03-01 .. -)
+- Lena prefers client calls before 10 am. (2026-02-02 .. 2026-03-09)
+- Lena prefers client calls in the afternoon, after 2 pm. (2026-03-09 .. 2026-12-01)
+- Lena's main contact at Meridian Labs is Dana Reyes. (2026-02-02 .. -)
+- Lena should propose a time in the afternoon after 2 pm for the renewal call with Meridian Labs. (2026-12-01 .. -)
+- Lena needs to set up the renewal call with Meridian Labs and should invite Dana Reyes from their side. (2026-12-01 .. -)
+ATLAS  Got it, Priya Raman prefers to be contacted on Slack.
+
+LENA   How should I reach out to Priya about the call?
+MEMORY
+- Lena should propose a time in the afternoon after 2 pm for the renewal call with Meridian Labs. (2026-12-01 .. -)
+- Priya Raman prefers to be contacted on Slack, not by email. (2026-12-01 .. -)
+- Priya Raman has been the CTO of Meridian Labs since March 2026. (2026-03-01 .. -)
+- Lena needs to set up the renewal call with Meridian Labs and should invite Dana Reyes from their side. (2026-12-01 .. -)
+- Lena prefers client calls before 10 am. (2026-02-02 .. 2026-03-09)
+- Lena prefers client calls in the afternoon, after 2 pm. (2026-03-09 .. 2026-12-01)
+ATLAS  You should contact Priya Raman on Slack, as she prefers that over email.
+
+tokens per phase, three turns (this lab's meter):
+  recall: llm calls=  0 in=     0 out=    0 | embedding calls=  3 tokens=   63
+  answer: llm calls=  3 in=   784 out=   50 | embedding calls=  0 tokens=    0
+  remember: llm calls= 10 in= 19494 out=  550 | embedding calls= 13 tokens=  224

@@ -1,0 +1,4 @@
+communityCount: 3   modularity: 0.569
+  community 1: CLOT-3, Cardivex, Thrombarin, atrial fibrillation, bruising, clot recurrence, clots from forming in the heart, deep vein thrombosis, major bleeding
+  community 2: Glucorel, HbA1c reduction, HbA1c reduction after one year, Insumet, META-4, SUGAR-1, SUGAR-2, body weight, hypoglycemia, nausea, obesity, type 2 diabetes
+  community 3: HEART-1, HEART-2, bleeding time, major bleeding in a small number of patients, stroke rate, stroke rate over two years

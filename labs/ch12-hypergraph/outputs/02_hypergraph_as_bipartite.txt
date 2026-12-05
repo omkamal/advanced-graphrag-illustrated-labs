@@ -1,0 +1,14 @@
+bipartite store: 6 hyperedge nodes, 18 entity nodes, 29 membership edges
+
+by entity    Cedar Optics -> ['h1', 'h2', 'h3']
+by hyperedge h5 -> ['2020', '4 percent', 'Helix Drones', 'Japan', 'Northwind Robotics', 'Tri-Lens patent']
+all three filers together -> ['h1']
+    In 2019 Northwind Robotics, Cedar Optics and Aalto Motors jointly filed the Tri-Lens patent.
+Helix Drones + royalty -> ['4 percent']
+
+round trip hypergraph -> bipartite -> hypergraph identical? True
+
+XGI: 18 nodes, 6 hyperedges, largest arity 6
+XGI memberships of Cedar Optics: ['h1', 'h2', 'h3']
+incidence matrix shape (entities x hyperedges): (18, 6)
+flattened to pairs: 52 edges, against 29 membership edges in the bipartite store

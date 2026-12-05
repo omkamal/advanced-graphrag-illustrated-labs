@@ -1,0 +1,1 @@
+Picker Robots API. The Picker Robots API controls the picking robots in the Saffron Market warehouses. It consumes OrderPlaced events from the Orion Event Bus and tells the robots which items to pick. It reports stock counts back to the Catalog Service. The Picker Robots API is owned by the Warehouse Automation team, which is led by Ingrid Larsen.

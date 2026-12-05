@@ -1,0 +1,393 @@
+[
+  {
+    "run": 1,
+    "edges": 7,
+    "march_llm_calls": 7,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 15448,
+    "output_tokens": 909,
+    "llm_calls_per_episode": [
+      2,
+      7,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her role there as Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "On 16 March 2026, Dana Reyes joined Helio Systems as its Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "On 16 March 2026, Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  },
+  {
+    "run": 2,
+    "edges": 6,
+    "march_llm_calls": 6,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 14439,
+    "output_tokens": 812,
+    "llm_calls_per_episode": [
+      2,
+      6,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her role there as Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  },
+  {
+    "run": 3,
+    "edges": 6,
+    "march_llm_calls": 6,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 14444,
+    "output_tokens": 813,
+    "llm_calls_per_episode": [
+      2,
+      6,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her role there as Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  },
+  {
+    "run": 4,
+    "edges": 6,
+    "march_llm_calls": 7,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 3,
+    "input_tokens": 15291,
+    "output_tokens": 826,
+    "llm_calls_per_episode": [
+      2,
+      7,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her role there as Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Dana Reyes has served on the advisory board of Meridian Labs since 1 September 2026."
+      ]
+    ]
+  },
+  {
+    "run": 5,
+    "edges": 7,
+    "march_llm_calls": 7,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 15434,
+    "output_tokens": 924,
+    "llm_calls_per_episode": [
+      2,
+      7,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her employment there."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes had been Chief Technology Officer of Meridian Labs before leaving on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  },
+  {
+    "run": 6,
+    "edges": 6,
+    "march_llm_calls": 6,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 14442,
+    "output_tokens": 813,
+    "llm_calls_per_episode": [
+      2,
+      6,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, where she had been Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  },
+  {
+    "run": 7,
+    "edges": 7,
+    "march_llm_calls": 7,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 15434,
+    "output_tokens": 924,
+    "llm_calls_per_episode": [
+      2,
+      7,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her employment there."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes had been Chief Technology Officer of Meridian Labs before leaving on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  },
+  {
+    "run": 8,
+    "edges": 6,
+    "march_llm_calls": 6,
+    "old_edge_invalid_at": "2026-03-16",
+    "board_edge_invalid_at": "--",
+    "open_cto_edges": 2,
+    "input_tokens": 14444,
+    "output_tokens": 814,
+    "llm_calls_per_episode": [
+      2,
+      6,
+      3
+    ],
+    "facts": [
+      [
+        "2025-01-06",
+        "2026-03-16",
+        "Dana Reyes has been the Chief Technology Officer of Meridian Labs since 6 January 2025."
+      ],
+      [
+        "2026-02-10",
+        "--",
+        "Meridian Labs is headquartered in Lisbon."
+      ],
+      [
+        "--",
+        "2026-03-16",
+        "Dana Reyes left Meridian Labs on 16 March 2026, ending her role there as Chief Technology Officer."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Dana Reyes joined Helio Systems as its Chief Technology Officer on 16 March 2026."
+      ],
+      [
+        "2026-03-16",
+        "--",
+        "Priya Raman succeeded Dana Reyes as Chief Technology Officer of Meridian Labs on 16 March 2026."
+      ],
+      [
+        "2026-09-01",
+        "--",
+        "Since 1 September 2026, Dana Reyes has also served on the advisory board of Meridian Labs."
+      ]
+    ]
+  }
+]

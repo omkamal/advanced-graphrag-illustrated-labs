@@ -1,0 +1,7 @@
+labelled relevant articles: 20 in 5 topics; medians of 5 runs
+budget tests  yes found  range recall topics vector tokens    cost  secs
+     4     4    4     4   4-4     20%    2/5      4   4390 $0.0011  13.1
+     8     8    6     6   6-8     30%    2/5      8   6329 $0.0015  15.2
+    16    16    9     9   9-11    45%    4/5     16   9244 $0.0019  19.4
+    32    32   17    17  17-19    85%    5/5     20  15268 $0.0029  26.9
+    48    38   20    20  17-20   100%    5/5     20  17183 $0.0032  28.4

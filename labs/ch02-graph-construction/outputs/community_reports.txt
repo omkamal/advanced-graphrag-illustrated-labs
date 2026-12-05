@@ -1,0 +1,11 @@
+community 0 (9 entities)
+  The clinical trials CLOT-3, HEART-1, and HEART-2 evaluated the efficacy and safety of Cardivex and Thrombarin in treating deep vein thrombosis and atrial fibrillation, measuring outcomes such as clot recurrence and stroke rates. Both medications were associated with bleeding complications, with Cardivex causing bruising and major bleeding, while Thrombarin also resulted in major bleeding and bruising in some patients.
+community 4 (6 entities)
+  HEART-1 and HEART-2 were clinical trials that evaluated anticoagulants Cardivex and Thrombarin, respectively, in adults with atrial fibrillation, focusing on stroke rates and bleeding outcomes. Both trials reported instances of major bleeding in a subset of patients receiving the treatments.
+community 7 (8 entities)
+  The clinical-trial community includes studies on Glucorel and Insumet for treating type 2 diabetes and obesity, with trials measuring outcomes such as body weight and HbA1c reduction. Notably, the combination of Glucorel and Insumet caused hypoglycemia, while Glucorel also led to nausea during initial treatment.
+community 8 (3 entities)
+  CLOT-3 and HEART-1 were Phase III trials that evaluated the efficacy and safety of Cardivex in treating deep vein thrombosis and atrial fibrillation, respectively, with CLOT-3 focusing on clot recurrence and HEART-1 on stroke rates. Both trials reported adverse effects associated with Cardivex, including bruising in CLOT-3 and major bleeding in a small number of patients in HEART-1.
+community 9 (3 entities)
+  HEART-2 was a Phase II trial evaluating Thrombarin for atrial fibrillation, focusing on stroke rate and bleeding time, but it resulted in major bleeding and bruising for some patients. SUGAR-2 was a Phase II trial assessing Insumet in adults with type 2 diabetes, measuring HbA1c reduction and body weight, though it led to hypoglycemia and nausea in some participants.
+LLM tokens: 1012 prompt + 387 completion; embedding tokens: 0

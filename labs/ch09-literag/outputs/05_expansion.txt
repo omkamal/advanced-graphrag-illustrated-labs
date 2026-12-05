@@ -1,0 +1,18 @@
+tau_dyn = 0.458
+
+from anchor LEDGER DB:
+  keep   hop 1  R=0.485  RB-114
+  keep   hop 1  R=0.462  STORAGE RELIABILITY TEAM
+  prune  hop 1  R=0.445  PAYMENTS GATEWAY
+  prune  hop 1  R=0.359  HANGAR KUBERNETES CLUSTER
+  prune  hop 2  R=0.315  DANA OKAFOR
+  ... 2 kept, 3 pruned
+
+from anchor PAYMENTS GATEWAY:
+  keep   hop 1  R=0.488  LEDGER DB
+  prune  hop 1  R=0.456  PAYMENTS TEAM
+  prune  hop 1  R=0.454  TRANSACTION ROW
+  prune  hop 1  R=0.425  PAYMENTSETTLED
+  prune  hop 1  R=0.405  SENTINEL FRAUD SCORER
+  ... 1 kept, 9 pruned
+

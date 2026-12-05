@@ -1,0 +1,37 @@
+articles: 48   words: 3194   chunks: 48
+noun-phrase concepts found: 229
+co-occurrence edges found:  1305
+hub cutoff (mean + 3 std of degree): 41.8
+hubs dropped: harbour bridge (86), city council (73), peak times (51),
+    lane closures (51), transport committee (49)
+after pruning: 37 concepts, 66 edges
+communities: 18 on 2 levels
+  1.1: committee chair, dana okafor, night shifts, northern span, repair
+       work, shore commuters, steel bearings
+  1.2: alder buses, bus operator, bus routes, driver shortage, mill
+       street, road closure, storm drains
+  1.3: extra sailings, ferry crews, ferry operator, ferry service,
+       harbour ferry service, north shore commuters, strike action
+  1.4: alder rovers, felix brandt, football club, new stadium, old
+       gasworks site, ruth adeyemi, tomas varga
+  1.5: festival committee, market square, old town, school board
+  1.6: borealis cloud, data centre, local people, permanent jobs,
+       planning permission
+    1.1.1: committee chair, dana okafor, night shifts, shore commuters
+    1.1.2: northern span, repair work, steel bearings
+    1.2.1: alder buses, bus operator, bus routes, driver shortage
+    1.2.2: mill street, road closure, storm drains
+    1.3.1: ferry crews, ferry operator, harbour ferry service, north
+         shore commuters, strike action
+    1.3.2: extra sailings, ferry service
+    1.5.1: festival committee, market square, old town
+    1.5.2: school board
+    1.4.1: alder rovers, felix brandt, football club, new stadium, old
+         gasworks site
+    1.4.2: ruth adeyemi, tomas varga
+    1.6.1: borealis cloud, data centre, planning permission
+    1.6.2: local people, permanent jobs
+seconds: chunk 0.19  graph 3.43  embed 1.81
+chat-model tokens at index time: 0
+index/embedding: 48 calls, 5395 tokens
+index cost: $0.000108

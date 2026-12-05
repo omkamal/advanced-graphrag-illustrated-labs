@@ -1,0 +1,1 @@
+Driver App. The Driver App is the Android app that Saffron Market drivers use on the road. It receives its route from the Compass Route Planner. After each drop-off it sends a DeliveryCompleted event to the Orion Event Bus. The Driver App is owned by the Field Apps team, which is led by Kofi Boateng.

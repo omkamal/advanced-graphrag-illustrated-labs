@@ -1,0 +1,10 @@
+Acme Motors | buys aluminium from | Borealis Metals
+Borealis Metals | filed for | bankruptcy
+Acme Motors | signed | supply contract
+supply contract | names as sole supplier | Borealis Metals
+supply contract | contains | penalty clause
+Borealis Metals | operates | Tallinn smelter
+Acme Motors | holds a stake in | Tallinn smelter
+Borealis Metals | was founded in | 1987
+Acme Motors | is headquartered in | Rotterdam
+Rotterdam | is a port in | Netherlands

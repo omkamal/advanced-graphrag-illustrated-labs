@@ -1,0 +1,6 @@
+ok   test_out_of_order_arrival_closes_the_newcomer
+ok   test_repeat_is_a_cheap_exit
+ok   test_replay_reproduces_the_april_mistake
+ok   test_succession_tiles_with_no_gap_and_no_overlap
+ok   test_write_order_does_not_matter
+5 passed

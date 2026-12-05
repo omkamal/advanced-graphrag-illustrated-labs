@@ -1,0 +1,14 @@
+delta = 0.05, kappa = 0.8
+
+step u -> v                                    deg(v) same C?  P_hub
+SLOT BOOKING SERVICE -> ORION EVENT BUS           18  True   0.971
+SENTINEL FRAUD SCORER -> ORION EVENT BUS          18  False  0.872
+ORION EVENT BUS -> CATALOG SERVICE                11  False  0.889
+LEDGER DB -> STORAGE RELIABILITY TEAM              3  True   0.986
+
+question: Which systems react after an order is placed?
+ delta  hub kept?  nodes kept  context tokens
+  0.00  True               32            3317
+  0.05  True               31            3108
+  0.10  True               27            2426
+  0.20  True               25            2461

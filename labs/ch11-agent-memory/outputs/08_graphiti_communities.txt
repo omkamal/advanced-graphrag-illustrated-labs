@@ -1,0 +1,4 @@
+2 community nodes, 10 membership edges
+  The summary provides details about Lena Ortiz's new role managing the Meridian Labs account and Priya Raman's tenure as CTO, including changes in leadership and preferences for client communication.: Lena Ortiz, based in Berlin after moving from Lisbon last week, manages the Meridian Labs account. She prefers client calls in the afternoon after 2 p
+  The summary provides details about Lena Ortiz's role as account manager for Meridian Labs, her contact Priya Raman's recent promotion to CTO, and Lena's preferred timing for client calls.: Lena Ortiz manages the Meridian Labs account and is based in Berlin. Her main contact at Meridian Labs is Priya Raman, who became the CTO in March 202
+  communities: llm calls= 10 in=  3469 out=  510 | embedding calls=  2 tokens=   76

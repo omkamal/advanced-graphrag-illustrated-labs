@@ -1,0 +1,8 @@
+Agreement TF-002: a supply agreement between Tessera Freight and Brightwater Foods.
+It takes effect on 1 March 2023 and runs for an initial term of 1 year.
+Invoices are payable within thirty days of receipt.
+Either party may terminate on 60 days' written notice for a change of control of the other party, its own convenience, without giving a reason or a material breach that is not cured within thirty days of written notice.
+Brightwater Foods shall indemnify Tessera Freight against losses arising from personal injury. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 1,000,000.
+Confidentiality obligations continue for 5 years after termination.
+This agreement is governed by the law of Germany.

@@ -1,0 +1,158 @@
+{
+  "question": "Why are commutes in Port Alder taking longer this autumn, and what is the city doing about it?",
+  "relevant_total": 20,
+  "topics_total": 5,
+  "repeats": 5,
+  "rows": [
+    {
+      "budget": 4,
+      "tests": 4,
+      "said_yes": 4,
+      "hits": 4,
+      "topics": 2,
+      "vector_hits": 4,
+      "vector_topics": 2,
+      "test_tokens": 1202,
+      "answer_tokens": 2795,
+      "chat_in": 3484,
+      "chat_out": 906,
+      "dollars": 0.0010669,
+      "seconds": 13.105893410043791,
+      "answer": "Commutes in Port Alder are taking longer this autumn primarily due to significant repairs on the Harbour Bridge and a recent ferry strike. The repairs have led to extended peak crossing times, with average crossing durations increasing from 9 minutes to 31 minutes, and in some cases, exceeding 50 minutes due to the ferry strike forcing more commuters onto the roads [source: 2, 9]. In response to these challenges, the city council has approved 4.2 million pounds in emergency funding to allow repair work to continue during night shifts, aiming to reduce the duration of lane closures [source: 3]. However, delays in the repair work, caused by supply chain issues, have pushed the expected completion date to mid-December, prolonging the inconvenience for commuters [source: 5]. The city is actively monitoring traffic counts and is committed to addressing these issues, but the combination of repairs and strikes has created a complex situation for north shore commuters.",
+      "seconds_all": [
+        14.8,
+        12.6,
+        13.1,
+        12.9,
+        14.0
+      ],
+      "hits_all": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "budget": 8,
+      "tests": 8,
+      "said_yes": 6,
+      "hits": 6,
+      "topics": 2,
+      "vector_hits": 8,
+      "vector_topics": 3,
+      "test_tokens": 2404,
+      "answer_tokens": 3600,
+      "chat_in": 5183,
+      "chat_out": 1146,
+      "dollars": 0.0014938000000000002,
+      "seconds": 15.235570374992676,
+      "answer": "Commutes in Port Alder are taking longer this autumn due to several interrelated factors. Firstly, the ongoing repairs to the Harbour Bridge have significantly extended commute times, with average peak crossing times increasing from 9 minutes to 31 minutes due to lane closures. These repairs are currently two weeks behind schedule and are expected to last until mid-December, prompting the city council to approve emergency funding for night shifts to expedite the work [source: 2, 5, 3]. Secondly, a recent two-day strike by ferry crews halted all ferry services, forcing many north shore commuters back to their cars, which resulted in peak crossing times exceeding fifty minutes. Although the strike has ended and ferry services have resumed, the disruption highlighted the reliance on public transport for managing traffic flow [source: 9, 8, 10]. Lastly, cuts to bus services due to a shortage of drivers have further complicated the commuting landscape. With bus routes operating less frequently and some being diverted, commuters are facing longer wait times and missed connections, exacerbating the overall delays [source: 13, 16]. The city is actively addressing these issues through funding for repairs and encouraging resolution of labor disputes, but the cumulative effect of these challenges continues to impact commuters significantly.",
+      "seconds_all": [
+        15.2,
+        14.0,
+        14.4,
+        15.2,
+        16.9
+      ],
+      "hits_all": [
+        8,
+        6,
+        6,
+        8,
+        6
+      ]
+    },
+    {
+      "budget": 16,
+      "tests": 16,
+      "said_yes": 9,
+      "hits": 9,
+      "topics": 4,
+      "vector_hits": 16,
+      "vector_topics": 5,
+      "test_tokens": 4791,
+      "answer_tokens": 4137,
+      "chat_in": 8039,
+      "chat_out": 1205,
+      "dollars": 0.00194095,
+      "seconds": 19.446873484994285,
+      "answer": "Commutes in Port Alder are taking longer this autumn primarily due to significant repair work on the Harbour Bridge and a shortage of bus drivers. The repairs have caused major traffic delays, with average peak crossing times increasing from 9 minutes to 31 minutes, forcing commuters to leave home an hour earlier. The lane closures on the Harbour Bridge are expected to last until mid-December, affecting approximately 38,000 vehicles daily [source: 1, 2, 5]. Additionally, the Port Alder Buses are cutting services on fourteen routes due to a driver shortage, which has left the operator 45 drivers short after a wave of retirements. This reduction means that affected bus routes will now run every twenty minutes instead of every ten at peak times, coinciding with increased demand from commuters displaced by the Harbour Bridge lane closures [source: 13, 15, 16]. In response to these challenges, the city council has approved 4.2 million pounds of emergency funding for Harbour Bridge repairs, allowing work to continue during night shifts to expedite the process. Furthermore, a training scheme for new bus drivers is set to open next month, aiming to alleviate the driver shortage by January. The council is also implementing staggered school start times to reduce morning peak traffic, estimating a removal of 2,400 car trips from the morning peak [source: 3, 11, 28].",
+      "seconds_all": [
+        19.4,
+        18.6,
+        21.6,
+        19.2,
+        20.6
+      ],
+      "hits_all": [
+        9,
+        9,
+        11,
+        11,
+        9
+      ]
+    },
+    {
+      "budget": 32,
+      "tests": 32,
+      "said_yes": 17,
+      "hits": 17,
+      "topics": 5,
+      "vector_hits": 20,
+      "vector_topics": 5,
+      "test_tokens": 9579,
+      "answer_tokens": 5238,
+      "chat_in": 13960,
+      "chat_out": 1308,
+      "dollars": 0.0028795199999999983,
+      "seconds": 26.92235993500799,
+      "answer": "Commutes in Port Alder are taking longer this autumn primarily due to significant repairs on the Harbour Bridge and a shortage of public transport drivers. The Harbour Bridge repairs have led to lane closures, causing average peak crossing times to increase from 9 minutes to 31 minutes, with the city council indicating that these closures will last until late November due to delays in receiving replacement parts [source: 1, 2, 5]. Additionally, Port Alder Buses is cutting services on fourteen routes because of a driver shortage, which has left the operator 45 drivers short after a wave of retirements. This reduction in service frequency coincides with increased demand for public transport as commuters seek alternatives to the congested Harbour Bridge [source: 13, 15]. In response to these challenges, the city council has approved emergency funding for Harbour Bridge repairs to allow for night shifts, opened a park-and-ride site at Northgate, painted temporary bus lanes on Mill Street, and added extra sailings to the ferry service to alleviate pressure on the bridge [source: 3, 17, 7, 14]. These measures aim to mitigate the impact of the ongoing infrastructure issues and improve commuting conditions for residents.",
+      "seconds_all": [
+        24.4,
+        26.6,
+        29.3,
+        26.9,
+        31.5
+      ],
+      "hits_all": [
+        17,
+        19,
+        17,
+        19,
+        17
+      ]
+    },
+    {
+      "budget": 48,
+      "tests": 38,
+      "said_yes": 20,
+      "hits": 20,
+      "topics": 5,
+      "vector_hits": 20,
+      "vector_topics": 5,
+      "test_tokens": 11395,
+      "answer_tokens": 5400,
+      "chat_in": 15840,
+      "chat_out": 1343,
+      "dollars": 0.0031854999999999974,
+      "seconds": 28.366925370064564,
+      "answer": "Commuting times in Port Alder are taking longer this autumn due to several interconnected factors. Firstly, the ongoing repairs on the Harbour Bridge have significantly extended commute times, with average peak crossing times increasing from 9 minutes to 31 minutes due to lane closures. These repairs are currently two weeks behind schedule and are expected to last until mid-December, causing long delays for commuters during peak hours [source: 1, 2, 5]. Secondly, public transport cuts have exacerbated the situation, as Port Alder Buses announced reductions on fourteen routes due to a shortage of 45 bus drivers. This reduction coincides with increased demand for public transport, leading to overcrowding and longer wait times [source: 13, 16, 15]. Additionally, a recent two-day strike by ferry crews halted all ferry services, forcing commuters back to their cars and contributing to longer queues on the Harbour Bridge [source: 9, 10, 8]. In response to these challenges, the city council has implemented several initiatives, including emergency funding for Harbour Bridge repairs to allow for night shifts, the introduction of a night ferry service for shift workers, and the opening of a park-and-ride site with shuttle buses. These measures aim to alleviate congestion and improve travel times for commuters [source: 3, 11, 17, 14].",
+      "seconds_all": [
+        29.8,
+        35.2,
+        28.4,
+        26.5,
+        26.7
+      ],
+      "hits_all": [
+        20,
+        20,
+        20,
+        20,
+        17
+      ]
+    }
+  ]
+}

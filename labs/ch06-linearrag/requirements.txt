@@ -1,0 +1,11 @@
+# Chapter 6 lab -- versions that were run on 2026-12-04 (Python 3.12, CPU)
+spacy==3.8.18
+en-core-web-trf @ https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl
+sentence-transformers==6.3.0
+networkx==3.7
+numpy==2.5.5
+# CPU build of PyTorch: install with
+#   --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+# only for step 5 (the single answer call)
+openai==3.63.0

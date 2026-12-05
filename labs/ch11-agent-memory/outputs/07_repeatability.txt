@@ -1,0 +1,31 @@
+question: I need to set up the renewal call with Meridian Labs. Who should I invite from their side, and what time of day should I propose?
+10 fresh processes, same graph, top 6 facts
+distinct results (as sets of facts): 2
+
+4 of 10 runs  |  Priya's fact retrieved: yes
+  - Dana Reyes is the CTO of Meridian Labs. (2026-02-02 .. 2026-03-01)
+  - Lena Ortiz manages the Meridian Labs account. (2026-02-02 .. -)
+  - Lena moved from Lisbon to Berlin last week and is based in Berlin now. (
+  - Lena prefers client calls in the afternoon, after 2 pm. (2026-03-09 .. -
+  - Priya Raman has been the CTO of Meridian Labs since March 2026. (2026-03
+  - Lena prefers client calls before 10 am. (2026-02-02 .. 2026-03-09)
+  ATLAS  You should invite Priya Raman, the current CTO of Meridian Labs, and propose a time in the afternoon after 2 pm, as Lena prefers client calls then.
+
+3 of 10 runs  |  Priya's fact retrieved: NO
+  - Lena Ortiz manages the Meridian Labs account. (2026-02-02 .. -)
+  - Lena moved from Lisbon to Berlin last week and is based in Berlin now. (
+  - Lena prefers client calls before 10 am. (2026-02-02 .. 2026-03-09)
+  - Lena prefers client calls in the afternoon, after 2 pm. (2026-03-09 .. -
+  - Dana Reyes is the CTO of Meridian Labs. (2026-02-02 .. 2026-03-01)
+  - Lena's main contact at Meridian Labs is Dana Reyes. (2026-02-02 .. -)
+  ATLAS  You should invite Dana Reyes from Meridian Labs, and propose a time in the afternoon after 2 pm.
+
+3 of 10 runs  |  Priya's fact retrieved: yes
+  - Lena Ortiz manages the Meridian Labs account. (2026-02-02 .. -)
+  - Lena moved from Lisbon to Berlin last week and is based in Berlin now. (
+  - Dana Reyes is the CTO of Meridian Labs. (2026-02-02 .. 2026-03-01)
+  - Lena prefers client calls in the afternoon, after 2 pm. (2026-03-09 .. -
+  - Priya Raman has been the CTO of Meridian Labs since March 2026. (2026-03
+  - Lena prefers client calls before 10 am. (2026-02-02 .. 2026-03-09)
+  ATLAS  You should invite Priya Raman, the current CTO of Meridian Labs, and propose a time in the afternoon after 2 pm, as Lena prefers client calls then.
+

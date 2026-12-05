@@ -1,0 +1,85 @@
+{
+  "library": "graphiti-core 0.32.1",
+  "llm_model": "gpt-6-luna",
+  "embedding_model": "text-embedding-3-small",
+  "run_utc": "2026-12-04T21:24:45+00:00",
+  "per_episode": [
+    {
+      "episode": "wiki-leadership-page",
+      "llm_calls": 2,
+      "input_tokens": 3066,
+      "output_tokens": 221,
+      "by_prompt": {
+        "extract_edges.edge": {
+          "calls": 1,
+          "input_tokens": 1949,
+          "output_tokens": 154
+        },
+        "extract_nodes.extract_text": {
+          "calls": 1,
+          "input_tokens": 1117,
+          "output_tokens": 67
+        }
+      }
+    },
+    {
+      "episode": "march-announcement",
+      "llm_calls": 5,
+      "input_tokens": 6137,
+      "output_tokens": 335,
+      "by_prompt": {
+        "dedupe_edges.resolve_edge": {
+          "calls": 2,
+          "input_tokens": 1932,
+          "output_tokens": 43
+        },
+        "dedupe_nodes.nodes": {
+          "calls": 1,
+          "input_tokens": 1055,
+          "output_tokens": 50
+        },
+        "extract_edges.edge": {
+          "calls": 1,
+          "input_tokens": 2028,
+          "output_tokens": 156
+        },
+        "extract_nodes.extract_text": {
+          "calls": 1,
+          "input_tokens": 1122,
+          "output_tokens": 86
+        }
+      }
+    },
+    {
+      "episode": "september-board-seat",
+      "llm_calls": 3,
+      "input_tokens": 4175,
+      "output_tokens": 162,
+      "by_prompt": {
+        "dedupe_edges.resolve_edge": {
+          "calls": 1,
+          "input_tokens": 1028,
+          "output_tokens": 21
+        },
+        "extract_edges.edge": {
+          "calls": 1,
+          "input_tokens": 2041,
+          "output_tokens": 91
+        },
+        "extract_nodes.extract_text": {
+          "calls": 1,
+          "input_tokens": 1106,
+          "output_tokens": 50
+        }
+      }
+    }
+  ],
+  "llm_total": {
+    "input_tokens": 13378,
+    "output_tokens": 718
+  },
+  "embedding_total": {
+    "calls": 17,
+    "tokens": 303
+  }
+}

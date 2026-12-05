@@ -1,0 +1,49 @@
+question: Why are commutes in Port Alder taking longer this autumn, and what
+    is the city doing about it?
+expanded: What factors are contributing to longer commutes in Port Alder
+    this autumn, such as repair work or driver shortages, and what measures
+    is the city implementing to address these issues?
+budget: 16   tests run: 16   relevant: 9
+groups of relevant chunks for the map step: 1
+  topic 1      Yes C1  Bus operator cuts services on fourteen routes amid...
+  topic 1      Yes A2  Morning queues on Harbour Bridge stretch back to...
+  topic 1.1    Yes A5  Harbour Bridge repair work falls two weeks behind...
+  topic 1.1    Yes A3  Council approves emergency funding for Harbour...
+  topic 1.2    Yes C4  Routes 7 and 12 diverted around Quay Road, adding...
+  topic 1.2    Yes C3  Training scheme opens to tackle bus driver shortage
+  topic 1.3    No  B4  Ferry strike ends as crews accept new roster deal
+  topic 1.3    No  B2  Ferry crews vote on strike action over new rosters
+  topic 1.5    Yes E4  Schools stagger start times to take cars off the...
+  topic 1.5    No  E1  School board faces 2 million pound gap in school...
+  topic 1.6    No  G6  College launches apprenticeships for data centre...
+  topic 1.6    No  G3  Data centre promises 120 permanent jobs
+  topic 1.4    No  F6  Public inquiry opens into the new stadium plans
+  topic 1.4    No  F1  Port Alder Rovers unveil plans for a new stadium
+  topic 1.1.2  Yes A1  Harbour Bridge loses two lanes after inspectors...
+  topic 1.1.2  Yes B5  Night ferry to start in November for shift workers
+
+ANSWER: Commutes in Port Alder are taking longer this autumn primarily due
+    to significant repair work on the Harbour Bridge and cuts to bus
+    services. The Harbour Bridge repairs have caused major traffic delays,
+    with morning queues stretching back to Mill Street, resulting in average
+    peak crossing times increasing from 9 minutes to 31 minutes. Commuters
+    are now leaving home an hour earlier to accommodate these delays, and
+    the repair work is currently two weeks behind schedule, with lane
+    closures expected to last until mid-December instead of late November
+    [source: 7, 8]. Additionally, the bus operator has cut services on
+    fourteen routes due to a driver shortage, exacerbating the challenges
+    for commuters. With 45 bus drivers short, many routes will now run every
+    twenty minutes instead of every ten during peak times, and diversions
+    have added approximately twenty minutes to travel times on certain
+    routes [source: 19]. In response to these issues, the city council has
+    approved emergency funding for night shifts on the Harbour Bridge
+    repairs and will introduce a night ferry service aimed at shift workers,
+    which is set to begin in November [source: 7, 8, 19]. These initiatives
+    reflect the city's efforts to mitigate the impact of the ongoing
+    disruptions on commuters.
+
+refine/chat          1 calls    359 in    34 out
+search/embedding     1 calls     35 in     0 out
+search/chat         16 calls   4775 in    16 out
+answer/chat          2 calls   2920 in  1266 out
+seconds: 23.5   cost: $0.00200

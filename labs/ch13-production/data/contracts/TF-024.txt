@@ -1,0 +1,8 @@
+Agreement TF-024: a services agreement between Tessera Freight and Yarrow Maps.
+It takes effect on 1 March 2022 and runs for an initial term of 3 years.
+Neither party may assign this agreement without consent.
+Either party may terminate on 45 days' written notice for a material breach that is not cured within thirty days of written notice.
+Yarrow Maps shall indemnify Tessera Freight against losses arising from intellectual property claims. This indemnity ends when the agreement terminates.
+The total liability of each party under this agreement is capped at EUR 500,000.
+Confidentiality obligations continue for 2 years after termination.
+This agreement is governed by the law of Germany.

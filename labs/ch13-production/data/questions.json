@@ -1,0 +1,128 @@
+[
+ {
+  "id": "L1",
+  "type": "lookup",
+  "question": "What notice period applies to terminating the agreement with Corvus Packaging?",
+  "check": "any",
+  "gold": [
+   "30 days"
+  ]
+ },
+ {
+  "id": "L2",
+  "type": "lookup",
+  "question": "Which law governs the agreement with Brightwater Foods?",
+  "check": "any",
+  "gold": [
+   "Germany|German"
+  ]
+ },
+ {
+  "id": "L3",
+  "type": "lookup",
+  "question": "What is the liability cap in the agreement with Aldgate Robotics?",
+  "check": "any",
+  "gold": [
+   "500,000"
+  ]
+ },
+ {
+  "id": "L4",
+  "type": "lookup",
+  "question": "For how many years does confidentiality continue after the agreement with Pendle Analytics ends?",
+  "check": "any",
+  "gold": [
+   "5 years"
+  ]
+ },
+ {
+  "id": "R1",
+  "type": "relational",
+  "question": "Which counterparties must indemnify Tessera Freight against data breaches?",
+  "check": "set",
+  "gold": [
+   "Hollis Warehousing",
+   "Quarry Lane Repairs",
+   "Upwell Scanners",
+   "Westcombe Cleaning"
+  ]
+ },
+ {
+  "id": "R2",
+  "type": "relational",
+  "question": "Which agreements with subsidiaries of Orion Holdings can be terminated for a change of control? Name the counterparties.",
+  "check": "set",
+  "gold": [
+   "Corvus Packaging",
+   "Stanmore Cloud",
+   "Upwell Scanners"
+  ]
+ },
+ {
+  "id": "R3",
+  "type": "relational",
+  "question": "Which counterparty has the highest liability cap among the agreements governed by Dutch law?",
+  "check": "set",
+  "gold": [
+   "Hollis Warehousing",
+   "Mossgate Pallets"
+  ]
+ },
+ {
+  "id": "R4",
+  "type": "relational",
+  "question": "Which counterparties owe Tessera Freight an indemnity that survives termination, in an agreement with a notice period shorter than 60 days?",
+  "check": "set",
+  "gold": [
+   "Quarry Lane Repairs",
+   "Stanmore Cloud"
+  ]
+ },
+ {
+  "id": "O1",
+  "type": "overview",
+  "question": "Across the whole portfolio, how many agreements can be terminated for convenience?",
+  "check": "any",
+  "gold": [
+   "8"
+  ]
+ },
+ {
+  "id": "O2",
+  "type": "overview",
+  "question": "Which governing law is the most common across the portfolio, and how many agreements use it?",
+  "check": "all",
+  "gold": [
+   "Germany|German",
+   "11"
+  ]
+ },
+ {
+  "id": "O3",
+  "type": "overview",
+  "question": "Across all agreements, which counterparties have the lowest liability cap and which have the highest?",
+  "check": "set",
+  "gold": [
+   "Eastfield Tyres",
+   "Greyling Software",
+   "Northgate Leasing",
+   "Pendle Analytics",
+   "Quarry Lane Repairs",
+   "Thornbury Signage",
+   "Upwell Scanners",
+   "Westcombe Cleaning"
+  ]
+ },
+ {
+  "id": "O4",
+  "type": "overview",
+  "question": "How many agreements of each type (supply, services, software licence, equipment lease) are in the portfolio?",
+  "check": "all",
+  "gold": [
+   "equipment:9",
+   "services:7",
+   "software:3",
+   "supply:5"
+  ]
+ }
+]

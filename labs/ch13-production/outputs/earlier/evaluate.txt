@@ -1,0 +1,189 @@
+run 1: vector
+  vector  L1 score 1.00 tokens   412   1.2 s
+  vector  L2 score 1.00 tokens   340   1.6 s
+  vector  L3 score 1.00 tokens   351   2.1 s
+  vector  L4 score 1.00 tokens   364   2.4 s
+  vector  R1 score 0.00 tokens   544   3.8 s
+  vector  R2 score 0.50 tokens   735   2.5 s
+  vector  R3 score 0.50 tokens   504   5.2 s
+  vector  R4 score 0.67 tokens   602   4.4 s
+  vector  O1 score 0.00 tokens   553   3.9 s
+  vector  O2 score 0.50 tokens   505   2.9 s
+  vector  O3 score 0.36 tokens   444   1.6 s
+  vector  O4 score 0.00 tokens   500   2.5 s
+run 1: graph
+  graph   L1 score 1.00 tokens   790   5.8 s
+  graph   L2 score 1.00 tokens   738   5.4 s
+  graph   L3 score 1.00 tokens   796   5.4 s
+  graph   L4 score 1.00 tokens  1280   5.0 s
+  graph   R1 score 1.00 tokens  1330   7.1 s
+  graph   R2 score 1.00 tokens  1865   7.3 s
+  graph   R3 score 0.67 tokens  1196   6.8 s
+  graph   R4 score 1.00 tokens  1188   6.4 s
+  graph   O1 score 1.00 tokens   971   6.9 s
+  graph   O2 score 1.00 tokens  1292   6.1 s
+  graph   O3 score 1.00 tokens  2903  13.9 s
+  graph   O4 score 1.00 tokens  1388   7.7 s
+run 1: sweep
+  sweep   L1 score 1.00 tokens  3960   2.4 s
+  sweep   L2 score 1.00 tokens  3921   1.4 s
+  sweep   L3 score 1.00 tokens  3947   3.0 s
+  sweep   L4 score 1.00 tokens  3931   1.9 s
+  sweep   R1 score 1.00 tokens  4065   1.7 s
+  sweep   R2 score 1.00 tokens  4144   1.9 s
+  sweep   R3 score 1.00 tokens  4102   5.3 s
+  sweep   R4 score 1.00 tokens  4266   6.4 s
+  sweep   O1 score 1.00 tokens  4092   3.2 s
+  sweep   O2 score 1.00 tokens  4268   2.8 s
+  sweep   O3 score 1.00 tokens  4140   2.5 s
+  sweep   O4 score 1.00 tokens  4229   4.1 s
+run 1: routed
+  routed  L1 score 1.00 tokens   521   1.6 s
+  routed  L2 score 1.00 tokens   455   2.6 s
+  routed  L3 score 1.00 tokens   477   1.1 s
+  routed  L4 score 1.00 tokens   489   1.9 s
+  routed  R1 score 1.00 tokens  1040   3.8 s
+  routed  R2 score 0.00 tokens  2260   8.3 s
+  routed  R3 score 0.67 tokens  1264   5.8 s
+  routed  R4 score 1.00 tokens  1299   7.7 s
+  routed  O1 score 1.00 tokens  4174   3.2 s
+  routed  O2 score 1.00 tokens  4401   3.3 s
+  routed  O3 score 1.00 tokens  1947   8.5 s
+  routed  O4 score 1.00 tokens  4383   2.5 s
+run 2: vector
+  vector  L1 score 1.00 tokens   428   1.4 s
+  vector  L2 score 1.00 tokens   338   1.3 s
+  vector  L3 score 1.00 tokens   358   1.7 s
+  vector  L4 score 1.00 tokens   366   1.9 s
+  vector  R1 score 0.00 tokens   480   3.5 s
+  vector  R2 score 0.50 tokens   713   5.7 s
+  vector  R3 score 0.50 tokens   481   2.7 s
+  vector  R4 score 0.67 tokens   622   3.2 s
+  vector  O1 score 0.00 tokens   622   8.8 s
+  vector  O2 score 0.50 tokens   445   2.5 s
+  vector  O3 score 0.36 tokens   392   3.2 s
+  vector  O4 score 0.00 tokens   501   1.9 s
+run 2: graph
+  graph   L1 score 1.00 tokens  1381   6.4 s
+  graph   L2 score 1.00 tokens   758   7.0 s
+  graph   L3 score 1.00 tokens   820   5.3 s
+  graph   L4 score 1.00 tokens   814   5.3 s
+  graph   R1 score 1.00 tokens  1395   9.8 s
+  graph   R2 score 0.00 tokens  2595   8.8 s
+  graph   R3 score 0.67 tokens  1272   9.3 s
+  graph   R4 score 1.00 tokens  1740   9.4 s
+  graph   O1 score 1.00 tokens  1020   7.8 s
+  graph   O2 score 1.00 tokens  1142   5.3 s
+  graph   O3 score 1.00 tokens  1954   9.3 s
+  graph   O4 score 1.00 tokens  1233   5.3 s
+run 2: sweep
+  sweep   L1 score 1.00 tokens  3922   1.6 s
+  sweep   L2 score 1.00 tokens  3924   1.6 s
+  sweep   L3 score 1.00 tokens  3928   0.7 s
+  sweep   L4 score 1.00 tokens  3929   0.8 s
+  sweep   R1 score 1.00 tokens  4071   5.0 s
+  sweep   R2 score 1.00 tokens  4116   2.2 s
+  sweep   R3 score 0.67 tokens  4021   0.9 s
+  sweep   R4 score 1.00 tokens  4272   2.1 s
+  sweep   O1 score 1.00 tokens  4104   3.6 s
+  sweep   O2 score 1.00 tokens  4175   3.7 s
+  sweep   O3 score 1.00 tokens  4116   3.2 s
+  sweep   O4 score 1.00 tokens  4257   6.1 s
+run 2: routed
+  routed  L1 score 1.00 tokens   523   2.5 s
+  routed  L2 score 1.00 tokens   454   1.2 s
+  routed  L3 score 1.00 tokens   471   0.9 s
+  routed  L4 score 1.00 tokens   486   4.9 s
+  routed  R1 score 1.00 tokens   979   4.2 s
+  routed  R2 score 0.00 tokens  2741  20.7 s
+  routed  R3 score 0.67 tokens  1255  10.7 s
+  routed  R4 score 1.00 tokens  1305  10.6 s
+  routed  O1 score 1.00 tokens  4222   5.0 s
+  routed  O2 score 1.00 tokens  4362   3.4 s
+  routed  O3 score 1.00 tokens  4317   8.2 s
+  routed  O4 score 1.00 tokens  4380   7.5 s
+run 3: vector
+  vector  L1 score 1.00 tokens   411   1.5 s
+  vector  L2 score 1.00 tokens   338   2.3 s
+  vector  L3 score 1.00 tokens   351   1.5 s
+  vector  L4 score 1.00 tokens   366   2.6 s
+  vector  R1 score 0.00 tokens   477   5.4 s
+  vector  R2 score 0.50 tokens   731   5.0 s
+  vector  R3 score 0.50 tokens   482   7.8 s
+  vector  R4 score 0.67 tokens   604   1.5 s
+  vector  O1 score 0.00 tokens   618   5.8 s
+  vector  O2 score 0.50 tokens   499   4.6 s
+  vector  O3 score 0.36 tokens   435   1.6 s
+  vector  O4 score 0.00 tokens   593   9.4 s
+run 3: graph
+  graph   L1 score 1.00 tokens   818   4.2 s
+  graph   L2 score 1.00 tokens   777   3.8 s
+  graph   L3 score 1.00 tokens  1194   7.8 s
+  graph   L4 score 1.00 tokens  1282  13.4 s
+  graph   R1 score 1.00 tokens   897   7.3 s
+  graph   R2 score 1.00 tokens  1462  10.0 s
+  graph   R3 score 0.67 tokens  1221  15.7 s
+  graph   R4 score 1.00 tokens  1134  18.2 s
+  graph   O1 score 1.00 tokens   936   6.8 s
+  graph   O2 score 1.00 tokens  1047  12.4 s
+  graph   O3 score 0.00 tokens  4710  21.9 s
+  graph   O4 score 1.00 tokens  1178   8.3 s
+run 3: sweep
+  sweep   L1 score 1.00 tokens  3985   3.8 s
+  sweep   L2 score 1.00 tokens  3922   3.0 s
+  sweep   L3 score 1.00 tokens  3928   1.8 s
+  sweep   L4 score 1.00 tokens  3931   0.9 s
+  sweep   R1 score 1.00 tokens  4057   3.1 s
+  sweep   R2 score 1.00 tokens  4166   3.1 s
+  sweep   R3 score 1.00 tokens  4053   2.0 s
+  sweep   R4 score 1.00 tokens  4157   2.4 s
+  sweep   O1 score 1.00 tokens  4161   1.8 s
+  sweep   O2 score 1.00 tokens  4201   2.4 s
+  sweep   O3 score 1.00 tokens  4100   6.1 s
+  sweep   O4 score 1.00 tokens  4225   6.1 s
+run 3: routed
+  routed  L1 score 1.00 tokens   518   1.6 s
+  routed  L2 score 1.00 tokens   453   2.3 s
+  routed  L3 score 1.00 tokens   468   0.9 s
+  routed  L4 score 1.00 tokens   486   1.9 s
+  routed  R1 score 1.00 tokens  1096   3.9 s
+  routed  R2 score 1.00 tokens  1408   8.2 s
+  routed  R3 score 0.67 tokens  1595   8.4 s
+  routed  R4 score 1.00 tokens  1378  13.5 s
+  routed  O1 score 1.00 tokens  4245   2.4 s
+  routed  O2 score 1.00 tokens  4234   1.9 s
+  routed  O3 score 1.00 tokens  4241   2.7 s
+  routed  O4 score 1.00 tokens  4364  12.1 s
+
+model: gpt-6-luna   questions: 12 (4 lookup, 4 relational, 4 overview)   runs: 3
+score: 0 to 1 per question, checked by string rules against gold answers; no model judges
+
+policy       lookup relational   overview    all  tokens  calls   sec  USD/1000 q
+---------------------------------------------------------------------------------
+vector         1.00       0.42       0.22   0.54     486    1.0   3.4        0.09
+graph          1.00       0.83       0.92   0.92    1348    2.4   8.4        0.33
+sweep          1.00       0.97       1.00   0.99    4077    1.0   2.9        0.47
+routed         1.00       0.75       1.00   0.92    2019    2.4   5.3        0.33
+
+mean score of each run, lowest to highest:
+  vector  0.54  0.54  0.54
+  graph   0.89  0.89  0.97
+  sweep   0.97  1.00  1.00
+  routed  0.89  0.89  0.97
+
+graph route: 11 of 36 answers needed a repair (13 repairs in all)
+router: 35 of 36 questions sent to the route their type calls for
+answers below 1.00 outside the vector route (question, policy, run, score):
+   O3 graph 3 0.0
+   R2 graph 2 0.0
+   R2 routed 1 0.0
+   R2 routed 2 0.0
+   R3 graph 1 0.67
+   R3 graph 2 0.67
+   R3 graph 3 0.67
+   R3 routed 1 0.67
+   R3 routed 2 0.67
+   R3 routed 3 0.67
+   R3 sweep 2 0.67
+  O3 (overview) was read as relational
+total spend of this run: $0.0443

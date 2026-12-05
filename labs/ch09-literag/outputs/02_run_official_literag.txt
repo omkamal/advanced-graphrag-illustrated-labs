@@ -1,0 +1,26 @@
+QUESTION: Checkout cannot take payments because Ledger DB writes are failing. Who is the on-call lead to page, and which runbook applies? 
+
+=== paper thresholds (tau_base = 0.25)
+anchors (Phase 1):
+  0.663  LEDGER DB          community+keyword_exact+keyword_fuzzy
+expansion (Phase 2):
+  from LEDGER DB: +0 nodes, depth 0
+context: 1 entities, 0 reasoning chains, 5 source chunks
+answer: If the Checkout Service cannot take payments due to failing writes to Ledger DB, the on-call lead to page is Dana Okafor, who is the lead of the Storage Reliability team that operates Ledger DB. The applicable runbook for this sit
+llm_calls=1  prompt_tokens=767  completion_tokens=68  latency=3.38s
+
+=== recalibrated for OpenAI embeddings (tau_base = 0.10)
+anchors (Phase 1):
+  0.663  LEDGER DB          community+keyword_exact+keyword_fuzzy
+expansion (Phase 2):
+  from LEDGER DB: +3 nodes, depth 1
+    hop 1  R=0.321  PAYMENTS GATEWAY
+    hop 1  R=0.333  STORAGE RELIABILITY TEAM
+    hop 1  R=0.275  RB-114
+context: 4 entities, 4 reasoning chains, 5 source chunks
+  **LEDGER DB** is connected to **STORAGE RELIABILITY TEAM** via *The 
+  **LEDGER DB** is connected to **RB-114** via *Runbook RB-114 is spec
+  **STORAGE RELIABILITY TEAM** is connected to **RB-114** via *The Sto
+answer: The on-call lead to page is Dana Okafor, who is the lead of the Storage Reliability team responsible for operating Ledger DB. The applicable runbook for this situation is RB-114, which is specifically designed for handling failure
+llm_calls=1  prompt_tokens=1390  completion_tokens=53  latency=1.29s
+

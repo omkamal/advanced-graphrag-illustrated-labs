@@ -1,0 +1,119 @@
+February ADD    Name is Lena Ortiz
+February ADD    Manages the Meridian Labs account
+February ADD    Based in Lisbon
+February GRAPH+  lena_ortiz -manages-> meridian_labs
+February GRAPH+  lena_ortiz -is_based_in-> lisbon
+February ADD    Main contact at Meridian Labs is Dana Reyes
+February ADD    Dana Reyes is the CTO of Meridian Labs
+February GRAPH-  lena_ortiz -manages-> meridian_labs
+February GRAPH+  meridian_labs -has_contact-> dana_reyes
+February GRAPH+  dana_reyes -is-> cto
+February GRAPH+  cto -of-> meridian_labs
+February ADD    Prefers client calls before 10 am
+February GRAPH+  client_calls -scheduled_in-> morning
+February GRAPH+  client_calls -preferred_before-> 10_am
+March    UPDATE Based in Berlin now
+                was: Based in Lisbon
+March    ADD    Moved from Lisbon to Berlin last week
+March    GRAPH-  lena_ortiz -is_based_in-> lisbon
+March    GRAPH+  lena -moved_from-> lisbon
+March    GRAPH+  lena -moved_to-> berlin
+March    GRAPH+  lena -based_in-> berlin
+March    UPDATE Prefers client calls in the afternoon, after 2 pm
+                was: Prefers client calls before 10 am
+March    GRAPH-  client_calls -preferred_before-> 10_am
+March    GRAPH-  client_calls -scheduled_in-> morning
+March    GRAPH+  user_id:_lena -prefers-> client_calls
+March    GRAPH+  client_calls -scheduled_in-> afternoon
+March    GRAPH+  client_calls -after-> 2_pm
+July     UPDATE Dana Reyes left Meridian Labs in March 2026 and joined Helio
+                was: Dana Reyes is the CTO of Meridian Labs
+July     DELETE Main contact at Meridian Labs is Dana Reyes
+July     ADD    Priya Raman has been the CTO of Meridian Labs since March 20
+July     GRAPH-  dana_reyes -is-> cto
+July     GRAPH-  cto -of-> meridian_labs
+July     GRAPH-  meridian_labs -has_contact-> dana_reyes
+July     GRAPH+  dana_reyes -left-> meridian_labs
+July     GRAPH+  dana_reyes -joined-> helio_systems
+July     GRAPH+  dana_reyes -is-> cto
+July     GRAPH+  priya_raman -has_been-> cto
+July     GRAPH+  priya_raman -of-> meridian_labs
+July     GRAPH+  meridian_labs -has-> priya_raman
+July     GRAPH+  helio_systems -has-> dana_reyes
+
+store: 7 memories, 13 graph edges
+  Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems a
+  Moved from Lisbon to Berlin last week
+  Manages the Meridian Labs account
+  Prefers client calls in the afternoon, after 2 pm
+  Priya Raman has been the CTO of Meridian Labs since March 2026
+  Name is Lena Ortiz
+  Based in Berlin now
+  (client_calls) -scheduled_in-> (afternoon)
+  (client_calls) -after-> (2_pm)
+  (dana_reyes) -left-> (meridian_labs)
+  (dana_reyes) -joined-> (helio_systems)
+  (dana_reyes) -is-> (cto)
+  (meridian_labs) -has-> (priya_raman)
+  (lena) -moved_from-> (lisbon)
+  (lena) -moved_to-> (berlin)
+  (lena) -based_in-> (berlin)
+  (user_id:_lena) -prefers-> (client_calls)
+  (helio_systems) -has-> (dana_reyes)
+  (priya_raman) -has_been-> (cto)
+  (priya_raman) -of-> (meridian_labs)
+
+q1  Who is the CTO of Meridian Labs?
+  0.72  Manages the Meridian Labs account
+  0.70  Priya Raman has been the CTO of Meridian Labs since March 2026
+  0.58  Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems
+  0.22  Based in Berlin now
+  graph: (priya_raman) -of-> (meridian_labs)
+  graph: (dana_reyes) -left-> (meridian_labs)
+  graph: (meridian_labs) -has-> (priya_raman)
+q2  Where does Dana Reyes work?
+  0.58  Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems
+  0.34  Name is Lena Ortiz
+  0.30  Manages the Meridian Labs account
+  0.22  Priya Raman has been the CTO of Meridian Labs since March 2026
+  graph: (helio_systems) -has-> (dana_reyes)
+  graph: (dana_reyes) -left-> (meridian_labs)
+  graph: (dana_reyes) -is-> (cto)
+q3  When does Lena prefer client calls?
+  0.56  Prefers client calls in the afternoon, after 2 pm
+  0.43  Name is Lena Ortiz
+  0.27  Manages the Meridian Labs account
+  0.23  Priya Raman has been the CTO of Meridian Labs since March 2026
+  graph: (lena) -moved_from-> (lisbon)
+  graph: (lena) -based_in-> (berlin)
+  graph: (lena) -moved_to-> (berlin)
+q4  Where is Lena based?
+  0.54  Name is Lena Ortiz
+  0.38  Based in Berlin now
+  0.31  Moved from Lisbon to Berlin last week
+  0.27  Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems
+  graph: (lena) -moved_from-> (lisbon)
+  graph: (lena) -based_in-> (berlin)
+  graph: (lena) -moved_to-> (berlin)
+q5  Who was the CTO of Meridian Labs in February 2026?
+  0.74  Priya Raman has been the CTO of Meridian Labs since March 2026
+  0.65  Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems
+  0.64  Manages the Meridian Labs account
+  0.22  Based in Berlin now
+  graph: (priya_raman) -of-> (meridian_labs)
+  graph: (dana_reyes) -is-> (cto)
+  graph: (priya_raman) -has_been-> (cto)
+
+history of memories that were updated or deleted:
+  e2f89f8e  ADD    old='None'                      new='Based in Lisbon'
+  6ce71e5f  ADD    old='None'                      new='Main contact at Meridian'
+  49d0d096  ADD    old='None'                      new='Dana Reyes is the CTO of'
+  9a1646b7  ADD    old='None'                      new='Prefers client calls bef'
+  e2f89f8e  UPDATE old='Based in Lisbon'           new='Based in Berlin now'
+  9a1646b7  UPDATE old='Prefers client calls bef'  new='Prefers client calls in '
+  49d0d096  UPDATE old='Dana Reyes is the CTO of'  new='Dana Reyes left Meridian'
+  6ce71e5f  DELETE old='Main contact at Meridian'  new='None'
+
+tokens (this lab's meter):
+   write: llm calls= 30 in= 22297 out= 2905 | embedding calls= 72 tokens=  273
+   query: llm calls=  5 in=   789 out=  144 | embedding calls= 12 tokens=   63

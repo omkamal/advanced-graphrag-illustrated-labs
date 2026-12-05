@@ -1,0 +1,17 @@
+M (columns sum to 1):
+[[0.  0.5 0.  1. ]
+ [0.5 0.  1.  0. ]
+ [0.  0.5 0.  0. ]
+ [0.5 0.  0.  0. ]]
+passages per node: {'Stanford': 2, 'Sudhof': 2, "Alzheimer's": 1, 'California': 1}
+p = {'Stanford': 0.333, 'Sudhof': 0.0, "Alzheimer's": 0.667, 'California': 0.0}
+r* = {'Stanford': 0.267, 'Sudhof': 0.267, "Alzheimer's": 0.4, 'California': 0.067}  sum = 1.0
+hop 0: adds [0.167 0.    0.333 0.   ]  running total [0.167 0.    0.333 0.   ]
+hop 1: adds [0.    0.208 0.    0.042]  running total [0.167 0.208 0.333 0.042]
+hop 2: adds [0.073 0.    0.052 0.   ]  running total [0.24  0.208 0.385 0.042]
+hop 3: adds [0.    0.044 0.    0.018]  running total [0.24  0.253 0.385 0.06 ]
+hop 4: adds [0.02  0.    0.011 0.   ]  running total [0.26  0.253 0.396 0.06 ]
+hop 5: adds [0.    0.011 0.    0.005]  running total [0.26  0.263 0.396 0.065]
+P1 0.533 ['Sudhof', 'Stanford']
+P2 0.667 ['Sudhof', "Alzheimer's"]
+P3 0.333 ['Stanford', 'California']

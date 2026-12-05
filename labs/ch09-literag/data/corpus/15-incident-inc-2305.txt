@@ -1,0 +1,1 @@
+Incident review INC-2305. On 12 May a broker of the Orion Event Bus was lost during a disk replacement. OrderPlaced events were delayed by six minutes. The Slot Booking Service showed stale delivery windows and the Picker Robots API started picking late. Samuel Adeyemi ran runbook RB-201 and the delay cleared. As a follow-up the Platform team added a fourth broker.

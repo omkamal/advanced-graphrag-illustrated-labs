@@ -1,0 +1,6 @@
+("hyper-relation"<|>"Which patent did Northwind Robotics, Cedar Optics and Aalto Motors file together, all three at once, and in what year?"<|>5)##
+("entity"<|>"Northwind Robotics"<|>"company"<|>"Northwind Robotics is a company involved in robotics technology."<|>90)##
+("entity"<|>"Cedar Optics"<|>"company"<|>"Cedar Optics is a company specializing in optical technologies."<|>90)##
+("entity"<|>"Aalto Motors"<|>"company"<|>"Aalto Motors is a company focused on automotive technology."<|>90)##
+("entity"<|>"patent"<|>"concept"<|>"The patent refers to an intellectual property filed by the companies."<|>85)##
+("entity"<|>"year"<|>"concept"<|>"The year refers to the time when the patent was filed."<|>80)##

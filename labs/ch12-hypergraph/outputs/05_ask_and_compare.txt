@@ -1,0 +1,78 @@
+
+Q1  Which patent did Northwind Robotics, Cedar Optics and Aalto Motors file together, all three at once, and in what year?
+  [ok] vector        Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed a patent for a shared sensor design called Tri-Lens in 2019.
+  [XX] triples       I do not know.
+  [XX] triples_all   The three companies jointly filed a single patent for the Tri-Lens patent, but the context does not specify the year of the filing.
+  [ok] hyperedges    Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed a patent for a shared sensor design called Tri-Lens in 2019.
+  [ok] hypergraphrag Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed the Tri-Lens patent in 2019.
+  [ok] shipped       Northwind Robotics, Cedar Optics, and Aalto Motors jointly filed a patent for a shared sensor design called Tri-Lens in 2019.
+
+Q2  Which companies filed the heated sensor housing patent, and in what year?
+  [ok] vector        Cedar Optics and Aalto Motors filed the heated sensor housing patent in 2022.
+  [XX] triples       I do not know.
+  [XX] triples_all   I do not know.
+  [ok] hyperedges    Cedar Optics and Aalto Motors filed the heated sensor housing patent in 2022.
+  [ok] hypergraphrag The heated sensor housing patent was filed by Cedar Optics and Aalto Motors in 2022.
+  [ok] shipped       The heated sensor housing patent was filed by Cedar Optics and Aalto Motors in 2022.
+
+Q3  What royalty does Helix Drones pay for the Tri-Lens patent, and in which country may it use the patent?
+  [ok] vector        Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent, and it may use the patent in Japan only.
+  [ok] triples       Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent and may use it in Japan only.
+  [XX] triples_all   Helix Drones uses the Tri-Lens patent in Japan only, but the context does not specify the royalty it pays for the patent.
+  [ok] hyperedges    Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent, and it may use the patent in Japan only.
+  [ok] hypergraphrag Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent and may use it in Japan.
+  [ok] shipped       Helix Drones pays a royalty of 4 percent of sales for the Tri-Lens patent, which it may use exclusively in Japan.
+
+Q4  Which company may use the Tri-Lens patent in Canada, and at what royalty?
+  [ok] vector        Kestrel Aero may use the Tri-Lens patent in Canada, at a royalty of 6 percent of sales.
+  [XX] triples       Kestrel Aero may use the Tri-Lens patent in Canada, but the context does not specify a royalty rate for them.
+  [ok] triples_all   Kestrel Aero may use the Tri-Lens patent in Canada at a royalty of 6 percent of sales.
+  [ok] hyperedges    Kestrel Aero may use the Tri-Lens patent in Canada, at a royalty of 6 percent of sales.
+  [ok] hypergraphrag Kestrel Aero may use the Tri-Lens patent in Canada, and it is subject to a royalty of 6 percent of sales.
+  [ok] shipped       Kestrel Aero may use the Tri-Lens patent in Canada, and the royalty for this license is 6 percent of sales.
+
+Q5  How many Tri-Lens modules a year does Cedar Optics deliver to Aalto Motors, at what price per module, and for which product?
+  [ok] vector        Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at 310 euros per module for the Aalto Vela sedan.
+  [ok] triples       Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.
+  [ok] triples_all   Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.
+  [ok] hyperedges    Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.
+  [ok] hypergraphrag Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module, for the Aalto Vela sedan.
+  [ok] shipped       Cedar Optics delivers 40,000 Tri-Lens modules a year to Aalto Motors at a price of 310 euros per module for the Aalto Vela sedan.
+
+Q6  What does Northwind Robotics pay per Tri-Lens module, and which product does it build with them?
+  [ok] vector        Northwind Robotics pays 275 euros per Tri-Lens module, and it builds the Pallet-Runner warehouse robot with them.
+  [XX] triples       The context does not provide information on how much Northwind Robotics pays per Tri-Lens module or which specific product it builds with them.
+  [XX] triples_all   The context does not provide information about what Northwind Robotics pays per Tri-Lens module or which product it builds with them.
+  [ok] hyperedges    Northwind Robotics pays 275 euros per Tri-Lens module, and it builds the Pallet-Runner warehouse robot with them.
+  [ok] hypergraphrag Northwind Robotics pays 275 euros per Tri-Lens module, which it uses to build the Pallet-Runner warehouse robot.
+  [ok] shipped       Northwind Robotics pays 275 euros per Tri-Lens module, which it uses to build the Pallet-Runner warehouse robot.
+
+Q7  How many Vela sedans did Aalto Motors recall, and what share of the recall cost does Cedar Optics pay?
+  [ok] vector        Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.
+  [ok] triples       Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.
+  [ok] triples_all   Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.
+  [ok] hyperedges    Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to pay 60 percent of the recall cost.
+  [ok] hypergraphrag Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics agreed to cover 60 percent of the recall cost.
+  [ok] shipped       Aalto Motors recalled 8,200 Vela sedans, and Cedar Optics pays 60 percent of the recall cost.
+
+Q8  Helix Drones builds a product on the patent that Northwind Robotics, Cedar Optics and Aalto Motors filed together. What is the product, and what royalty does Helix Drones pay?
+  [XX] vector        I do not know.
+  [XX] triples       I do not know.
+  [XX] triples_all   Helix Drones builds the Kite-9 survey drone using the Tri-Lens patent, but the context does not specify the royalty that Helix Drones pays.
+  [ok] hyperedges    Helix Drones builds the Kite-9 survey drone using the Tri-Lens design, and it pays a royalty of 4 percent of sales.
+  [ok] hypergraphrag Helix Drones builds the Kite-9 survey drone using the Tri-Lens design, and it pays a royalty of 4 percent of sales for the license to use the Tri-Lens patent.
+  [ok] shipped       Helix Drones builds the Kite-9 survey drone using the Tri-Lens patent, for which it pays a royalty of 4 percent of sales.
+
+========================================================================
+prompt tokens per question, averaged over the eight questions
+method         correct LLM calls  query plan  answer  total  context (Q1)
+vector            7/8         1           0     209    209           130
+triples           3/8         1           0     249    249           303
+triples_all       3/8         1           0     741    741           672
+hyperedges        8/8         2        3770     490   4260           537
+hypergraphrag     8/8         2        3770    1526   5296          1397
+shipped           8/8         2        3770    4301   8070          4136
+
+triples extracted: 42 over 46 entities
+index build 'vector': 1 API calls, 413 prompt + 0 completion tokens
+index build 'triples': 8 API calls, 1516 prompt + 656 completion tokens

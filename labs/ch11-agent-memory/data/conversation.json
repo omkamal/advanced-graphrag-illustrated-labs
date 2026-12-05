@@ -1,0 +1,104 @@
+{
+  "user": "Lena",
+  "user_id": "lena",
+  "assistant": "Atlas",
+  "about": "Three short sessions between Lena Ortiz, an account manager, and her assistant agent Atlas. Facts change between sessions: Lena moves city, flips a scheduling preference, and learns in July about a job change that happened in March.",
+  "sessions": [
+    {
+      "id": "s1",
+      "date": "2026-02-02T09:00:00+00:00",
+      "label": "February",
+      "turns": [
+        {
+          "user": "Hi Atlas. I'm Lena Ortiz and I manage the Meridian Labs account. I'm based in Lisbon.",
+          "assistant": "Nice to meet you, Lena. Noted: you manage the Meridian Labs account from Lisbon."
+        },
+        {
+          "user": "My main contact at Meridian Labs is Dana Reyes. Dana Reyes is the CTO of Meridian Labs.",
+          "assistant": "Got it. Dana Reyes, CTO of Meridian Labs, is your main contact."
+        },
+        {
+          "user": "Please book my client calls in the morning. I prefer client calls before 10 am.",
+          "assistant": "Understood. I will book client calls in the morning, before 10 am."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "date": "2026-03-09T09:00:00+00:00",
+      "label": "March",
+      "turns": [
+        {
+          "user": "Update: I moved from Lisbon to Berlin last week. I'm based in Berlin now.",
+          "assistant": "Thanks, Lena. I have you in Berlin from now on."
+        },
+        {
+          "user": "Also, I no longer want client calls in the morning. From now on I prefer client calls in the afternoon, after 2 pm.",
+          "assistant": "Done. Client calls go in the afternoon, after 2 pm."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "date": "2026-07-14T09:00:00+00:00",
+      "label": "July",
+      "turns": [
+        {
+          "user": "I just read an announcement. Dana Reyes left Meridian Labs in March 2026 and joined Helio Systems as its CTO. Priya Raman has been the CTO of Meridian Labs since March 2026.",
+          "assistant": "Thanks for telling me. Dana Reyes is now CTO of Helio Systems, and Priya Raman is CTO of Meridian Labs."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Who is the CTO of Meridian Labs?",
+      "expect_now": "Priya Raman",
+      "accept": [
+        "priya"
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Where does Dana Reyes work?",
+      "expect_now": "Helio Systems",
+      "accept": [
+        "helio"
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "When does Lena prefer client calls?",
+      "expect_now": "afternoon, after 2 pm",
+      "accept": [
+        "afternoon",
+        "2 pm"
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Where is Lena based?",
+      "expect_now": "Berlin",
+      "accept": [
+        "berlin"
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Who was the CTO of Meridian Labs in February 2026?",
+      "expect_now": "Dana Reyes",
+      "accept": [
+        "dana"
+      ]
+    }
+  ],
+  "agent_session": {
+    "date": "2026-12-01T09:00:00+00:00",
+    "turns": [
+      "I need to set up the renewal call with Meridian Labs. Who should I invite from their side, and what time of day should I propose?",
+      "Good. One more thing: Priya Raman prefers to be contacted on Slack, not by email.",
+      "How should I reach out to Priya about the call?"
+    ]
+  }
+}

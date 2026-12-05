@@ -1,0 +1,15 @@
+GraphRAG-Bench, answer accuracy (percent), from Table 3 of arXiv 2506.05690v3
+corpus  level                  RAG+rerank  best graph  which               graph systems above RAG
+Novel   Fact retrieval              60.92       60.14  HippoRAG 2          0 of 7
+Novel   Complex reasoning           42.93       53.38  HippoRAG 2          5 of 7
+Novel   Contextual summarize        51.30       64.40  MS-GraphRAG (local) 4 of 7
+Novel   Creative generation         38.26       48.28  HippoRAG 2          5 of 7
+Medical Fact retrieval              64.73       66.28  HippoRAG 2          1 of 7
+Medical Complex reasoning           58.64       61.98  HippoRAG 2          3 of 7
+Medical Contextual summarize        65.75       67.88  Fast-GraphRAG       1 of 7
+Medical Creative generation         60.61       68.05  HippoRAG 2          6 of 7
+mean ACC over the four levels, Novel: HippoRAG 2 56.48, Fast-GraphRAG 52.02, MS-GraphRAG (local) 50.93, Lazy-GraphRAG 50.60, RAG + rerank 48.35, LightRAG 45.09, HippoRAG 44.75, RAPTOR 43.24
+mean ACC over the four levels, Medical: HippoRAG 2 64.85, Fast-GraphRAG 64.12, LightRAG 63.92, RAG + rerank 62.43, HippoRAG 59.08, RAPTOR 57.09, Lazy-GraphRAG 56.89, MS-GraphRAG (local) 45.16
+mean ACC over both corpora (eight numbers each): HippoRAG 2 60.66, Fast-GraphRAG 58.07, RAG + rerank 55.39, LightRAG 54.50, Lazy-GraphRAG 53.74, HippoRAG 51.91, RAPTOR 50.17, MS-GraphRAG (local) 48.05
+
+wrote fig-13-07-bench-verdict.png and fig-13-09-lab-routes.png

@@ -1,0 +1,2 @@
+mixed-case labels: 0 triples survive the strict gate
+upper-case labels: 8 triples survive the strict gate

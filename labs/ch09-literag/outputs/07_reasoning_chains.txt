@@ -1,0 +1,38 @@
+entity                     reached by  proximity  S_cons
+PAYMENTS GATEWAY           1/8 anchors  1.000     0.480
+LEDGER DB                  4/8 anchors  0.687     0.473
+PAYMENTS TEAM              1/8 anchors  1.000     0.427
+STORAGE RELIABILITY TEAM   4/8 anchors  0.687     0.347
+RUNBOOK RB-201             1/8 anchors  1.000     0.346
+RB-114                     3/8 anchors  0.717     0.323
+DANA OKAFOR                1/8 anchors  1.000     0.249
+TRANSACTION ROW            1/8 anchors  1.000     0.247
+
+7 reasoning chains:
+  PAYMENTS GATEWAY -> LEDGER DB
+      "The Payments Gateway records all transaction outcomes in
+       Ledger DB, which is essential for payment processing"
+  PAYMENTS GATEWAY -> PAYMENTS TEAM
+      "The Payments Team owns and manages the Payments Gateway"
+  PAYMENTS GATEWAY -> TRANSACTION ROW
+      "The Payments Gateway creates transaction rows in Ledger DB
+       for each payment processed"
+  LEDGER DB -> STORAGE RELIABILITY TEAM
+      "The Storage Reliability team operates and maintains Ledger
+       DB, ensuring its reliability and performance."
+  LEDGER DB -> RB-114
+      "Runbook RB-114 is specifically designed for handling failures
+       in Ledger DB's primary node."
+  STORAGE RELIABILITY TEAM -> RB-114
+      "The Storage Reliability team follows runbook RB-114 to manage
+       failures of the primary node in Ledger DB."
+  STORAGE RELIABILITY TEAM -> DANA OKAFOR
+      "Dana Okafor is the on-call lead responsible for the
+       operations of the Storage Reliability team."
+
+context size in tokens      running question   broad question
+  nodes kept                          8               31
+  five retrieved chunks             418              406
+  raw subgraph lists                940             4349
+  chains + definitions              958             3108
+  chains only                       201             1591

@@ -1,0 +1,21 @@
+QUESTION: How many agreements of each type (supply, services,
+    software licence, equipment lease) are in the portfolio?
+
+[draft_query]
+UNWIND ['supply', 'services', 'software licence', 'equipment
+    lease'] AS type
+OPTIONAL MATCH (c:Contract {type: type})
+RETURN type, count(c) AS agreement_count
+ORDER BY type
+
+[run_query]
+4 rows
+
+[answer]
+Equipment leases: 9 [contract IDs not provided]; services: 0
+    [contract IDs not provided]; software licences: 3 [contract
+    IDs not provided]; supply agreements: 0 [contract IDs not
+    provided].
+
+repairs: 0   model calls: 2   time: 4.3 s
+tokens: 522 in, 393 out, 22 embedded

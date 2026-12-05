@@ -1,0 +1,6 @@
+# Chapter 1 lab -- versions that were run on 2026-12-04 (Python 3.12)
+openai==3.63.0
+numpy==2.5.5
+networkx==3.7
+# only for the optional cypher_check.py (needs a running Neo4j)
+neo4j==5.28.8

@@ -1,0 +1,1 @@
+Hangar Kubernetes cluster. The Hangar Kubernetes cluster hosts the stateless services of Saffron Market, including the Checkout Service, the Catalog Service and the Slot Booking Service. The Hangar Kubernetes cluster is operated by the Platform team. Databases such as Ledger DB and Pantry DB do not run on Hangar; they run on dedicated machines.
